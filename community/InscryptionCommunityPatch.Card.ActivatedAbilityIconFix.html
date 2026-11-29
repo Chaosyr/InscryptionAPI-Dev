@@ -9,7 +9,7 @@
     <meta name="title" content="Class ActivatedAbilityIconFix | InscryptionAPI ">
 
 
-    <meta name="description" content="Fixes related to Activated Ability Icons.">
+    <meta name="description" content="Fixes activated abilities not working outside Act 2.">
 
     <!-- Open Graph / Discord Embeds -->
     <meta property="og:type" content="website">
@@ -17,7 +17,7 @@
     <meta property="og:title" content="Class ActivatedAbilityIconFix">
 
 
-        <meta property="og:description" content="Fixes related to Activated Ability Icons.">
+        <meta property="og:description" content="Fixes activated abilities not working outside Act 2.">
 
     <meta property="og:image" content="https://Chaosyr.github.io/InscryptionAPI-Dev/DiscordIcon.png">
 
@@ -26,7 +26,7 @@
     <meta name="twitter:title" content="Class ActivatedAbilityIconFix">
 
 
-        <meta name="twitter:description" content="Fixes related to Activated Ability Icons.">
+        <meta name="twitter:description" content="Fixes activated abilities not working outside Act 2.">
 
     <meta name="twitter:image" content="https://Chaosyr.github.io/InscryptionAPI-Dev/DiscordIcon.png">
 
@@ -357,7 +357,7 @@
 
 
   <h1 id="InscryptionCommunityPatch_Card_ActivatedAbilityIconFix" data-uid="InscryptionCommunityPatch.Card.ActivatedAbilityIconFix" class="text-break">
-Class ActivatedAbilityIconFix  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionCommunityPatch/Card/ActivatedAbilityIconFix.cs/#L10"><i class="bi bi-code-slash"></i></a>
+Class ActivatedAbilityIconFix  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionCommunityPatch/Card/ActivatedAbilityIconFix.cs/#L14"><i class="bi bi-code-slash"></i></a>
   </h1>
 
   <div class="facts text-secondary">
@@ -374,7 +374,7 @@ Class ActivatedAbilityIconFix  <a class="header-action link-secondary" title="Vi
   <div class="markdown summary">
     <h2>Summary</h2>
     <p>The following is a brief description of what this type does, and what it is meant for: </p>
-  <p>Fixes related to Activated Ability Icons.</p>
+  <p>Fixes activated abilities not working outside Act 2.</p>
 
   </div>
 
@@ -446,6 +446,101 @@ public static class ActivatedAbilityIconFix</code></pre>
 
     </div>
   </details>
+
+
+
+
+
+
+
+
+
+  <h2 class="section" id="methods">Methods
+</h2>
+
+
+  <a id="InscryptionCommunityPatch_Card_ActivatedAbilityIconFix_SetAbilityIconDefaultColour_" data-uid="InscryptionCommunityPatch.Card.ActivatedAbilityIconFix.SetAbilityIconDefaultColour*" data-overload></a>
+
+  <h3 id="InscryptionCommunityPatch_Card_ActivatedAbilityIconFix_SetAbilityIconDefaultColour_DiskCardGame_AbilityIconInteractable_UnityEngine_Color_System_Boolean_" data-uid="InscryptionCommunityPatch.Card.ActivatedAbilityIconFix.SetAbilityIconDefaultColour(DiskCardGame.AbilityIconInteractable,UnityEngine.Color,System.Boolean)">
+  SetAbilityIconDefaultColour(AbilityIconInteractable, Color, bool)
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionCommunityPatch/Card/ActivatedAbilityIconFix.cs/#L67"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary">
+    <h4>Summary</h4>
+    <p>The following is a brief description of what this member does, and what it is meant for: </p>
+  <p>Determines the colour of the given <span class="xref">DiskCardGame.AbilityIconInteractable</span>'s icon, while supporting dynamic colouring for 3D activated sigil icons.</p>
+
+  </div>
+
+
+  <h4 id="InscryptionCommunityPatch_Card_ActivatedAbilityIconFix_SetAbilityIconDefaultColour_DiskCardGame_AbilityIconInteractable_UnityEngine_Color_System_Boolean__syntax">
+    Syntax
+  </h4>
+  <p>The following codeblock is the declaration syntax of this member found in the code: </p>
+
+  <div class="codewrapper">
+    <pre><code class="lang- hljs">public static void SetAbilityIconDefaultColour(AbilityIconInteractable abilityIconInteractable, Color color, bool inConduitCircuit)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <p>The following table is a full list of parameters used by this member, in the form of <code>type, name | description</code> for your ease of convenience, if you don't know what a given type is, you can click it and it will link to its definition at the associated documentation. The table is below: </p>
+
+  <table class="api-parameters">
+    <thead>
+      <tr>
+        <th>Name</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+
+    <tbody>
+
+      <tr>
+        <td>
+          <div class="parameter-type">
+          <span class="xref">AbilityIconInteractable</span>
+          </div>
+          <div class="parametername">
+          abilityIconInteractable
+          </div>
+        </td>
+        <td><p>The <span class="xref">DiskCardGame.AbilityIconInteractable</span> whose icon we're colouring.</p>
+</td>
+      </tr>
+      <tr>
+        <td>
+          <div class="parameter-type">
+          <a class="xref" href="https://docs.unity3d.com/2019.4/Documentation/ScriptReference/Color.html">Color</a>
+          </div>
+          <div class="parametername">
+          color
+          </div>
+        </td>
+        <td><p>The default ability colour. This will be used if no override conditions are met.</p>
+</td>
+      </tr>
+      <tr>
+        <td>
+          <div class="parameter-type">
+          <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a>
+          </div>
+          <div class="parametername">
+          inConduitCircuit
+          </div>
+        </td>
+        <td><p>Whether the card with this ability is in a conduit circuit.</p>
+</td>
+      </tr>
+
+    </tbody>
+  </table>
+
+
+
+
+
+
 
 
 

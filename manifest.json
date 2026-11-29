@@ -3987,6 +3987,20 @@
     },
     {
       "type": "ManagedReference",
+      "source_relative_path": "api/InscryptionAPI.Card.CardRenderInfoManager.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/InscryptionAPI.Card.CardRenderInfoManager.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "InscryptionAPI.Card.CardRenderInfoManager",
+      "Summary": "<p sourcefile=\"api/InscryptionAPI.Card.CardRenderInfoManager.yml\" sourcestartlinenumber=\"1\">Helper class that adds patchable methods for easily modifying a card's <xref href=\"DiskCardGame.CardRenderInfo\" data-throw-if-not-resolved=\"false\"></xref> data during runtime.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
       "source_relative_path": "api/InscryptionAPI.Card.CostProperties.CostProperties.RefreshCostMonoBehaviour.yml",
       "output": {
         ".html": {
@@ -7142,7 +7156,7 @@
       "Uid": null,
       "IsMRef": true,
       "Title": "InscryptionCommunityPatch.Card.ActivatedAbilityHandler3D",
-      "Summary": "<p sourcefile=\"community/InscryptionCommunityPatch.Card.ActivatedAbilityHandler3D.yml\" sourcestartlinenumber=\"1\">Fixes the Activated Ability handler in 3D Environments.</p>\n"
+      "Summary": "<p sourcefile=\"community/InscryptionCommunityPatch.Card.ActivatedAbilityHandler3D.yml\" sourcestartlinenumber=\"1\">Handles activated abilities outside Act 2 to make them function correctly.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -7156,7 +7170,7 @@
       "Uid": null,
       "IsMRef": true,
       "Title": "InscryptionCommunityPatch.Card.ActivatedAbilityIconFix",
-      "Summary": "<p sourcefile=\"community/InscryptionCommunityPatch.Card.ActivatedAbilityIconFix.yml\" sourcestartlinenumber=\"1\">Fixes related to Activated Ability Icons.</p>\n"
+      "Summary": "<p sourcefile=\"community/InscryptionCommunityPatch.Card.ActivatedAbilityIconFix.yml\" sourcestartlinenumber=\"1\">Fixes activated abilities not working outside Act 2.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -7170,7 +7184,7 @@
       "Uid": null,
       "IsMRef": true,
       "Title": "InscryptionCommunityPatch.Card.ActivatedAbilityIconInteractable",
-      "Summary": "<p sourcefile=\"community/InscryptionCommunityPatch.Card.ActivatedAbilityIconInteractable.yml\" sourcestartlinenumber=\"1\">Fixes related to how Activated Ability Interactable's are rendered on cards.</p>\n"
+      "Summary": "<p sourcefile=\"community/InscryptionCommunityPatch.Card.ActivatedAbilityIconInteractable.yml\" sourcestartlinenumber=\"1\">An interactable object attached to activated ability icons to make them function when clicked using main input (default left-click on keyboard).</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -7352,7 +7366,7 @@
       "Uid": null,
       "IsMRef": true,
       "Title": "InscryptionCommunityPatch.Card.Part3CardCostRender",
-      "Summary": null
+      "Summary": "<p sourcefile=\"community/InscryptionCommunityPatch.Card.Part3CardCostRender.yml\" sourcestartlinenumber=\"1\">Modifies how card costs are rendered in Act 3 to add support for mixed costs and custom costs.\nAlso reduces the size of card costs so they take up less space on the card.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -7366,7 +7380,7 @@
       "Uid": null,
       "IsMRef": true,
       "Title": "InscryptionCommunityPatch.Card.PassiveAttackBuffPatches",
-      "Summary": null
+      "Summary": "<p sourcefile=\"community/InscryptionCommunityPatch.Card.PassiveAttackBuffPatches.yml\" sourcestartlinenumber=\"1\">This patch handles things related to Attack and Health Buff's in a Passive regard.</p>\n"
     },
     {
       "type": "ManagedReference",

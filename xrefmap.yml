@@ -9734,6 +9734,66 @@ references:
   isSpec: "True"
   fullName: InscryptionAPI.Card.CardModificationInfoManager.SyncCardMods
   nameWithType: CardModificationInfoManager.SyncCardMods
+- uid: InscryptionAPI.Card.CardRenderInfoManager
+  name: CardRenderInfoManager
+  href: api/InscryptionAPI.Card.CardRenderInfoManager.html
+  commentId: T:InscryptionAPI.Card.CardRenderInfoManager
+  fullName: InscryptionAPI.Card.CardRenderInfoManager
+  nameWithType: CardRenderInfoManager
+- uid: InscryptionAPI.Card.CardRenderInfoManager.HasAttackBuffs(DiskCardGame.PlayableCard)
+  name: HasAttackBuffs(PlayableCard)
+  href: api/InscryptionAPI.Card.CardRenderInfoManager.html#InscryptionAPI_Card_CardRenderInfoManager_HasAttackBuffs_DiskCardGame_PlayableCard_
+  commentId: M:InscryptionAPI.Card.CardRenderInfoManager.HasAttackBuffs(DiskCardGame.PlayableCard)
+  fullName: InscryptionAPI.Card.CardRenderInfoManager.HasAttackBuffs(DiskCardGame.PlayableCard)
+  nameWithType: CardRenderInfoManager.HasAttackBuffs(PlayableCard)
+- uid: InscryptionAPI.Card.CardRenderInfoManager.HasAttackBuffs*
+  name: HasAttackBuffs
+  href: api/InscryptionAPI.Card.CardRenderInfoManager.html#InscryptionAPI_Card_CardRenderInfoManager_HasAttackBuffs_
+  commentId: Overload:InscryptionAPI.Card.CardRenderInfoManager.HasAttackBuffs
+  isSpec: "True"
+  fullName: InscryptionAPI.Card.CardRenderInfoManager.HasAttackBuffs
+  nameWithType: CardRenderInfoManager.HasAttackBuffs
+- uid: InscryptionAPI.Card.CardRenderInfoManager.ModifyAttackTextColour
+  name: ModifyAttackTextColour
+  href: api/InscryptionAPI.Card.CardRenderInfoManager.html#InscryptionAPI_Card_CardRenderInfoManager_ModifyAttackTextColour
+  commentId: E:InscryptionAPI.Card.CardRenderInfoManager.ModifyAttackTextColour
+  fullName: InscryptionAPI.Card.CardRenderInfoManager.ModifyAttackTextColour
+  nameWithType: CardRenderInfoManager.ModifyAttackTextColour
+- uid: InscryptionAPI.Card.CardRenderInfoManager.ModifyHealthTextColour
+  name: ModifyHealthTextColour
+  href: api/InscryptionAPI.Card.CardRenderInfoManager.html#InscryptionAPI_Card_CardRenderInfoManager_ModifyHealthTextColour
+  commentId: E:InscryptionAPI.Card.CardRenderInfoManager.ModifyHealthTextColour
+  fullName: InscryptionAPI.Card.CardRenderInfoManager.ModifyHealthTextColour
+  nameWithType: CardRenderInfoManager.ModifyHealthTextColour
+- uid: InscryptionAPI.Card.CardRenderInfoManager.UpdateAttackColour(DiskCardGame.PlayableCard)
+  name: UpdateAttackColour(PlayableCard)
+  href: api/InscryptionAPI.Card.CardRenderInfoManager.html#InscryptionAPI_Card_CardRenderInfoManager_UpdateAttackColour_DiskCardGame_PlayableCard_
+  commentId: M:InscryptionAPI.Card.CardRenderInfoManager.UpdateAttackColour(DiskCardGame.PlayableCard)
+  fullName: InscryptionAPI.Card.CardRenderInfoManager.UpdateAttackColour(DiskCardGame.PlayableCard)
+  nameWithType: CardRenderInfoManager.UpdateAttackColour(PlayableCard)
+- uid: InscryptionAPI.Card.CardRenderInfoManager.UpdateAttackColour*
+  name: UpdateAttackColour
+  href: api/InscryptionAPI.Card.CardRenderInfoManager.html#InscryptionAPI_Card_CardRenderInfoManager_UpdateAttackColour_
+  commentId: Overload:InscryptionAPI.Card.CardRenderInfoManager.UpdateAttackColour
+  isSpec: "True"
+  fullName: InscryptionAPI.Card.CardRenderInfoManager.UpdateAttackColour
+  nameWithType: CardRenderInfoManager.UpdateAttackColour
+- uid: InscryptionAPI.Card.CardRenderInfoManager.UpdateHealthColour(DiskCardGame.CardRenderInfo,DiskCardGame.PlayableCard,System.Boolean)
+  name: UpdateHealthColour(CardRenderInfo, PlayableCard, bool)
+  href: api/InscryptionAPI.Card.CardRenderInfoManager.html#InscryptionAPI_Card_CardRenderInfoManager_UpdateHealthColour_DiskCardGame_CardRenderInfo_DiskCardGame_PlayableCard_System_Boolean_
+  commentId: M:InscryptionAPI.Card.CardRenderInfoManager.UpdateHealthColour(DiskCardGame.CardRenderInfo,DiskCardGame.PlayableCard,System.Boolean)
+  name.vb: UpdateHealthColour(CardRenderInfo, PlayableCard, Boolean)
+  fullName: InscryptionAPI.Card.CardRenderInfoManager.UpdateHealthColour(DiskCardGame.CardRenderInfo, DiskCardGame.PlayableCard, bool)
+  fullName.vb: InscryptionAPI.Card.CardRenderInfoManager.UpdateHealthColour(DiskCardGame.CardRenderInfo, DiskCardGame.PlayableCard, Boolean)
+  nameWithType: CardRenderInfoManager.UpdateHealthColour(CardRenderInfo, PlayableCard, bool)
+  nameWithType.vb: CardRenderInfoManager.UpdateHealthColour(CardRenderInfo, PlayableCard, Boolean)
+- uid: InscryptionAPI.Card.CardRenderInfoManager.UpdateHealthColour*
+  name: UpdateHealthColour
+  href: api/InscryptionAPI.Card.CardRenderInfoManager.html#InscryptionAPI_Card_CardRenderInfoManager_UpdateHealthColour_
+  commentId: Overload:InscryptionAPI.Card.CardRenderInfoManager.UpdateHealthColour
+  isSpec: "True"
+  fullName: InscryptionAPI.Card.CardRenderInfoManager.UpdateHealthColour
+  nameWithType: CardRenderInfoManager.UpdateHealthColour
 - uid: InscryptionAPI.Card.CostProperties
   name: InscryptionAPI.Card.CostProperties
   href: api/InscryptionAPI.Card.CostProperties.html
@@ -25500,6 +25560,15 @@ references:
   fullName.vb: InscryptionCommunityPatch.Card.ActivatedAbilityHandler3D.UpdateInteractableList(System.Collections.Generic.List(Of DiskCardGame.AbilityIconInteractable))
   nameWithType: ActivatedAbilityHandler3D.UpdateInteractableList(List<AbilityIconInteractable>)
   nameWithType.vb: ActivatedAbilityHandler3D.UpdateInteractableList(List(Of AbilityIconInteractable))
+- uid: InscryptionCommunityPatch.Card.ActivatedAbilityHandler3D.UpdateInteractableList(System.Collections.Generic.List{DiskCardGame.AbilityIconInteractable},System.Collections.Generic.List{DiskCardGame.AbilityIconInteractable})
+  name: UpdateInteractableList(List<AbilityIconInteractable>, List<AbilityIconInteractable>)
+  href: community/InscryptionCommunityPatch.Card.ActivatedAbilityHandler3D.html#InscryptionCommunityPatch_Card_ActivatedAbilityHandler3D_UpdateInteractableList_System_Collections_Generic_List_DiskCardGame_AbilityIconInteractable__System_Collections_Generic_List_DiskCardGame_AbilityIconInteractable__
+  commentId: M:InscryptionCommunityPatch.Card.ActivatedAbilityHandler3D.UpdateInteractableList(System.Collections.Generic.List{DiskCardGame.AbilityIconInteractable},System.Collections.Generic.List{DiskCardGame.AbilityIconInteractable})
+  name.vb: UpdateInteractableList(List(Of AbilityIconInteractable), List(Of AbilityIconInteractable))
+  fullName: InscryptionCommunityPatch.Card.ActivatedAbilityHandler3D.UpdateInteractableList(System.Collections.Generic.List<DiskCardGame.AbilityIconInteractable>, System.Collections.Generic.List<DiskCardGame.AbilityIconInteractable>)
+  fullName.vb: InscryptionCommunityPatch.Card.ActivatedAbilityHandler3D.UpdateInteractableList(System.Collections.Generic.List(Of DiskCardGame.AbilityIconInteractable), System.Collections.Generic.List(Of DiskCardGame.AbilityIconInteractable))
+  nameWithType: ActivatedAbilityHandler3D.UpdateInteractableList(List<AbilityIconInteractable>, List<AbilityIconInteractable>)
+  nameWithType.vb: ActivatedAbilityHandler3D.UpdateInteractableList(List(Of AbilityIconInteractable), List(Of AbilityIconInteractable))
 - uid: InscryptionCommunityPatch.Card.ActivatedAbilityHandler3D.UpdateInteractableList*
   name: UpdateInteractableList
   href: community/InscryptionCommunityPatch.Card.ActivatedAbilityHandler3D.html#InscryptionCommunityPatch_Card_ActivatedAbilityHandler3D_UpdateInteractableList_
@@ -25525,6 +25594,22 @@ references:
   commentId: T:InscryptionCommunityPatch.Card.ActivatedAbilityIconFix
   fullName: InscryptionCommunityPatch.Card.ActivatedAbilityIconFix
   nameWithType: ActivatedAbilityIconFix
+- uid: InscryptionCommunityPatch.Card.ActivatedAbilityIconFix.SetAbilityIconDefaultColour(DiskCardGame.AbilityIconInteractable,UnityEngine.Color,System.Boolean)
+  name: SetAbilityIconDefaultColour(AbilityIconInteractable, Color, bool)
+  href: community/InscryptionCommunityPatch.Card.ActivatedAbilityIconFix.html#InscryptionCommunityPatch_Card_ActivatedAbilityIconFix_SetAbilityIconDefaultColour_DiskCardGame_AbilityIconInteractable_UnityEngine_Color_System_Boolean_
+  commentId: M:InscryptionCommunityPatch.Card.ActivatedAbilityIconFix.SetAbilityIconDefaultColour(DiskCardGame.AbilityIconInteractable,UnityEngine.Color,System.Boolean)
+  name.vb: SetAbilityIconDefaultColour(AbilityIconInteractable, Color, Boolean)
+  fullName: InscryptionCommunityPatch.Card.ActivatedAbilityIconFix.SetAbilityIconDefaultColour(DiskCardGame.AbilityIconInteractable, UnityEngine.Color, bool)
+  fullName.vb: InscryptionCommunityPatch.Card.ActivatedAbilityIconFix.SetAbilityIconDefaultColour(DiskCardGame.AbilityIconInteractable, UnityEngine.Color, Boolean)
+  nameWithType: ActivatedAbilityIconFix.SetAbilityIconDefaultColour(AbilityIconInteractable, Color, bool)
+  nameWithType.vb: ActivatedAbilityIconFix.SetAbilityIconDefaultColour(AbilityIconInteractable, Color, Boolean)
+- uid: InscryptionCommunityPatch.Card.ActivatedAbilityIconFix.SetAbilityIconDefaultColour*
+  name: SetAbilityIconDefaultColour
+  href: community/InscryptionCommunityPatch.Card.ActivatedAbilityIconFix.html#InscryptionCommunityPatch_Card_ActivatedAbilityIconFix_SetAbilityIconDefaultColour_
+  commentId: Overload:InscryptionCommunityPatch.Card.ActivatedAbilityIconFix.SetAbilityIconDefaultColour
+  isSpec: "True"
+  fullName: InscryptionCommunityPatch.Card.ActivatedAbilityIconFix.SetAbilityIconDefaultColour
+  nameWithType: ActivatedAbilityIconFix.SetAbilityIconDefaultColour
 - uid: InscryptionCommunityPatch.Card.ActivatedAbilityIconInteractable
   name: ActivatedAbilityIconInteractable
   href: community/InscryptionCommunityPatch.Card.ActivatedAbilityIconInteractable.html
@@ -25570,6 +25655,44 @@ references:
   isSpec: "True"
   fullName: InscryptionCommunityPatch.Card.ActivatedAbilityIconInteractable.AssignAbility
   nameWithType: ActivatedAbilityIconInteractable.AssignAbility
+- uid: InscryptionCommunityPatch.Card.ActivatedAbilityIconInteractable.CurrentColourOverride
+  name: CurrentColourOverride
+  href: community/InscryptionCommunityPatch.Card.ActivatedAbilityIconInteractable.html#InscryptionCommunityPatch_Card_ActivatedAbilityIconInteractable_CurrentColourOverride
+  commentId: P:InscryptionCommunityPatch.Card.ActivatedAbilityIconInteractable.CurrentColourOverride
+  fullName: InscryptionCommunityPatch.Card.ActivatedAbilityIconInteractable.CurrentColourOverride
+  nameWithType: ActivatedAbilityIconInteractable.CurrentColourOverride
+- uid: InscryptionCommunityPatch.Card.ActivatedAbilityIconInteractable.CurrentColourOverride*
+  name: CurrentColourOverride
+  href: community/InscryptionCommunityPatch.Card.ActivatedAbilityIconInteractable.html#InscryptionCommunityPatch_Card_ActivatedAbilityIconInteractable_CurrentColourOverride_
+  commentId: Overload:InscryptionCommunityPatch.Card.ActivatedAbilityIconInteractable.CurrentColourOverride
+  isSpec: "True"
+  fullName: InscryptionCommunityPatch.Card.ActivatedAbilityIconInteractable.CurrentColourOverride
+  nameWithType: ActivatedAbilityIconInteractable.CurrentColourOverride
+- uid: InscryptionCommunityPatch.Card.ActivatedAbilityIconInteractable.EnterColour
+  name: EnterColour
+  href: community/InscryptionCommunityPatch.Card.ActivatedAbilityIconInteractable.html#InscryptionCommunityPatch_Card_ActivatedAbilityIconInteractable_EnterColour
+  commentId: P:InscryptionCommunityPatch.Card.ActivatedAbilityIconInteractable.EnterColour
+  fullName: InscryptionCommunityPatch.Card.ActivatedAbilityIconInteractable.EnterColour
+  nameWithType: ActivatedAbilityIconInteractable.EnterColour
+- uid: InscryptionCommunityPatch.Card.ActivatedAbilityIconInteractable.EnterColour*
+  name: EnterColour
+  href: community/InscryptionCommunityPatch.Card.ActivatedAbilityIconInteractable.html#InscryptionCommunityPatch_Card_ActivatedAbilityIconInteractable_EnterColour_
+  commentId: Overload:InscryptionCommunityPatch.Card.ActivatedAbilityIconInteractable.EnterColour
+  isSpec: "True"
+  fullName: InscryptionCommunityPatch.Card.ActivatedAbilityIconInteractable.EnterColour
+  nameWithType: ActivatedAbilityIconInteractable.EnterColour
+- uid: InscryptionCommunityPatch.Card.ActivatedAbilityIconInteractable.ModifyOnEnterColour
+  name: ModifyOnEnterColour
+  href: community/InscryptionCommunityPatch.Card.ActivatedAbilityIconInteractable.html#InscryptionCommunityPatch_Card_ActivatedAbilityIconInteractable_ModifyOnEnterColour
+  commentId: E:InscryptionCommunityPatch.Card.ActivatedAbilityIconInteractable.ModifyOnEnterColour
+  fullName: InscryptionCommunityPatch.Card.ActivatedAbilityIconInteractable.ModifyOnEnterColour
+  nameWithType: ActivatedAbilityIconInteractable.ModifyOnEnterColour
+- uid: InscryptionCommunityPatch.Card.ActivatedAbilityIconInteractable.ModifyOnSelectColour
+  name: ModifyOnSelectColour
+  href: community/InscryptionCommunityPatch.Card.ActivatedAbilityIconInteractable.html#InscryptionCommunityPatch_Card_ActivatedAbilityIconInteractable_ModifyOnSelectColour
+  commentId: E:InscryptionCommunityPatch.Card.ActivatedAbilityIconInteractable.ModifyOnSelectColour
+  fullName: InscryptionCommunityPatch.Card.ActivatedAbilityIconInteractable.ModifyOnSelectColour
+  nameWithType: ActivatedAbilityIconInteractable.ModifyOnSelectColour
 - uid: InscryptionCommunityPatch.Card.ActivatedAbilityIconInteractable.OnCursorDrag
   name: OnCursorDrag()
   href: community/InscryptionCommunityPatch.Card.ActivatedAbilityIconInteractable.html#InscryptionCommunityPatch_Card_ActivatedAbilityIconInteractable_OnCursorDrag
@@ -25635,12 +25758,25 @@ references:
   isSpec: "True"
   fullName: InscryptionCommunityPatch.Card.ActivatedAbilityIconInteractable.OnCursorSelectStart
   nameWithType: ActivatedAbilityIconInteractable.OnCursorSelectStart
-- uid: InscryptionCommunityPatch.Card.ActivatedAbilityIconInteractable.SetColor(UnityEngine.Color)
-  name: SetColor(Color)
-  href: community/InscryptionCommunityPatch.Card.ActivatedAbilityIconInteractable.html#InscryptionCommunityPatch_Card_ActivatedAbilityIconInteractable_SetColor_UnityEngine_Color_
-  commentId: M:InscryptionCommunityPatch.Card.ActivatedAbilityIconInteractable.SetColor(UnityEngine.Color)
-  fullName: InscryptionCommunityPatch.Card.ActivatedAbilityIconInteractable.SetColor(UnityEngine.Color)
-  nameWithType: ActivatedAbilityIconInteractable.SetColor(Color)
+- uid: InscryptionCommunityPatch.Card.ActivatedAbilityIconInteractable.SelectedColour
+  name: SelectedColour
+  href: community/InscryptionCommunityPatch.Card.ActivatedAbilityIconInteractable.html#InscryptionCommunityPatch_Card_ActivatedAbilityIconInteractable_SelectedColour
+  commentId: P:InscryptionCommunityPatch.Card.ActivatedAbilityIconInteractable.SelectedColour
+  fullName: InscryptionCommunityPatch.Card.ActivatedAbilityIconInteractable.SelectedColour
+  nameWithType: ActivatedAbilityIconInteractable.SelectedColour
+- uid: InscryptionCommunityPatch.Card.ActivatedAbilityIconInteractable.SelectedColour*
+  name: SelectedColour
+  href: community/InscryptionCommunityPatch.Card.ActivatedAbilityIconInteractable.html#InscryptionCommunityPatch_Card_ActivatedAbilityIconInteractable_SelectedColour_
+  commentId: Overload:InscryptionCommunityPatch.Card.ActivatedAbilityIconInteractable.SelectedColour
+  isSpec: "True"
+  fullName: InscryptionCommunityPatch.Card.ActivatedAbilityIconInteractable.SelectedColour
+  nameWithType: ActivatedAbilityIconInteractable.SelectedColour
+- uid: InscryptionCommunityPatch.Card.ActivatedAbilityIconInteractable.SetColor(System.Nullable{UnityEngine.Color})
+  name: SetColor(Color?)
+  href: community/InscryptionCommunityPatch.Card.ActivatedAbilityIconInteractable.html#InscryptionCommunityPatch_Card_ActivatedAbilityIconInteractable_SetColor_System_Nullable_UnityEngine_Color__
+  commentId: M:InscryptionCommunityPatch.Card.ActivatedAbilityIconInteractable.SetColor(System.Nullable{UnityEngine.Color})
+  fullName: InscryptionCommunityPatch.Card.ActivatedAbilityIconInteractable.SetColor(UnityEngine.Color?)
+  nameWithType: ActivatedAbilityIconInteractable.SetColor(Color?)
 - uid: InscryptionCommunityPatch.Card.ActivatedAbilityIconInteractable.SetColor*
   name: SetColor
   href: community/InscryptionCommunityPatch.Card.ActivatedAbilityIconInteractable.html#InscryptionCommunityPatch_Card_ActivatedAbilityIconInteractable_SetColor_
