@@ -4,16 +4,16 @@
     <meta charset="utf-8">
 
 
-    <title> | InscryptionAPI </title>
+    <title>Extended Properties | InscryptionAPI </title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="title" content=" | InscryptionAPI ">
+    <meta name="title" content="Extended Properties | InscryptionAPI ">
 
 
 
     <!-- Open Graph / Discord Embeds -->
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="InscryptionAPI">
-    <meta property="og:title" content="">
+    <meta property="og:title" content="Extended Properties">
 
 
 
@@ -21,7 +21,7 @@
 
     <!-- Twitter / Large Preview -->
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="">
+    <meta name="twitter:title" content="Extended Properties">
 
 
 
@@ -349,11 +349,10 @@
             </div>
 
             <article data-uid="">
+<h1 id="extended-properties">Extended Properties</h1>
 
-<h2 id="customextended-properties">Custom/Extended Properties</h2>
-<hr>
-<p>The API implements a system of custom properties that you can add to CardInfo's, AbilityInfo's, and CardModificationInfo's, and then retrieve them as needed.</p>
-<p>In the same way that you can use Evolve parameters to make the evolve ability work, or the Ice Cube parameters to make the IceCube ability work, this can allow you to set custom parameters to make your custom abilities work.</p>
+<p>The API implements a system of custom properties that you can add to <code>CardInfo</code>'s, <code>AbilityInfo</code>'s, and <code>CardModificationInfo</code>'s, and then retrieve them as needed.</p>
+<p>In the same way that you can use <code>Evolve</code> parameters to make the evolve ability work, or the Ice Cube parameters to make the <code>IceCube</code> ability work, this can allow you to set custom parameters to make your custom abilities work.</p>
 <pre><code class="lang-c#">
 // adding a custom property to a CardInfo
 CardInfo sample = CardLoader.CardByName(&quot;MyCustomCard&quot;);
@@ -361,11 +360,11 @@ sample.SetExtendedProperty(&quot;CustomPropertyName&quot;, &quot;CustomPropertyV
 
 string propValue = sample.GetExtendedProperty(&quot;CustomPropertyName&quot;);
 </code></pre>
-<h3 id="reserved-properties">Reserved Properties</h3>
+<h2 id="reserved-properties">Reserved Properties</h2>
 <p>Some extended properties are reserved by the API for certain uses.
 The following are some extension properties you can use for your cards.</p>
-<p>If you're using C# you can set these properties using their respective setter method, and can retrieve these properties with the appropritate getter method.
-For JsonLoader users, these properties can be accessed using the same method as accessing any other extended property.</p>
+<p>If you're using C# you can set these properties using their respective setter method, and can retrieve these properties with the appropriate getter method.
+For JSONLoader users, these properties can be accessed using the same method as accessing any other extended property.</p>
 <p><strong>NOTE THAT THE NAMES ARE CASE-SENSITIVE.</strong></p>
 <table>
 <thead>
@@ -379,58 +378,58 @@ For JsonLoader users, these properties can be accessed using the same method as 
 </thead>
 <tbody>
 <tr>
-<td>TriggersOncePerStack</td>
-<td>AbilityInfo</td>
-<td>Boolean</td>
+<td><code>TriggersOncePerStack</code></td>
+<td><code>AbilityInfo</code></td>
+<td><code>Boolean</code></td>
 <td>If the ability should trigger twice when the card evolves.</td>
-<td>SetTriggersOncePerStack</td>
+<td><code>SetTriggersOncePerStack</code></td>
 </tr>
 <tr>
-<td>HideSingleStacks</td>
-<td>AbilityInfo</td>
-<td>Boolean</td>
+<td><code>HideSingleStacks</code></td>
+<td><code>AbilityInfo</code></td>
+<td><code>Boolean</code></td>
 <td>If making an ability hidden should hide all of an ability's stacks or only one per.</td>
-<td>SetHideSingleStacks</td>
+<td><code>SetHideSingleStacks</code></td>
 </tr>
 <tr>
-<td>AffectedByTidalLock</td>
-<td>CardInfo</td>
-<td>Boolean</td>
+<td><code>AffectedByTidalLock</code></td>
+<td><code>CardInfo</code></td>
+<td><code>Boolean</code></td>
 <td>If the card should be killed by the effect of Tidal Lock.</td>
-<td>SetAffectedByTidalLock</td>
+<td><code>SetAffectedByTidalLock</code></td>
 </tr>
 <tr>
-<td>TransformerCardId</td>
-<td>CardInfo</td>
-<td>String</td>
+<td><code>TransformerCardId</code></td>
+<td><code>CardInfo</code></td>
+<td><code>String</code></td>
 <td>The name of the card this card will transform into when it has the Transformer sigil.</td>
-<td>SetTransformerCardId</td>
+<td><code>SetTransformerCardId</code></td>
 </tr>
 <tr>
-<td>RemoveGreenGem</td>
-<td>CardModificationInfo</td>
-<td>Boolean</td>
+<td><code>RemoveGreenGem</code></td>
+<td><code>CardModificationInfo</code></td>
+<td><code>Boolean</code></td>
 <td>Removes the Green Mox from the card.</td>
-<td>RemoveGreenGemCost*</td>
+<td><code>RemoveGreenGemCost</code>*</td>
 </tr>
 <tr>
-<td>RemoveOrangeGem</td>
-<td>CardModificationInfo</td>
-<td>Boolean</td>
+<td><code>RemoveOrangeGem</code></td>
+<td><code>CardModificationInfo</code></td>
+<td><code>Boolean</code></td>
 <td>Removes the Green Mox from the card.</td>
-<td>RemoveOrangeGemCost*</td>
+<td><code>RemoveOrangeGemCost</code>*</td>
 </tr>
 <tr>
-<td>RemoveBlueGem</td>
-<td>CardModificationInfo</td>
-<td>Boolean</td>
+<td><code>RemoveBlueGem</code></td>
+<td><code>CardModificationInfo</code></td>
+<td><code>Boolean</code></td>
 <td>Removes the Green Mox from the card.</td>
-<td>RemoveBlueGemCost*</td>
+<td><code>RemoveBlueGemCost</code>*</td>
 </tr>
 </tbody>
 </table>
 <ul>
-<li>You can also use RemoveGemsCost to remove multiple gems at once</li>
+<li>You can also use <code>RemoveGemsCost</code> to remove multiple gems at once</li>
 </ul>
 
 </article>

@@ -4,16 +4,16 @@
     <meta charset="utf-8">
 
 
-    <title> | InscryptionAPI </title>
+    <title>Triggers and Order of Operations | InscryptionAPI </title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="title" content=" | InscryptionAPI ">
+    <meta name="title" content="Triggers and Order of Operations | InscryptionAPI ">
 
 
 
     <!-- Open Graph / Discord Embeds -->
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="InscryptionAPI">
-    <meta property="og:title" content="">
+    <meta property="og:title" content="Triggers and Order of Operations">
 
 
 
@@ -21,7 +21,7 @@
 
     <!-- Twitter / Large Preview -->
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="">
+    <meta name="twitter:title" content="Triggers and Order of Operations">
 
 
 
@@ -349,12 +349,12 @@
             </div>
 
             <article data-uid="">
+<h1 id="triggers-and-order-of-operations">Triggers and Order of Operations</h1>
 
-<h2 id="triggers-and-order-of-operations">Triggers and Order of Operations</h2>
 <p>This article is for modders looking for specific information on the order triggers are called in various contexts.
 The information presented here is fairly technical and dry, and assumes you have an understanding of how Inscryption's code works.</p>
 <p>Triggers are listed in the order they are called, with the first entry being the first trigger called and the last entry being the last trigger called.</p>
-<p>Custom triggers start with the letter 'I' and are implemented via interfaces, and the rest are vanilla triggers.</p>
+<p>Custom triggers start with the letter <code>I</code> and are implemented via interfaces, and the rest are vanilla triggers.</p>
 <h2 id="card-damage">Card Damage</h2>
 <p>Handled by <code>PlayableCard.TakeDamage</code>, <code>ShieldManager.TriggerBreakShield</code>, and <code>ShieldManager.BreakShield</code>.</p>
 <p>Cards with shields only call the first four triggers listed.</p>
@@ -367,31 +367,31 @@ The information presented here is fairly technical and dry, and assumes you have
 </thead>
 <tbody>
 <tr>
-<td style="text-align: left;">IModifyDamageTaken</td>
+<td style="text-align: left;"><code>IModifyDamageTaken</code></td>
 <td style="text-align: left;">Sets the damage amount to the returned value</td>
 </tr>
 <tr>
-<td style="text-align: left;">IPreTakeDamage</td>
+<td style="text-align: left;"><code>IPreTakeDamage</code></td>
 <td style="text-align: left;">Called before shields are checked</td>
 </tr>
 <tr>
-<td style="text-align: left;">IShieldPreventedDamage</td>
+<td style="text-align: left;"><code>IShieldPreventedDamage</code></td>
 <td style="text-align: left;">Only called when a card has a shield</td>
 </tr>
 <tr>
-<td style="text-align: left;">IShieldPreventedDamageInHand</td>
+<td style="text-align: left;"><code>IShieldPreventedDamageInHand</code></td>
 <td style="text-align: left;">Only called when a card has a shield <br><br> Called on cards in the player's hand</td>
 </tr>
 <tr>
-<td style="text-align: left;">OnTakeDamage</td>
+<td style="text-align: left;"><code>OnTakeDamage</code></td>
 <td style="text-align: left;">Called for cards without shields</td>
 </tr>
 <tr>
-<td style="text-align: left;">OtherCardDealtDamage</td>
+<td style="text-align: left;"><code>OtherCardDealtDamage</code></td>
 <td style="text-align: left;">Called after <code>PlayableCard.Die</code></td>
 </tr>
 <tr>
-<td style="text-align: left;">IOnOtherCardDealtDamageInHand</td>
+<td style="text-align: left;"><code>IOnOtherCardDealtDamageInHand</code></td>
 <td style="text-align: left;">Called on card's in the player's hand</td>
 </tr>
 </tbody>
@@ -407,23 +407,23 @@ The information presented here is fairly technical and dry, and assumes you have
 </thead>
 <tbody>
 <tr>
-<td style="text-align: left;">OnPreDeathAnimation</td>
+<td style="text-align: left;"><code>OnPreDeathAnimation</code></td>
 <td style="text-align: left;"></td>
 </tr>
 <tr>
-<td style="text-align: left;">OnOtherCardPreDeath</td>
+<td style="text-align: left;"><code>OnOtherCardPreDeath</code></td>
 <td style="text-align: left;"></td>
 </tr>
 <tr>
-<td style="text-align: left;">IOnOtherCardPreDeathInHand</td>
+<td style="text-align: left;"><code>IOnOtherCardPreDeathInHand</code></td>
 <td style="text-align: left;">Called on cards in the player's hand</td>
 </tr>
 <tr>
-<td style="text-align: left;">OnOtherCardDie</td>
+<td style="text-align: left;"><code>OnOtherCardDie</code></td>
 <td style="text-align: left;"></td>
 </tr>
 <tr>
-<td style="text-align: left;">IOnOtherCardDieInHand</td>
+<td style="text-align: left;"><code>IOnOtherCardDieInHand</code></td>
 <td style="text-align: left;">Called on cards in the player's hand</td>
 </tr>
 </tbody>
@@ -439,19 +439,19 @@ The information presented here is fairly technical and dry, and assumes you have
 </thead>
 <tbody>
 <tr>
-<td style="text-align: left;">OnDrawn</td>
+<td style="text-align: left;"><code>OnDrawn</code></td>
 <td style="text-align: left;">Called before a card is added to <code>cardsInHand</code></td>
 </tr>
 <tr>
-<td style="text-align: left;">OnOtherCardDrawn</td>
+<td style="text-align: left;"><code>OnOtherCardDrawn</code></td>
 <td style="text-align: left;">Called before a card is added to <code>cardsInHand</code></td>
 </tr>
 <tr>
-<td style="text-align: left;">IOnAddedToHand</td>
+<td style="text-align: left;"><code>IOnAddedToHand</code></td>
 <td style="text-align: left;">Called after a card is added to <code>cardsInHand</code></td>
 </tr>
 <tr>
-<td style="text-align: left;">IOtherCardAddedToHand</td>
+<td style="text-align: left;"><code>IOtherCardAddedToHand</code></td>
 <td style="text-align: left;">Called after a card is added to <code>cardsInHand</code></td>
 </tr>
 </tbody>
@@ -467,31 +467,31 @@ The information presented here is fairly technical and dry, and assumes you have
 </thead>
 <tbody>
 <tr>
-<td style="text-align: left;">OnOtherCardAssignedToSlot</td>
+<td style="text-align: left;"><code>OnOtherCardAssignedToSlot</code></td>
 <td style="text-align: left;"></td>
 </tr>
 <tr>
-<td style="text-align: left;">IOnCardAssignedToSlotContext</td>
+<td style="text-align: left;"><code>IOnCardAssignedToSlotContext</code></td>
 <td style="text-align: left;">Provides information on new and old slot</td>
 </tr>
 <tr>
-<td style="text-align: left;">IOnOtherCardAssignedToSlotInHand</td>
+<td style="text-align: left;"><code>IOnOtherCardAssignedToSlotInHand</code></td>
 <td style="text-align: left;">Called on cards in the player's hand</td>
 </tr>
 <tr>
-<td style="text-align: left;">IOnCardAssignedToSlotNoResolve</td>
+<td style="text-align: left;"><code>IOnCardAssignedToSlotNoResolve</code></td>
 <td style="text-align: left;">Only called if assigned card was already resolved</td>
 </tr>
 <tr>
-<td style="text-align: left;">OnResolveOnBoard</td>
+<td style="text-align: left;"><code>OnResolveOnBoard</code></td>
 <td style="text-align: left;">Called when a card is played from the hand or queue</td>
 </tr>
 <tr>
-<td style="text-align: left;">OnOtherCardResolve</td>
+<td style="text-align: left;"><code>OnOtherCardResolve</code></td>
 <td style="text-align: left;">Called when a card is played from the hand or queue</td>
 </tr>
 <tr>
-<td style="text-align: left;">IOnOtherCardResolveInHand</td>
+<td style="text-align: left;"><code>IOnOtherCardResolveInHand</code></td>
 <td style="text-align: left;">Called on cards in the player's hand <br><br> Called when a card is played from the hand or queue</td>
 </tr>
 </tbody>
@@ -508,77 +508,77 @@ The information presented here is fairly technical and dry, and assumes you have
 </thead>
 <tbody>
 <tr>
-<td style="text-align: left;">IOnBellRun</td>
+<td style="text-align: left;"><code>IOnBellRun</code></td>
 <td style="text-align: left;">Called before <code>DoCombatPhase</code></td>
 </tr>
 <tr>
-<td style="text-align: left;">IOnPreSlotAttackSequence</td>
+<td style="text-align: left;"><code>IOnPreSlotAttackSequence</code></td>
 <td style="text-align: left;">Called before <code>SlotAttackSequence</code></td>
 </tr>
 <tr>
-<td style="text-align: left;">IGetAttackingSlots</td>
+<td style="text-align: left;"><code>IGetAttackingSlots</code></td>
 <td style="text-align: left;">Adds return value to current list of attacking slots, can modify current list within the method</td>
 </tr>
 <tr>
-<td style="text-align: left;">ISetupAttackSequence</td>
+<td style="text-align: left;"><code>ISetupAttackSequence</code></td>
 <td style="text-align: left;">Replaces current list of targeted slots with return value<br><br>Called with priority <code>ReplacesDefaultOpposingSlot</code></td>
 </tr>
 <tr>
-<td style="text-align: left;">IGetOpposingSlots</td>
+<td style="text-align: left;"><code>IGetOpposingSlots</code></td>
 <td style="text-align: left;">Adds return value to current list of targeted slots, can modify current list within the method</td>
 </tr>
 <tr>
-<td style="text-align: left;">ISetupAttackSequence</td>
+<td style="text-align: left;"><code>ISetupAttackSequence</code></td>
 <td style="text-align: left;">Replaces current list of targeted slots with return value<br><br>Called with priority <code>Normal</code></td>
 </tr>
 <tr>
-<td style="text-align: left;">ISetupAttackSequence</td>
+<td style="text-align: left;"><code>ISetupAttackSequence</code></td>
 <td style="text-align: left;">Replaces current list of targeted slots with return value<br><br>Called with priority <code>BringsBackOpposingSlot</code></td>
 </tr>
 <tr>
-<td style="text-align: left;">ISetupAttackSequence</td>
+<td style="text-align: left;"><code>ISetupAttackSequence</code></td>
 <td style="text-align: left;">Replaces current list of targeted slots with return value<br><br>Called with priority <code>PostAdditionModification</code></td>
 </tr>
 <tr>
-<td style="text-align: left;">OnSlotTargetedForAttack</td>
+<td style="text-align: left;"><code>OnSlotTargetedForAttack</code></td>
 <td style="text-align: left;"></td>
 </tr>
 <tr>
-<td style="text-align: left;">IModifyDirectDamage</td>
+<td style="text-align: left;"><code>IModifyDirectDamage</code></td>
 <td style="text-align: left;">Called only if direct damage is being dealt<br><br>Sets the damage being dealt to the returned value</td>
 </tr>
 <tr>
-<td style="text-align: left;">OnDealDamageDirectly</td>
+<td style="text-align: left;"><code>OnDealDamageDirectly</code></td>
 <td style="text-align: left;"></td>
 </tr>
 <tr>
-<td style="text-align: left;">IOnCardDealtDamageDirectly</td>
+<td style="text-align: left;"><code>IOnCardDealtDamageDirectly</code></td>
 <td style="text-align: left;">Called for every card on the board</td>
 </tr>
 <tr>
-<td style="text-align: left;">OnCardGettingAttacked</td>
+<td style="text-align: left;"><code>OnCardGettingAttacked</code></td>
 <td style="text-align: left;">Called only if a card is being attacked</td>
 </tr>
 <tr>
-<td style="text-align: left;">IPostCardGettingAttacked</td>
+<td style="text-align: left;"><code>IPostCardGettingAttacked</code></td>
 <td style="text-align: left;"></td>
 </tr>
 <tr>
-<td style="text-align: left;">IOnPostSingularSlotAttackSlot</td>
+<td style="text-align: left;"><code>IOnPostSingularSlotAttackSlot</code></td>
 <td style="text-align: left;">Called after <code>SlotAttackSlot</code></td>
 </tr>
 <tr>
-<td style="text-align: left;">OnAttackEnded</td>
+<td style="text-align: left;"><code>OnAttackEnded</code></td>
 <td style="text-align: left;">Called after all cards have finished attacking</td>
 </tr>
 <tr>
-<td style="text-align: left;">IOnPostSlotAttackSequence</td>
+<td style="text-align: left;"><code>IOnPostSlotAttackSequence</code></td>
 <td style="text-align: left;">Called after <code>SlotAttackSequence</code></td>
 </tr>
 </tbody>
 </table>
 <h2 id="consumable-items">Consumable Items</h2>
-<p>Handled by <code>ConsumableItemSlot.ConsumeItem</code> and each ConsumableItem's <code>ActivateSequence</code>.</p>
+<p>Handled by <code>ConsumableItemSlot.ConsumeItem</code> and each <code>ConsumableItem</code>'s <code>ActivateSequence</code>.</p>
 <table>
 <thead>
 <tr>
@@ -588,19 +588,19 @@ The information presented here is fairly technical and dry, and assumes you have
 </thead>
 <tbody>
 <tr>
-<td style="text-align: left;">IItemCanBeUsed</td>
+<td style="text-align: left;"><code>IItemCanBeUsed</code></td>
 <td style="text-align: left;">Can stop items from being used</td>
 </tr>
 <tr>
-<td style="text-align: left;">IOnItemPreventedFromUse</td>
+<td style="text-align: left;"><code>IOnItemPreventedFromUse</code></td>
 <td style="text-align: left;">Called if <code>IItemCanBeUsed</code> stopped an item from being used</td>
 </tr>
 <tr>
-<td style="text-align: left;">IOnPreItemUsed</td>
+<td style="text-align: left;"><code>IOnPreItemUsed</code></td>
 <td style="text-align: left;">Called before <code>ConsumeItem</code> and <code>ActivateSequence</code></td>
 </tr>
 <tr>
-<td style="text-align: left;">IOnPostItemUsed</td>
+<td style="text-align: left;"><code>IOnPostItemUsed</code></td>
 <td style="text-align: left;">Called after <code>ConsumeItem</code> and <code>ActivateSequence</code></td>
 </tr>
 </tbody>
@@ -617,11 +617,11 @@ The information presented here is fairly technical and dry, and assumes you have
 </thead>
 <tbody>
 <tr>
-<td style="text-align: left;">IOnCardPassiveAttackBuffs</td>
+<td style="text-align: left;"><code>IOnCardPassiveAttackBuffs</code></td>
 <td style="text-align: left;">Sets attack buff to returned value</td>
 </tr>
 <tr>
-<td style="text-align: left;">IPassiveAttackBuffs</td>
+<td style="text-align: left;"><code>IPassiveAttackBuffs</code></td>
 <td style="text-align: left;">Adds to attack buff with returned value</td>
 </tr>
 </tbody>
@@ -635,11 +635,11 @@ The information presented here is fairly technical and dry, and assumes you have
 </thead>
 <tbody>
 <tr>
-<td style="text-align: left;">IOnCardPassiveHealthBuffs</td>
+<td style="text-align: left;"><code>IOnCardPassiveHealthBuffs</code></td>
 <td style="text-align: left;">Sets health buff to returned value</td>
 </tr>
 <tr>
-<td style="text-align: left;">IPassiveHealthBuffs</td>
+<td style="text-align: left;"><code>IPassiveHealthBuffs</code></td>
 <td style="text-align: left;">Adds to health buff with returned value</td>
 </tr>
 </tbody>
@@ -655,15 +655,15 @@ The information presented here is fairly technical and dry, and assumes you have
 </thead>
 <tbody>
 <tr>
-<td style="text-align: left;">IOnPreScalesChangedRef</td>
+<td style="text-align: left;"><code>IOnPreScalesChangedRef</code></td>
 <td style="text-align: left;">Modifies the damage being dealt and weights being added to the physical scale</td>
 </tr>
 <tr>
-<td style="text-align: left;">IOnPreScalesChanged</td>
+<td style="text-align: left;"><code>IOnPreScalesChanged</code></td>
 <td style="text-align: left;">Called before <code>ShowDamageSequence</code></td>
 </tr>
 <tr>
-<td style="text-align: left;">IOnPostScalesChanged</td>
+<td style="text-align: left;"><code>IOnPostScalesChanged</code></td>
 <td style="text-align: left;">Called after <code>ShowDamageSequence</code></td>
 </tr>
 </tbody>
@@ -680,23 +680,23 @@ The information presented here is fairly technical and dry, and assumes you have
 </thead>
 <tbody>
 <tr>
-<td style="text-align: left;">OnUpkeep</td>
+<td style="text-align: left;"><code>OnUpkeep</code></td>
 <td style="text-align: left;"></td>
 </tr>
 <tr>
-<td style="text-align: left;">IOnUpkeepInHand</td>
+<td style="text-align: left;"><code>IOnUpkeepInHand</code></td>
 <td style="text-align: left;">Called on cards in the player's hand</td>
 </tr>
 <tr>
-<td style="text-align: left;">OnTurnEnd</td>
+<td style="text-align: left;"><code>OnTurnEnd</code></td>
 <td style="text-align: left;">Called after <code>DoCombatPhase</code></td>
 </tr>
 <tr>
-<td style="text-align: left;">IOnTurnEndInQueue</td>
+<td style="text-align: left;"><code>IOnTurnEndInQueue</code></td>
 <td style="text-align: left;">Called on cards in the opponent's queue</td>
 </tr>
 <tr>
-<td style="text-align: left;">IOnTurnEndInHand</td>
+<td style="text-align: left;"><code>IOnTurnEndInHand</code></td>
 <td style="text-align: left;">Called on cards in the player's hand</td>
 </tr>
 </tbody>

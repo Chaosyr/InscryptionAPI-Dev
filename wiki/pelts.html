@@ -4,16 +4,16 @@
     <meta charset="utf-8">
 
 
-    <title> | InscryptionAPI </title>
+    <title>Custom Pelts | InscryptionAPI </title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="title" content=" | InscryptionAPI ">
+    <meta name="title" content="Custom Pelts | InscryptionAPI ">
 
 
 
     <!-- Open Graph / Discord Embeds -->
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="InscryptionAPI">
-    <meta property="og:title" content="">
+    <meta property="og:title" content="Custom Pelts">
 
 
 
@@ -21,7 +21,7 @@
 
     <!-- Twitter / Large Preview -->
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="">
+    <meta name="twitter:title" content="Custom Pelts">
 
 
 
@@ -349,13 +349,12 @@
             </div>
 
             <article data-uid="">
+<h1 id="custom-pelts">Custom Pelts</h1>
 
-<h2 id="custom-pelts">Custom Pelts</h2>
-<hr>
 <p>The pelts bought and sold by the Trapper and Tradder are comprised of two components: the CardInfo and the PeltData.</p>
 <p>The CardInfo represents the actual card that you can obtain and sell, and is created using the CardManager the same way as any regular card.  The PeltData on the other hand is created using the API's PeltManager.</p>
 <p>The PeltData determines how the CardInfo is handled by the Trapper and Trader.  This includes how much it costs to buy, how much the price increases over a run,and what and how many cards the Trader will offer for the pelt.</p>
-<h3 id="adding-a-custom-pelt">Adding a Custom Pelt</h3>
+<h2 id="adding-a-custom-pelt">Adding a Custom Pelt</h2>
 <p>The first step is making the card.</p>
 <pre><code class="lang-csharp">CardInfo bonePeltInfo = CardManager.New(PluginGuid, &quot;Bone Pelt&quot;, &quot;Bone Pelt&quot;, 0, 2);
 bonePeltInfo.portraitTex = TextureHelper.GetImageAsTexture(Path.Combine(PluginDirectory, &quot;Art/portrait_skin_bone.png&quot;)).ConvertTexture();
@@ -375,8 +374,7 @@ The most important complicated part of this is creating the Function that will b
 PeltManager.CustomPeltData bonePelt = PeltManager.New(yourPluginGuid, bonePeltInfo, baseBuyPrice: 3, extraAbilitiesToAdd: 0, choicesOfferedByTrader: 8, cardChoices);
 </code></pre>
 <p>This pelt will now cost 3 Teeth to buy from the Trapper, and the Trader will offer you 8 cards to choose from for it; the offered cards will have 0 extra abilities added onto them as well.</p>
-<h3 id="pelt-extensions">Pelt Extensions</h3>
-<hr>
+<h2 id="pelt-extensions">Pelt Extensions</h2>
 <p>The following extensions are provided for further customisation:</p>
 <ul>
 <li><strong>SetPluginGuid:</strong> Sets the Guid of the plugin that's adding the pelt. Useful if you aren't using PeltManager.New() to create your pelt.</li>

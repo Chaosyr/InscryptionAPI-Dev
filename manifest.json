@@ -7802,6 +7802,16 @@
     },
     {
       "type": "Conceptual",
+      "source_relative_path": "wiki/activated_abilities.md",
+      "output": {
+        ".html": {
+          "relative_path": "wiki/activated_abilities.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
       "source_relative_path": "wiki/ascension.md",
       "output": {
         ".html": {
@@ -7816,6 +7826,16 @@
       "output": {
         ".html": {
           "relative_path": "wiki/asset_bundle.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "wiki/boss_masks.md",
+      "output": {
+        ".html": {
+          "relative_path": "wiki/boss_masks.html"
         }
       },
       "version": ""
@@ -7846,6 +7866,16 @@
       "output": {
         ".html": {
           "relative_path": "wiki/custom_properties.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "wiki/dialouge_events.md",
+      "output": {
+        ".html": {
+          "relative_path": "wiki/dialouge_events.html"
         }
       },
       "version": ""
@@ -8133,10 +8163,20 @@
     },
     {
       "type": "Conceptual",
-      "source_relative_path": "wiki/opponent.md",
+      "source_relative_path": "wiki/nodes.md",
       "output": {
         ".html": {
-          "relative_path": "wiki/opponent.html"
+          "relative_path": "wiki/nodes.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "wiki/opponents.md",
+      "output": {
+        ".html": {
+          "relative_path": "wiki/opponents.html"
         }
       },
       "version": ""
