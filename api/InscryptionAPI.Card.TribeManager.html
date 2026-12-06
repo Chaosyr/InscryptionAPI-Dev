@@ -357,7 +357,7 @@
 
 
   <h1 id="InscryptionAPI_Card_TribeManager" data-uid="InscryptionAPI.Card.TribeManager" class="text-break">
-Class TribeManager  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Card/TribeManager.cs/#L16"><i class="bi bi-code-slash"></i></a>
+Class TribeManager  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Card/TribeManager.cs/#L55"><i class="bi bi-code-slash"></i></a>
   </h1>
 
   <div class="facts text-secondary">
@@ -467,7 +467,7 @@ them appear at tribal choice nodes. Totems are not currently supported.</p>
 
   <h3 id="InscryptionAPI_Card_TribeManager_NewTribes" data-uid="InscryptionAPI.Card.TribeManager.NewTribes">
   NewTribes
-  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Card/TribeManager.cs/#L54"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Card/TribeManager.cs/#L72"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary">
@@ -484,7 +484,8 @@ them appear at tribal choice nodes. Totems are not currently supported.</p>
   <p>The following codeblock is the declaration syntax of this member found in the code: </p>
 
   <div class="codewrapper">
-    <pre><code class="lang- hljs">public static readonly ReadOnlyCollection&lt;TribeManager.TribeInfo&gt; NewTribes</code></pre>
+    <pre><code class="lang- hljs">[Obsolete(&quot;Use AllModdedTribes Instead.&quot;)]
+public static readonly ReadOnlyCollection&lt;TribeManager.TribeInfo&gt; NewTribes</code></pre>
   </div>
 
 
@@ -507,7 +508,7 @@ them appear at tribal choice nodes. Totems are not currently supported.</p>
 
   <h3 id="InscryptionAPI_Card_TribeManager_NewTribesTypes" data-uid="InscryptionAPI.Card.TribeManager.NewTribesTypes">
   NewTribesTypes
-  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Card/TribeManager.cs/#L58"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Card/TribeManager.cs/#L80"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary">
@@ -544,6 +545,51 @@ them appear at tribal choice nodes. Totems are not currently supported.</p>
 
 
 
+  <h2 class="section" id="properties">Properties
+</h2>
+
+
+  <a id="InscryptionAPI_Card_TribeManager_AllModdedTribes_" data-uid="InscryptionAPI.Card.TribeManager.AllModdedTribes*" data-overload></a>
+
+  <h3 id="InscryptionAPI_Card_TribeManager_AllModdedTribes" data-uid="InscryptionAPI.Card.TribeManager.AllModdedTribes">
+  AllModdedTribes
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Card/TribeManager.cs/#L76"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary">
+    <h4>Summary</h4>
+    <p>The following is a brief description of what this member does, and what it is meant for: </p>
+  <p>All modded tribes added through the API.</p>
+
+  </div>
+
+
+  <h4 id="InscryptionAPI_Card_TribeManager_AllModdedTribes_syntax">
+    Syntax
+  </h4>
+  <p>The following codeblock is the declaration syntax of this member found in the code: </p>
+
+  <div class="codewrapper">
+    <pre><code class="lang- hljs">public static IReadOnlyList&lt;TribeInfo&gt; AllModdedTribes { get; }</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
   <h2 class="section" id="methods">Methods
 </h2>
 
@@ -552,7 +598,7 @@ them appear at tribal choice nodes. Totems are not currently supported.</p>
 
   <h3 id="InscryptionAPI_Card_TribeManager_Add_System_String_System_String_System_String_System_Boolean_System_String_" data-uid="InscryptionAPI.Card.TribeManager.Add(System.String,System.String,System.String,System.Boolean,System.String)">
   Add(string, string, string, bool, string)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Card/TribeManager.cs/#L98"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Card/TribeManager.cs/#L154"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary">
@@ -684,9 +730,325 @@ them appear at tribal choice nodes. Totems are not currently supported.</p>
 
   <a id="InscryptionAPI_Card_TribeManager_Add_" data-uid="InscryptionAPI.Card.TribeManager.Add*" data-overload></a>
 
+  <h3 id="InscryptionAPI_Card_TribeManager_Add_System_String_System_String_System_String_System_String_System_String_System_Boolean_System_String_" data-uid="InscryptionAPI.Card.TribeManager.Add(System.String,System.String,System.String,System.String,System.String,System.Boolean,System.String)">
+  Add(string, string, string, string, string, bool, string)
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Card/TribeManager.cs/#L126"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary">
+    <h4>Summary</h4>
+    <p>The following is a brief description of what this member does, and what it is meant for: </p>
+  <p>Adds a new tribe to the game</p>
+
+  </div>
+
+
+  <h4 id="InscryptionAPI_Card_TribeManager_Add_System_String_System_String_System_String_System_String_System_String_System_Boolean_System_String__syntax">
+    Syntax
+  </h4>
+  <p>The following codeblock is the declaration syntax of this member found in the code: </p>
+
+  <div class="codewrapper">
+    <pre><code class="lang- hljs">public static Tribe Add(string guid, string name, string displayedName = &quot;&quot;, string description = &quot;&quot;, string pathToTribeIcon = null, bool appearInTribeChoices = false, string pathToChoiceCardBackTexture = null)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <p>The following table is a full list of parameters used by this member, in the form of <code>type, name | description</code> for your ease of convenience, if you don't know what a given type is, you can click it and it will link to its definition at the associated documentation. The table is below: </p>
+
+  <table class="api-parameters">
+    <thead>
+      <tr>
+        <th>Name</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+
+    <tbody>
+
+      <tr>
+        <td>
+          <div class="parameter-type">
+          <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>
+          </div>
+          <div class="parametername">
+          guid
+          </div>
+        </td>
+        <td><p>The guid of the mod adding the tribe.</p>
+</td>
+      </tr>
+      <tr>
+        <td>
+          <div class="parameter-type">
+          <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>
+          </div>
+          <div class="parametername">
+          name
+          </div>
+        </td>
+        <td><p>The name of the tribe.</p>
+</td>
+      </tr>
+      <tr>
+        <td>
+          <div class="parameter-type">
+          <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>
+          </div>
+          <div class="parametername">
+          displayedName
+          </div>
+        </td>
+        <td><p>The display name of the tribe for use by other mods, if not present <code>name</code> will be used.</p>
+</td>
+      </tr>
+      <tr>
+        <td>
+          <div class="parameter-type">
+          <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>
+          </div>
+          <div class="parametername">
+          description
+          </div>
+        </td>
+        <td><p>The description of the tribe for use by other mods, if not present it will be left as an empty string.</p>
+</td>
+      </tr>
+      <tr>
+        <td>
+          <div class="parameter-type">
+          <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>
+          </div>
+          <div class="parametername">
+          pathToTribeIcon
+          </div>
+        </td>
+        <td><p>Path to the tribal icon that will appear as a watermark on all cards belonging to this tribe.</p>
+</td>
+      </tr>
+      <tr>
+        <td>
+          <div class="parameter-type">
+          <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a>
+          </div>
+          <div class="parametername">
+          appearInTribeChoices
+          </div>
+        </td>
+        <td><p>Indicates if the card should appear in tribal choice nodes.</p>
+</td>
+      </tr>
+      <tr>
+        <td>
+          <div class="parameter-type">
+          <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>
+          </div>
+          <div class="parametername">
+          pathToChoiceCardBackTexture
+          </div>
+        </td>
+        <td><p>Path to the card back texture to display if the card should appear in tribal choice nodes.</p>
+</td>
+      </tr>
+
+    </tbody>
+  </table>
+
+  <h4 class="section">Returns</h4>
+  <p>The following table is a full list of returns used by this member, in the form of <code>type, name | description</code> for your ease of convenience, if you don't know what a given type is, you can click it and it will link to its definition at the associated documentation. The table is below: </p>
+
+  <table class="api-returns">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+
+    <tbody>
+      <tr>
+        <td><span class="xref">Tribe</span></td>
+        <td><p>The unique identifier for the new tribe.</p>
+</td>
+      </tr>
+    </tbody>
+  </table>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="InscryptionAPI_Card_TribeManager_Add_" data-uid="InscryptionAPI.Card.TribeManager.Add*" data-overload></a>
+
+  <h3 id="InscryptionAPI_Card_TribeManager_Add_System_String_System_String_System_String_System_String_UnityEngine_Texture2D_System_Boolean_UnityEngine_Texture2D_" data-uid="InscryptionAPI.Card.TribeManager.Add(System.String,System.String,System.String,System.String,UnityEngine.Texture2D,System.Boolean,UnityEngine.Texture2D)">
+  Add(string, string, string, string, Texture2D, bool, Texture2D)
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Card/TribeManager.cs/#L95"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary">
+    <h4>Summary</h4>
+    <p>The following is a brief description of what this member does, and what it is meant for: </p>
+  <p>Adds a new tribe to the game.</p>
+
+  </div>
+
+
+  <h4 id="InscryptionAPI_Card_TribeManager_Add_System_String_System_String_System_String_System_String_UnityEngine_Texture2D_System_Boolean_UnityEngine_Texture2D__syntax">
+    Syntax
+  </h4>
+  <p>The following codeblock is the declaration syntax of this member found in the code: </p>
+
+  <div class="codewrapper">
+    <pre><code class="lang- hljs">public static Tribe Add(string guid, string name, string displayedName = &quot;&quot;, string description = &quot;&quot;, Texture2D tribeIcon = null, bool appearInTribeChoices = false, Texture2D choiceCardbackTexture = null)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <p>The following table is a full list of parameters used by this member, in the form of <code>type, name | description</code> for your ease of convenience, if you don't know what a given type is, you can click it and it will link to its definition at the associated documentation. The table is below: </p>
+
+  <table class="api-parameters">
+    <thead>
+      <tr>
+        <th>Name</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+
+    <tbody>
+
+      <tr>
+        <td>
+          <div class="parameter-type">
+          <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>
+          </div>
+          <div class="parametername">
+          guid
+          </div>
+        </td>
+        <td><p>The guid of the mod adding the tribe.</p>
+</td>
+      </tr>
+      <tr>
+        <td>
+          <div class="parameter-type">
+          <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>
+          </div>
+          <div class="parametername">
+          name
+          </div>
+        </td>
+        <td><p>The name of the tribe.</p>
+</td>
+      </tr>
+      <tr>
+        <td>
+          <div class="parameter-type">
+          <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>
+          </div>
+          <div class="parametername">
+          displayedName
+          </div>
+        </td>
+        <td><p>The display name of the tribe for use by other mods, if not present <code>name</code> will be used.</p>
+</td>
+      </tr>
+      <tr>
+        <td>
+          <div class="parameter-type">
+          <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>
+          </div>
+          <div class="parametername">
+          description
+          </div>
+        </td>
+        <td><p>The description of the tribe for use by other mods, if not present it will be left as an empty string.</p>
+</td>
+      </tr>
+      <tr>
+        <td>
+          <div class="parameter-type">
+          <a class="xref" href="https://docs.unity3d.com/2019.4/Documentation/ScriptReference/Texture2D.html">Texture2D</a>
+          </div>
+          <div class="parametername">
+          tribeIcon
+          </div>
+        </td>
+        <td><p>The tribal icon that will appear as a watermark on all cards belonging to this tribe.</p>
+</td>
+      </tr>
+      <tr>
+        <td>
+          <div class="parameter-type">
+          <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a>
+          </div>
+          <div class="parametername">
+          appearInTribeChoices
+          </div>
+        </td>
+        <td><p>Indicates if the card should appear in tribal choice nodes.</p>
+</td>
+      </tr>
+      <tr>
+        <td>
+          <div class="parameter-type">
+          <a class="xref" href="https://docs.unity3d.com/2019.4/Documentation/ScriptReference/Texture2D.html">Texture2D</a>
+          </div>
+          <div class="parametername">
+          choiceCardbackTexture
+          </div>
+        </td>
+        <td><p>The card back texture to display if the card appears in tribal choice nodes. If no texture is provided, a placeholder will be generated from the tribal icon.</p>
+</td>
+      </tr>
+
+    </tbody>
+  </table>
+
+  <h4 class="section">Returns</h4>
+  <p>The following table is a full list of returns used by this member, in the form of <code>type, name | description</code> for your ease of convenience, if you don't know what a given type is, you can click it and it will link to its definition at the associated documentation. The table is below: </p>
+
+  <table class="api-returns">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+
+    <tbody>
+      <tr>
+        <td><span class="xref">Tribe</span></td>
+        <td><p>The unique identifier for the new tribe.</p>
+</td>
+      </tr>
+    </tbody>
+  </table>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="InscryptionAPI_Card_TribeManager_Add_" data-uid="InscryptionAPI.Card.TribeManager.Add*" data-overload></a>
+
   <h3 id="InscryptionAPI_Card_TribeManager_Add_System_String_System_String_UnityEngine_Texture2D_System_Boolean_UnityEngine_Texture2D_" data-uid="InscryptionAPI.Card.TribeManager.Add(System.String,System.String,UnityEngine.Texture2D,System.Boolean,UnityEngine.Texture2D)">
   Add(string, string, Texture2D, bool, Texture2D)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Card/TribeManager.cs/#L71"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Card/TribeManager.cs/#L140"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary">
@@ -820,7 +1182,7 @@ them appear at tribal choice nodes. Totems are not currently supported.</p>
 
   <h3 id="InscryptionAPI_Card_TribeManager_GetCustomTribeInfo_DiskCardGame_Tribe_" data-uid="InscryptionAPI.Card.TribeManager.GetCustomTribeInfo(DiskCardGame.Tribe)">
   GetCustomTribeInfo(Tribe)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Card/TribeManager.cs/#L115"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Card/TribeManager.cs/#L170"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary">
@@ -837,7 +1199,8 @@ them appear at tribal choice nodes. Totems are not currently supported.</p>
   <p>The following codeblock is the declaration syntax of this member found in the code: </p>
 
   <div class="codewrapper">
-    <pre><code class="lang- hljs">public static TribeManager.TribeInfo GetCustomTribeInfo(Tribe tribe)</code></pre>
+    <pre><code class="lang- hljs">[Obsolete(&quot;Use GetModdedTribeInfo Instead.&quot;)]
+public static TribeManager.TribeInfo GetCustomTribeInfo(Tribe tribe)</code></pre>
   </div>
 
   <h4 class="section">Parameters</h4>
@@ -905,11 +1268,95 @@ them appear at tribal choice nodes. Totems are not currently supported.</p>
 
 
 
+  <a id="InscryptionAPI_Card_TribeManager_GetModdedTribeInfo_" data-uid="InscryptionAPI.Card.TribeManager.GetModdedTribeInfo*" data-overload></a>
+
+  <h3 id="InscryptionAPI_Card_TribeManager_GetModdedTribeInfo_DiskCardGame_Tribe_" data-uid="InscryptionAPI.Card.TribeManager.GetModdedTribeInfo(DiskCardGame.Tribe)">
+  GetModdedTribeInfo(Tribe)
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Card/TribeManager.cs/#L175"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary">
+    <h4>Summary</h4>
+    <p>The following is a brief description of what this member does, and what it is meant for: </p>
+  <p>Retrieves the <a class="xref" href="InscryptionAPI.Card.TribeManager.TribeInfo.html">TribeManager.TribeInfo</a> object associated with the given <span class="xref">DiskCardGame.Tribe</span> enum value.</p>
+
+  </div>
+
+
+  <h4 id="InscryptionAPI_Card_TribeManager_GetModdedTribeInfo_DiskCardGame_Tribe__syntax">
+    Syntax
+  </h4>
+  <p>The following codeblock is the declaration syntax of this member found in the code: </p>
+
+  <div class="codewrapper">
+    <pre><code class="lang- hljs">public static TribeInfo GetModdedTribeInfo(Tribe tribe)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <p>The following table is a full list of parameters used by this member, in the form of <code>type, name | description</code> for your ease of convenience, if you don't know what a given type is, you can click it and it will link to its definition at the associated documentation. The table is below: </p>
+
+  <table class="api-parameters">
+    <thead>
+      <tr>
+        <th>Name</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+
+    <tbody>
+
+      <tr>
+        <td>
+          <div class="parameter-type">
+          <span class="xref">Tribe</span>
+          </div>
+          <div class="parametername">
+          tribe
+          </div>
+        </td>
+        <td></td>
+      </tr>
+
+    </tbody>
+  </table>
+
+  <h4 class="section">Returns</h4>
+  <p>The following table is a full list of returns used by this member, in the form of <code>type, name | description</code> for your ease of convenience, if you don't know what a given type is, you can click it and it will link to its definition at the associated documentation. The table is below: </p>
+
+  <table class="api-returns">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+
+    <tbody>
+      <tr>
+        <td><a class="xref" href="InscryptionAPI.Card.TribeInfo.html">TribeInfo</a></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
   <a id="InscryptionAPI_Card_TribeManager_GetTribeIcon_" data-uid="InscryptionAPI.Card.TribeManager.GetTribeIcon*" data-overload></a>
 
   <h3 id="InscryptionAPI_Card_TribeManager_GetTribeIcon_DiskCardGame_Tribe_System_Boolean_" data-uid="InscryptionAPI.Card.TribeManager.GetTribeIcon(DiskCardGame.Tribe,System.Boolean)">
   GetTribeIcon(Tribe, bool)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Card/TribeManager.cs/#L122"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Card/TribeManager.cs/#L182"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary">
@@ -1006,7 +1453,7 @@ them appear at tribal choice nodes. Totems are not currently supported.</p>
 
   <h3 id="InscryptionAPI_Card_TribeManager_IsCustomTribe_DiskCardGame_Tribe_" data-uid="InscryptionAPI.Card.TribeManager.IsCustomTribe(DiskCardGame.Tribe)">
   IsCustomTribe(Tribe)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Card/TribeManager.cs/#L108"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Card/TribeManager.cs/#L163"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary">

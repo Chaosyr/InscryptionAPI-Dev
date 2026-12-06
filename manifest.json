@@ -603,10 +603,10 @@
     },
     {
       "type": "Resource",
-      "source_relative_path": "../InscryptionCommunityPatch/Assets/CatUndead_fix_emission.png",
+      "source_relative_path": "../InscryptionCommunityPatch/Assets/CatUndead_emission.png",
       "output": {
         "resource": {
-          "relative_path": "resources/community/assets/CatUndead_fix_emission.png"
+          "relative_path": "resources/community/assets/CatUndead_emission.png"
         }
       },
       "version": ""
@@ -4225,6 +4225,34 @@
     },
     {
       "type": "ManagedReference",
+      "source_relative_path": "api/InscryptionAPI.Card.TribeExtensions.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/InscryptionAPI.Card.TribeExtensions.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "InscryptionAPI.Card.TribeExtensions",
+      "Summary": "<p sourcefile=\"api/InscryptionAPI.Card.TribeExtensions.yml\" sourcestartlinenumber=\"1\">Extension Methods related to Tribes.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/InscryptionAPI.Card.TribeInfo.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/InscryptionAPI.Card.TribeInfo.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "InscryptionAPI.Card.TribeInfo",
+      "Summary": "<p sourcefile=\"api/InscryptionAPI.Card.TribeInfo.yml\" sourcestartlinenumber=\"1\">A utility class that holds all of the required information about a tribe in order to be able to use it in-game.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
       "source_relative_path": "api/InscryptionAPI.Card.TribeManager.TribeInfo.yml",
       "output": {
         ".html": {
@@ -4235,7 +4263,7 @@
       "Uid": null,
       "IsMRef": true,
       "Title": "InscryptionAPI.Card.TribeManager.TribeInfo",
-      "Summary": "<p sourcefile=\"api/InscryptionAPI.Card.TribeManager.TribeInfo.yml\" sourcestartlinenumber=\"1\">A utility class that holds all of the required information about a tribe in order to be able to use it in-game.</p>\n"
+      "Summary": "<p sourcefile=\"api/InscryptionAPI.Card.TribeManager.TribeInfo.yml\" sourcestartlinenumber=\"1\">Legacy representation of <xref href=\"InscryptionAPI.Card.TribeInfo\" data-throw-if-not-resolved=\"false\"></xref>.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -7324,7 +7352,7 @@
       "Uid": null,
       "IsMRef": true,
       "Title": "InscryptionCommunityPatch.Card.Part1SniperVisualizer",
-      "Summary": "<p sourcefile=\"community/InscryptionCommunityPatch.Card.Part1SniperVisualizer.yml\" sourcestartlinenumber=\"1\">Adds a Sniper Visualizer to Act 1.</p>\n"
+      "Summary": "<p sourcefile=\"community/InscryptionCommunityPatch.Card.Part1SniperVisualizer.yml\" sourcestartlinenumber=\"1\">Class for handling visual effects used by the Sniper ability in Act 1.</p>\n"
     },
     {
       "type": "ManagedReference",
@@ -7440,6 +7468,20 @@
     },
     {
       "type": "ManagedReference",
+      "source_relative_path": "community/InscryptionCommunityPatch.Card.SigilDisablerAndEnablerClass.yml",
+      "output": {
+        ".html": {
+          "relative_path": "community/InscryptionCommunityPatch.Card.SigilDisablerAndEnablerClass.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "InscryptionCommunityPatch.Card.SigilDisablerAndEnablerClass",
+      "Summary": "<p sourcefile=\"community/InscryptionCommunityPatch.Card.SigilDisablerAndEnablerClass.yml\" sourcestartlinenumber=\"1\">Handles Sigil Disabling and Enabling.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
       "source_relative_path": "community/InscryptionCommunityPatch.Card.SniperFix.yml",
       "output": {
         ".html": {
@@ -7450,7 +7492,7 @@
       "Uid": null,
       "IsMRef": true,
       "Title": "InscryptionCommunityPatch.Card.SniperFix",
-      "Summary": null
+      "Summary": "<p sourcefile=\"community/InscryptionCommunityPatch.Card.SniperFix.yml\" sourcestartlinenumber=\"1\">Patches to fix how the Sniper ability works outside Act 3.\nFixes visual indicators and opponent AI selection logic.</p>\n"
     },
     {
       "type": "ManagedReference",

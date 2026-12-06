@@ -9,6 +9,7 @@
     <meta name="title" content="Class SniperFix | InscryptionAPI ">
 
 
+    <meta name="description" content="Patches to fix how the Sniper ability works outside Act 3. Fixes visual indicators and opponent AI selection logic.">
 
     <!-- Open Graph / Discord Embeds -->
     <meta property="og:type" content="website">
@@ -16,6 +17,7 @@
     <meta property="og:title" content="Class SniperFix">
 
 
+        <meta property="og:description" content="Patches to fix how the Sniper ability works outside Act 3. Fixes visual indicators and opponent AI selection logic.">
 
     <meta property="og:image" content="https://Chaosyr.github.io/InscryptionAPI-Dev/DiscordIcon.png">
 
@@ -24,6 +26,7 @@
     <meta name="twitter:title" content="Class SniperFix">
 
 
+        <meta name="twitter:description" content="Patches to fix how the Sniper ability works outside Act 3. Fixes visual indicators and opponent AI selection logic.">
 
     <meta name="twitter:image" content="https://Chaosyr.github.io/InscryptionAPI-Dev/DiscordIcon.png">
 
@@ -354,7 +357,7 @@
 
 
   <h1 id="InscryptionCommunityPatch_Card_SniperFix" data-uid="InscryptionCommunityPatch.Card.SniperFix" class="text-break">
-Class SniperFix  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionCommunityPatch/Card/Vanilla Ability Patches/SniperFix.cs/#L9"><i class="bi bi-code-slash"></i></a>
+Class SniperFix  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionCommunityPatch/Card/Vanilla Ability Patches/SniperFix.cs/#L14"><i class="bi bi-code-slash"></i></a>
   </h1>
 
   <div class="facts text-secondary">
@@ -368,6 +371,13 @@ Class SniperFix  <a class="header-action link-secondary" title="View source" hre
       </dl>
   </div>
 
+  <div class="markdown summary">
+    <h2>Summary</h2>
+    <p>The following is a brief description of what this type does, and what it is meant for: </p>
+  <p>Patches to fix how the Sniper ability works outside Act 3.
+Fixes visual indicators and opponent AI selection logic.</p>
+
+  </div>
 
 
   <div class="inheritance">
@@ -454,9 +464,15 @@ public class SniperFix</code></pre>
 
   <h3 id="InscryptionCommunityPatch_Card_SniperFix_CanKillCard_DiskCardGame_PlayableCard_System_Int32_DiskCardGame_CardSlot_System_Nullable_System_Int32__" data-uid="InscryptionCommunityPatch.Card.SniperFix.CanKillCard(DiskCardGame.PlayableCard,System.Int32,DiskCardGame.CardSlot,System.Nullable{System.Int32})">
   CanKillCard(PlayableCard, int, CardSlot, int?)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionCommunityPatch/Card/Vanilla Ability Patches/SniperFix.cs/#L176"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionCommunityPatch/Card/Vanilla Ability Patches/SniperFix.cs/#L292"><i class="bi bi-code-slash"></i></a>
   </h3>
 
+  <div class="markdown level1 summary">
+    <h4>Summary</h4>
+    <p>The following is a brief description of what this member does, and what it is meant for: </p>
+  <p>Determines if the given card can be killed by an opponent-controlled Sniper card.</p>
+
+  </div>
 
 
   <h4 id="InscryptionCommunityPatch_Card_SniperFix_CanKillCard_DiskCardGame_PlayableCard_System_Int32_DiskCardGame_CardSlot_System_Nullable_System_Int32___syntax">
@@ -490,7 +506,8 @@ public class SniperFix</code></pre>
           pc
           </div>
         </td>
-        <td></td>
+        <td><p>The <span class="xref">DiskCardGame.PlayableCard</span> being checked for kill-ability. Cannot be null.</p>
+</td>
       </tr>
       <tr>
         <td>
@@ -501,7 +518,8 @@ public class SniperFix</code></pre>
           numAttacks
           </div>
         </td>
-        <td></td>
+        <td><p>The number of attacks that can be made.</p>
+</td>
       </tr>
       <tr>
         <td>
@@ -512,7 +530,8 @@ public class SniperFix</code></pre>
           slot
           </div>
         </td>
-        <td></td>
+        <td><p>The <span class="xref">DiskCardGame.CardSlot</span> of the attacking card.</p>
+</td>
       </tr>
       <tr>
         <td>
@@ -523,7 +542,8 @@ public class SniperFix</code></pre>
           overrideAttacks
           </div>
         </td>
-        <td></td>
+        <td><p>Nullable integer that takes priority over <code class="paramref">numAttacks</code> if not null.</p>
+</td>
       </tr>
 
     </tbody>
@@ -543,7 +563,8 @@ public class SniperFix</code></pre>
     <tbody>
       <tr>
         <td><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></td>
-        <td></td>
+        <td><p>True if <code class="paramref">pc</code> can be killed by the attacking card.</p>
+</td>
       </tr>
     </tbody>
   </table>
@@ -565,9 +586,15 @@ public class SniperFix</code></pre>
 
   <h3 id="InscryptionCommunityPatch_Card_SniperFix_CanWin_System_Collections_Generic_List_DiskCardGame_CardSlot__System_Collections_Generic_List_DiskCardGame_CardSlot__DiskCardGame_CardSlot_System_Int32_" data-uid="InscryptionCommunityPatch.Card.SniperFix.CanWin(System.Collections.Generic.List{DiskCardGame.CardSlot},System.Collections.Generic.List{DiskCardGame.CardSlot},DiskCardGame.CardSlot,System.Int32)">
   CanWin(List&lt;CardSlot&gt;, List&lt;CardSlot&gt;, CardSlot, int)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionCommunityPatch/Card/Vanilla Ability Patches/SniperFix.cs/#L170"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionCommunityPatch/Card/Vanilla Ability Patches/SniperFix.cs/#L278"><i class="bi bi-code-slash"></i></a>
   </h3>
 
+  <div class="markdown level1 summary">
+    <h4>Summary</h4>
+    <p>The following is a brief description of what this member does, and what it is meant for: </p>
+  <p>Determines if the opponent can win the battle by directly attacking the player.</p>
+
+  </div>
 
 
   <h4 id="InscryptionCommunityPatch_Card_SniperFix_CanWin_System_Collections_Generic_List_DiskCardGame_CardSlot__System_Collections_Generic_List_DiskCardGame_CardSlot__DiskCardGame_CardSlot_System_Int32__syntax">
@@ -601,7 +628,8 @@ public class SniperFix</code></pre>
           opposingSlots
           </div>
         </td>
-        <td></td>
+        <td><p>List of all slots that can be targeted for attack.</p>
+</td>
       </tr>
       <tr>
         <td>
@@ -612,7 +640,8 @@ public class SniperFix</code></pre>
           playerSlots
           </div>
         </td>
-        <td></td>
+        <td><p>List of all player slots that can be targeted for attack.</p>
+</td>
       </tr>
       <tr>
         <td>
@@ -623,7 +652,8 @@ public class SniperFix</code></pre>
           slot
           </div>
         </td>
-        <td></td>
+        <td><p>The <span class="xref">DiskCardGame.CardSlot</span> of the card currently attacking.</p>
+</td>
       </tr>
       <tr>
         <td>
@@ -634,7 +664,8 @@ public class SniperFix</code></pre>
           numAttacks
           </div>
         </td>
-        <td></td>
+        <td><p>How many times the attacking card will attack.</p>
+</td>
       </tr>
 
     </tbody>
@@ -654,7 +685,8 @@ public class SniperFix</code></pre>
     <tbody>
       <tr>
         <td><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></td>
-        <td></td>
+        <td><p>True if the opponent can deal enough direct damage to the player in order to win.</p>
+</td>
       </tr>
     </tbody>
   </table>
@@ -676,9 +708,15 @@ public class SniperFix</code></pre>
 
   <h3 id="InscryptionCommunityPatch_Card_SniperFix_CardIsDeadOrHasRepulsive_DiskCardGame_PlayableCard_System_Collections_Generic_List_DiskCardGame_CardSlot__DiskCardGame_CardSlot_System_Int32_" data-uid="InscryptionCommunityPatch.Card.SniperFix.CardIsDeadOrHasRepulsive(DiskCardGame.PlayableCard,System.Collections.Generic.List{DiskCardGame.CardSlot},DiskCardGame.CardSlot,System.Int32)">
   CardIsDeadOrHasRepulsive(PlayableCard, List&lt;CardSlot&gt;, CardSlot, int)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionCommunityPatch/Card/Vanilla Ability Patches/SniperFix.cs/#L187"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionCommunityPatch/Card/Vanilla Ability Patches/SniperFix.cs/#L318"><i class="bi bi-code-slash"></i></a>
   </h3>
 
+  <div class="markdown level1 summary">
+    <h4>Summary</h4>
+    <p>The following is a brief description of what this member does, and what it is meant for: </p>
+  <p>Determines if the given <span class="xref">DiskCardGame.PlayableCard</span> is dead, null, or Repulsive.</p>
+
+  </div>
 
 
   <h4 id="InscryptionCommunityPatch_Card_SniperFix_CardIsDeadOrHasRepulsive_DiskCardGame_PlayableCard_System_Collections_Generic_List_DiskCardGame_CardSlot__DiskCardGame_CardSlot_System_Int32__syntax">
@@ -712,7 +750,8 @@ public class SniperFix</code></pre>
           pc
           </div>
         </td>
-        <td></td>
+        <td><p>The <span class="xref">DiskCardGame.PlayableCard</span> being attacked.</p>
+</td>
       </tr>
       <tr>
         <td>
@@ -723,7 +762,8 @@ public class SniperFix</code></pre>
           opposingSlots
           </div>
         </td>
-        <td></td>
+        <td><p>List of all slots that can be targeted for attack.</p>
+</td>
       </tr>
       <tr>
         <td>
@@ -734,7 +774,8 @@ public class SniperFix</code></pre>
           slot
           </div>
         </td>
-        <td></td>
+        <td><p>The <span class="xref">DiskCardGame.CardSlot</span> of the card currently attacking.</p>
+</td>
       </tr>
       <tr>
         <td>
@@ -745,7 +786,8 @@ public class SniperFix</code></pre>
           numAttacks
           </div>
         </td>
-        <td></td>
+        <td><p>How many times the attacking card will attack.</p>
+</td>
       </tr>
 
     </tbody>
@@ -765,7 +807,8 @@ public class SniperFix</code></pre>
     <tbody>
       <tr>
         <td><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></td>
-        <td></td>
+        <td><p>True if <code class="paramref">pc</code> is null, dead, or has the Repulsive sigil.</p>
+</td>
       </tr>
     </tbody>
   </table>
@@ -787,9 +830,15 @@ public class SniperFix</code></pre>
 
   <h3 id="InscryptionCommunityPatch_Card_SniperFix_DoAttackTargetSlotsLogic_DiskCardGame_CombatPhaseManager_InscryptionCommunityPatch_Card_Part1SniperVisualizer_System_Collections_Generic_List_DiskCardGame_CardSlot__DiskCardGame_CardSlot_DiskCardGame_CardSlot_" data-uid="InscryptionCommunityPatch.Card.SniperFix.DoAttackTargetSlotsLogic(DiskCardGame.CombatPhaseManager,InscryptionCommunityPatch.Card.Part1SniperVisualizer,System.Collections.Generic.List{DiskCardGame.CardSlot},DiskCardGame.CardSlot,DiskCardGame.CardSlot)">
   DoAttackTargetSlotsLogic(CombatPhaseManager, Part1SniperVisualizer, List&lt;CardSlot&gt;, CardSlot, CardSlot)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionCommunityPatch/Card/Vanilla Ability Patches/SniperFix.cs/#L59"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionCommunityPatch/Card/Vanilla Ability Patches/SniperFix.cs/#L86"><i class="bi bi-code-slash"></i></a>
   </h3>
 
+  <div class="markdown level1 summary">
+    <h4>Summary</h4>
+    <p>The following is a brief description of what this member does, and what it is meant for: </p>
+  <p>Calls <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.single">SlotAttackSlot(CardSlot, CardSlot, float)</a> after switching the current view to <span class="xref">DiskCardGame.BoardManager.CombatView</span>.</p>
+
+  </div>
 
 
   <h4 id="InscryptionCommunityPatch_Card_SniperFix_DoAttackTargetSlotsLogic_DiskCardGame_CombatPhaseManager_InscryptionCommunityPatch_Card_Part1SniperVisualizer_System_Collections_Generic_List_DiskCardGame_CardSlot__DiskCardGame_CardSlot_DiskCardGame_CardSlot__syntax">
@@ -823,7 +872,8 @@ public class SniperFix</code></pre>
           instance
           </div>
         </td>
-        <td></td>
+        <td><p>The instance of <span class="xref">DiskCardGame.CombatPhaseManager</span> to reference.</p>
+</td>
       </tr>
       <tr>
         <td>
@@ -834,7 +884,8 @@ public class SniperFix</code></pre>
           visualizer
           </div>
         </td>
-        <td></td>
+        <td><p>The visualiser class for handling the selection target icon(s).</p>
+</td>
       </tr>
       <tr>
         <td>
@@ -845,7 +896,8 @@ public class SniperFix</code></pre>
           opposingSlots
           </div>
         </td>
-        <td></td>
+        <td><p>List of all slots that can be targeted for attack.</p>
+</td>
       </tr>
       <tr>
         <td>
@@ -856,7 +908,8 @@ public class SniperFix</code></pre>
           attackingSlot
           </div>
         </td>
-        <td></td>
+        <td><p>The <span class="xref">DiskCardGame.CardSlot</span> of the card currently attacking.</p>
+</td>
       </tr>
       <tr>
         <td>
@@ -867,7 +920,8 @@ public class SniperFix</code></pre>
           opposingSlot
           </div>
         </td>
-        <td></td>
+        <td><p>The <span class="xref">DiskCardGame.CardSlot</span> being attacked.</p>
+</td>
       </tr>
 
     </tbody>
@@ -909,9 +963,15 @@ public class SniperFix</code></pre>
 
   <h3 id="InscryptionCommunityPatch_Card_SniperFix_DoSniperLogic_DiskCardGame_CombatPhaseManager_InscryptionCommunityPatch_Card_Part1SniperVisualizer_System_Collections_Generic_List_DiskCardGame_CardSlot__DiskCardGame_CardSlot_System_Int32_" data-uid="InscryptionCommunityPatch.Card.SniperFix.DoSniperLogic(DiskCardGame.CombatPhaseManager,InscryptionCommunityPatch.Card.Part1SniperVisualizer,System.Collections.Generic.List{DiskCardGame.CardSlot},DiskCardGame.CardSlot,System.Int32)">
   DoSniperLogic(CombatPhaseManager, Part1SniperVisualizer, List&lt;CardSlot&gt;, CardSlot, int)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionCommunityPatch/Card/Vanilla Ability Patches/SniperFix.cs/#L49"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionCommunityPatch/Card/Vanilla Ability Patches/SniperFix.cs/#L67"><i class="bi bi-code-slash"></i></a>
   </h3>
 
+  <div class="markdown level1 summary">
+    <h4>Summary</h4>
+    <p>The following is a brief description of what this member does, and what it is meant for: </p>
+  <p>Handles what specific logic to run for the attacking card based on the side of the board it's on.</p>
+
+  </div>
 
 
   <h4 id="InscryptionCommunityPatch_Card_SniperFix_DoSniperLogic_DiskCardGame_CombatPhaseManager_InscryptionCommunityPatch_Card_Part1SniperVisualizer_System_Collections_Generic_List_DiskCardGame_CardSlot__DiskCardGame_CardSlot_System_Int32__syntax">
@@ -945,7 +1005,8 @@ public class SniperFix</code></pre>
           instance
           </div>
         </td>
-        <td></td>
+        <td><p>The instance of <span class="xref">DiskCardGame.CombatPhaseManager</span> to reference.</p>
+</td>
       </tr>
       <tr>
         <td>
@@ -956,7 +1017,8 @@ public class SniperFix</code></pre>
           visualizer
           </div>
         </td>
-        <td></td>
+        <td><p>The visualiser class for handling the selection target icon(s).</p>
+</td>
       </tr>
       <tr>
         <td>
@@ -967,7 +1029,8 @@ public class SniperFix</code></pre>
           opposingSlots
           </div>
         </td>
-        <td></td>
+        <td><p>List of all slots that can be targeted for attack.</p>
+</td>
       </tr>
       <tr>
         <td>
@@ -978,7 +1041,8 @@ public class SniperFix</code></pre>
           attackingSlot
           </div>
         </td>
-        <td></td>
+        <td><p>The <span class="xref">DiskCardGame.CardSlot</span> of the card currently attacking.</p>
+</td>
       </tr>
       <tr>
         <td>
@@ -989,7 +1053,8 @@ public class SniperFix</code></pre>
           numAttacks
           </div>
         </td>
-        <td></td>
+        <td><p>How many times the attacking card will attack.</p>
+</td>
       </tr>
 
     </tbody>
@@ -1031,13 +1096,13 @@ public class SniperFix</code></pre>
 
   <h3 id="InscryptionCommunityPatch_Card_SniperFix_GetAttackCount_DiskCardGame_PlayableCard_" data-uid="InscryptionCommunityPatch.Card.SniperFix.GetAttackCount(DiskCardGame.PlayableCard)">
   GetAttackCount(PlayableCard)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionCommunityPatch/Card/Vanilla Ability Patches/SniperFix.cs/#L237"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionCommunityPatch/Card/Vanilla Ability Patches/SniperFix.cs/#L400"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary">
     <h4>Summary</h4>
     <p>The following is a brief description of what this member does, and what it is meant for: </p>
-  <p>Counts the number of times that a card with sniper should attack</p>
+  <p>Counts the number of times that a card with sniper should attack.</p>
 
   </div>
 
@@ -1073,7 +1138,7 @@ public class SniperFix</code></pre>
           card
           </div>
         </td>
-        <td><p>The card with sniper on it</p>
+        <td><p>The <span class="xref">DiskCardGame.PlayableCard</span> with the Sniper ability.</p>
 </td>
       </tr>
 
@@ -1094,7 +1159,7 @@ public class SniperFix</code></pre>
     <tbody>
       <tr>
         <td><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></td>
-        <td><p>An integer indicating the number of times the card should attack</p>
+        <td><p>An integer indicating the number of times the card should attack.</p>
 </td>
       </tr>
     </tbody>
@@ -1117,9 +1182,15 @@ public class SniperFix</code></pre>
 
   <h3 id="InscryptionCommunityPatch_Card_SniperFix_GetFirstAvailableOpenSlot_System_Collections_Generic_List_DiskCardGame_CardSlot__System_Collections_Generic_List_DiskCardGame_CardSlot__DiskCardGame_CardSlot_System_Int32_" data-uid="InscryptionCommunityPatch.Card.SniperFix.GetFirstAvailableOpenSlot(System.Collections.Generic.List{DiskCardGame.CardSlot},System.Collections.Generic.List{DiskCardGame.CardSlot},DiskCardGame.CardSlot,System.Int32)">
   GetFirstAvailableOpenSlot(List&lt;CardSlot&gt;, List&lt;CardSlot&gt;, CardSlot, int)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionCommunityPatch/Card/Vanilla Ability Patches/SniperFix.cs/#L160"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionCommunityPatch/Card/Vanilla Ability Patches/SniperFix.cs/#L259"><i class="bi bi-code-slash"></i></a>
   </h3>
 
+  <div class="markdown level1 summary">
+    <h4>Summary</h4>
+    <p>The following is a brief description of what this member does, and what it is meant for: </p>
+  <p>Determines the first empty <span class="xref">DiskCardGame.CardSlot</span> that can be targeted directly, accounting for Burrower cards.</p>
+
+  </div>
 
 
   <h4 id="InscryptionCommunityPatch_Card_SniperFix_GetFirstAvailableOpenSlot_System_Collections_Generic_List_DiskCardGame_CardSlot__System_Collections_Generic_List_DiskCardGame_CardSlot__DiskCardGame_CardSlot_System_Int32__syntax">
@@ -1153,7 +1224,8 @@ public class SniperFix</code></pre>
           opposingSlots
           </div>
         </td>
-        <td></td>
+        <td><p>List of all slots that can be targeted for attack.</p>
+</td>
       </tr>
       <tr>
         <td>
@@ -1164,7 +1236,8 @@ public class SniperFix</code></pre>
           playerSlots
           </div>
         </td>
-        <td></td>
+        <td><p>List of all player slots that can be targeted for attack.</p>
+</td>
       </tr>
       <tr>
         <td>
@@ -1175,7 +1248,8 @@ public class SniperFix</code></pre>
           slot
           </div>
         </td>
-        <td></td>
+        <td><p>The <span class="xref">DiskCardGame.CardSlot</span> of the card currently attacking.</p>
+</td>
       </tr>
       <tr>
         <td>
@@ -1186,7 +1260,8 @@ public class SniperFix</code></pre>
           numAttacks
           </div>
         </td>
-        <td></td>
+        <td><p>How many times the attacking card will attack.</p>
+</td>
       </tr>
 
     </tbody>
@@ -1206,7 +1281,8 @@ public class SniperFix</code></pre>
     <tbody>
       <tr>
         <td><span class="xref">CardSlot</span></td>
-        <td></td>
+        <td><p>The first empty <span class="xref">DiskCardGame.CardSlot</span> that can be targeted to deal direct damage, or null if one can't be found.</p>
+</td>
       </tr>
     </tbody>
   </table>
@@ -1228,9 +1304,15 @@ public class SniperFix</code></pre>
 
   <h3 id="InscryptionCommunityPatch_Card_SniperFix_GetFirstStrongestAttackableCard_System_Boolean_System_Collections_Generic_List_DiskCardGame_PlayableCard__System_Collections_Generic_List_DiskCardGame_CardSlot__DiskCardGame_CardSlot_System_Int32_" data-uid="InscryptionCommunityPatch.Card.SniperFix.GetFirstStrongestAttackableCard(System.Boolean,System.Collections.Generic.List{DiskCardGame.PlayableCard},System.Collections.Generic.List{DiskCardGame.CardSlot},DiskCardGame.CardSlot,System.Int32)">
   GetFirstStrongestAttackableCard(bool, List&lt;PlayableCard&gt;, List&lt;CardSlot&gt;, CardSlot, int)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionCommunityPatch/Card/Vanilla Ability Patches/SniperFix.cs/#L203"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionCommunityPatch/Card/Vanilla Ability Patches/SniperFix.cs/#L366"><i class="bi bi-code-slash"></i></a>
   </h3>
 
+  <div class="markdown level1 summary">
+    <h4>Summary</h4>
+    <p>The following is a brief description of what this member does, and what it is meant for: </p>
+  <p>Determines the strongest attackable card in the given list of cards.</p>
+
+  </div>
 
 
   <h4 id="InscryptionCommunityPatch_Card_SniperFix_GetFirstStrongestAttackableCard_System_Boolean_System_Collections_Generic_List_DiskCardGame_PlayableCard__System_Collections_Generic_List_DiskCardGame_CardSlot__DiskCardGame_CardSlot_System_Int32__syntax">
@@ -1264,7 +1346,8 @@ public class SniperFix</code></pre>
           anyCards
           </div>
         </td>
-        <td></td>
+        <td><p>If <code class="paramref">anyCards</code>'s count is greater than 0.</p>
+</td>
       </tr>
       <tr>
         <td>
@@ -1275,7 +1358,8 @@ public class SniperFix</code></pre>
           playerCards
           </div>
         </td>
-        <td></td>
+        <td><p>The list of cards that can be attacked.</p>
+</td>
       </tr>
       <tr>
         <td>
@@ -1286,7 +1370,8 @@ public class SniperFix</code></pre>
           opposingSlots
           </div>
         </td>
-        <td></td>
+        <td><p>List of all slots that can be targeted for attack.</p>
+</td>
       </tr>
       <tr>
         <td>
@@ -1297,7 +1382,8 @@ public class SniperFix</code></pre>
           slot
           </div>
         </td>
-        <td></td>
+        <td><p>The <span class="xref">DiskCardGame.CardSlot</span> of the card currently attacking.</p>
+</td>
       </tr>
       <tr>
         <td>
@@ -1308,7 +1394,8 @@ public class SniperFix</code></pre>
           numAttacks
           </div>
         </td>
-        <td></td>
+        <td><p>How many times the attacking card will attack.</p>
+</td>
       </tr>
 
     </tbody>
@@ -1328,7 +1415,8 @@ public class SniperFix</code></pre>
     <tbody>
       <tr>
         <td><span class="xref">PlayableCard</span></td>
-        <td></td>
+        <td><p>The <span class="xref">DiskCardGame.PlayableCard</span> determined to be the strongest attackable card, or null if <code class="paramref">anyCards</code> is true.</p>
+</td>
       </tr>
     </tbody>
   </table>
@@ -1350,9 +1438,15 @@ public class SniperFix</code></pre>
 
   <h3 id="InscryptionCommunityPatch_Card_SniperFix_GetFirstStrongestAttackableCardNoPreferences_System_Boolean_System_Collections_Generic_List_DiskCardGame_PlayableCard__System_Collections_Generic_List_DiskCardGame_CardSlot__DiskCardGame_CardSlot_System_Int32_" data-uid="InscryptionCommunityPatch.Card.SniperFix.GetFirstStrongestAttackableCardNoPreferences(System.Boolean,System.Collections.Generic.List{DiskCardGame.PlayableCard},System.Collections.Generic.List{DiskCardGame.CardSlot},DiskCardGame.CardSlot,System.Int32)">
   GetFirstStrongestAttackableCardNoPreferences(bool, List&lt;PlayableCard&gt;, List&lt;CardSlot&gt;, CardSlot, int)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionCommunityPatch/Card/Vanilla Ability Patches/SniperFix.cs/#L222"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionCommunityPatch/Card/Vanilla Ability Patches/SniperFix.cs/#L385"><i class="bi bi-code-slash"></i></a>
   </h3>
 
+  <div class="markdown level1 summary">
+    <h4>Summary</h4>
+    <p>The following is a brief description of what this member does, and what it is meant for: </p>
+  <p>Determines the strongest attackable card in the given list of cards. Does not check <a class="xref" href="InscryptionCommunityPatch.Card.SniperFix.html#InscryptionCommunityPatch_Card_SniperFix_WillDieFromSharp_DiskCardGame_PlayableCard_DiskCardGame_CardSlot_">WillDieFromSharp(PlayableCard, CardSlot)</a>.</p>
+
+  </div>
 
 
   <h4 id="InscryptionCommunityPatch_Card_SniperFix_GetFirstStrongestAttackableCardNoPreferences_System_Boolean_System_Collections_Generic_List_DiskCardGame_PlayableCard__System_Collections_Generic_List_DiskCardGame_CardSlot__DiskCardGame_CardSlot_System_Int32__syntax">
@@ -1386,7 +1480,8 @@ public class SniperFix</code></pre>
           anyCards
           </div>
         </td>
-        <td></td>
+        <td><p>If <code class="paramref">anyCards</code>'s count is greater than 0.</p>
+</td>
       </tr>
       <tr>
         <td>
@@ -1397,7 +1492,8 @@ public class SniperFix</code></pre>
           playerCards
           </div>
         </td>
-        <td></td>
+        <td><p>The list of cards that can be attacked.</p>
+</td>
       </tr>
       <tr>
         <td>
@@ -1408,7 +1504,8 @@ public class SniperFix</code></pre>
           opposingSlots
           </div>
         </td>
-        <td></td>
+        <td><p>List of all slots that can be targeted for attack.</p>
+</td>
       </tr>
       <tr>
         <td>
@@ -1419,7 +1516,8 @@ public class SniperFix</code></pre>
           slot
           </div>
         </td>
-        <td></td>
+        <td><p>The <span class="xref">DiskCardGame.CardSlot</span> of the card currently attacking.</p>
+</td>
       </tr>
       <tr>
         <td>
@@ -1430,7 +1528,8 @@ public class SniperFix</code></pre>
           numAttacks
           </div>
         </td>
-        <td></td>
+        <td><p>How many times the attacking card will attack.</p>
+</td>
       </tr>
 
     </tbody>
@@ -1450,7 +1549,8 @@ public class SniperFix</code></pre>
     <tbody>
       <tr>
         <td><span class="xref">PlayableCard</span></td>
-        <td></td>
+        <td><p>The <span class="xref">DiskCardGame.PlayableCard</span> determined to be the strongest attackable card, or null if <code class="paramref">anyCards</code> is true.</p>
+</td>
       </tr>
     </tbody>
   </table>
@@ -1472,9 +1572,15 @@ public class SniperFix</code></pre>
 
   <h3 id="InscryptionCommunityPatch_Card_SniperFix_GetSorted__1_System_Collections_Generic_List___0__System_Comparison___0__" data-uid="InscryptionCommunityPatch.Card.SniperFix.GetSorted``1(System.Collections.Generic.List{``0},System.Comparison{``0})">
   GetSorted&lt;T&gt;(List&lt;T&gt;, Comparison&lt;T&gt;)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionCommunityPatch/Card/Vanilla Ability Patches/SniperFix.cs/#L154"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionCommunityPatch/Card/Vanilla Ability Patches/SniperFix.cs/#L245"><i class="bi bi-code-slash"></i></a>
   </h3>
 
+  <div class="markdown level1 summary">
+    <h4>Summary</h4>
+    <p>The following is a brief description of what this member does, and what it is meant for: </p>
+  <p>Sorts the given list based on the given <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.comparison-1">Comparison&lt;T&gt;</a>.</p>
+
+  </div>
 
 
   <h4 id="InscryptionCommunityPatch_Card_SniperFix_GetSorted__1_System_Collections_Generic_List___0__System_Comparison___0___syntax">
@@ -1508,7 +1614,8 @@ public class SniperFix</code></pre>
           unsorted
           </div>
         </td>
-        <td></td>
+        <td><p>The unsorted list.</p>
+</td>
       </tr>
       <tr>
         <td>
@@ -1519,7 +1626,8 @@ public class SniperFix</code></pre>
           sort
           </div>
         </td>
-        <td></td>
+        <td><p>The comparison to use to sort <code class="paramref">unsorted</code>.</p>
+</td>
       </tr>
 
     </tbody>
@@ -1539,7 +1647,8 @@ public class SniperFix</code></pre>
     <tbody>
       <tr>
         <td><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;T&gt;</td>
-        <td></td>
+        <td><p>A shallow, sorted copy of <code class="paramref">unsorted</code>.</p>
+</td>
       </tr>
     </tbody>
   </table>
@@ -1581,9 +1690,15 @@ public class SniperFix</code></pre>
 
   <h3 id="InscryptionCommunityPatch_Card_SniperFix_GetStrongestKillableCard_System_Boolean_System_Collections_Generic_List_DiskCardGame_PlayableCard__System_Collections_Generic_List_DiskCardGame_CardSlot__DiskCardGame_CardSlot_System_Int32_" data-uid="InscryptionCommunityPatch.Card.SniperFix.GetStrongestKillableCard(System.Boolean,System.Collections.Generic.List{DiskCardGame.PlayableCard},System.Collections.Generic.List{DiskCardGame.CardSlot},DiskCardGame.CardSlot,System.Int32)">
   GetStrongestKillableCard(bool, List&lt;PlayableCard&gt;, List&lt;CardSlot&gt;, CardSlot, int)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionCommunityPatch/Card/Vanilla Ability Patches/SniperFix.cs/#L213"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionCommunityPatch/Card/Vanilla Ability Patches/SniperFix.cs/#L348"><i class="bi bi-code-slash"></i></a>
   </h3>
 
+  <div class="markdown level1 summary">
+    <h4>Summary</h4>
+    <p>The following is a brief description of what this member does, and what it is meant for: </p>
+  <p>Determines the strongest attackable, killable card in the given list of cards.</p>
+
+  </div>
 
 
   <h4 id="InscryptionCommunityPatch_Card_SniperFix_GetStrongestKillableCard_System_Boolean_System_Collections_Generic_List_DiskCardGame_PlayableCard__System_Collections_Generic_List_DiskCardGame_CardSlot__DiskCardGame_CardSlot_System_Int32__syntax">
@@ -1617,7 +1732,8 @@ public class SniperFix</code></pre>
           anyCards
           </div>
         </td>
-        <td></td>
+        <td><p>If <code class="paramref">anyCards</code>'s count is greater than 0.</p>
+</td>
       </tr>
       <tr>
         <td>
@@ -1628,7 +1744,8 @@ public class SniperFix</code></pre>
           playerCards
           </div>
         </td>
-        <td></td>
+        <td><p>The list of cards that can be attacked.</p>
+</td>
       </tr>
       <tr>
         <td>
@@ -1639,7 +1756,8 @@ public class SniperFix</code></pre>
           opposingSlots
           </div>
         </td>
-        <td></td>
+        <td><p>List of all slots that can be targeted for attack.</p>
+</td>
       </tr>
       <tr>
         <td>
@@ -1650,7 +1768,8 @@ public class SniperFix</code></pre>
           slot
           </div>
         </td>
-        <td></td>
+        <td><p>The <span class="xref">DiskCardGame.CardSlot</span> of the card currently attacking.</p>
+</td>
       </tr>
       <tr>
         <td>
@@ -1661,7 +1780,8 @@ public class SniperFix</code></pre>
           numAttacks
           </div>
         </td>
-        <td></td>
+        <td><p>How many times the attacking card will attack.</p>
+</td>
       </tr>
 
     </tbody>
@@ -1703,9 +1823,16 @@ public class SniperFix</code></pre>
 
   <h3 id="InscryptionCommunityPatch_Card_SniperFix_GetValidTargets_System_Boolean_DiskCardGame_CardSlot_" data-uid="InscryptionCommunityPatch.Card.SniperFix.GetValidTargets(System.Boolean,DiskCardGame.CardSlot)">
   GetValidTargets(bool, CardSlot)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionCommunityPatch/Card/Vanilla Ability Patches/SniperFix.cs/#L98"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionCommunityPatch/Card/Vanilla Ability Patches/SniperFix.cs/#L140"><i class="bi bi-code-slash"></i></a>
   </h3>
 
+  <div class="markdown level1 summary">
+    <h4>Summary</h4>
+    <p>The following is a brief description of what this member does, and what it is meant for: </p>
+  <p>Retrieves the list of card slots that can be targeted by Sniper.
+Defaults to all opposing slots.</p>
+
+  </div>
 
 
   <h4 id="InscryptionCommunityPatch_Card_SniperFix_GetValidTargets_System_Boolean_DiskCardGame_CardSlot__syntax">
@@ -1739,7 +1866,8 @@ public class SniperFix</code></pre>
           playerIsAttacker
           </div>
         </td>
-        <td></td>
+        <td><p>If the player is the one attacking or not.</p>
+</td>
       </tr>
       <tr>
         <td>
@@ -1750,7 +1878,8 @@ public class SniperFix</code></pre>
           attackingSlot
           </div>
         </td>
-        <td></td>
+        <td><p>The <span class="xref">DiskCardGame.CardSlot</span> of the card currently attacking.</p>
+</td>
       </tr>
 
     </tbody>
@@ -1770,7 +1899,8 @@ public class SniperFix</code></pre>
     <tbody>
       <tr>
         <td><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;<span class="xref">CardSlot</span>&gt;</td>
-        <td></td>
+        <td><p>List of all card slots that can be targeted by Sniper.</p>
+</td>
       </tr>
     </tbody>
   </table>
@@ -1792,9 +1922,15 @@ public class SniperFix</code></pre>
 
   <h3 id="InscryptionCommunityPatch_Card_SniperFix_NumCardTargets_DiskCardGame_PlayableCard_System_Collections_Generic_List_DiskCardGame_CardSlot__" data-uid="InscryptionCommunityPatch.Card.SniperFix.NumCardTargets(DiskCardGame.PlayableCard,System.Collections.Generic.List{DiskCardGame.CardSlot})">
   NumCardTargets(PlayableCard, List&lt;CardSlot&gt;)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionCommunityPatch/Card/Vanilla Ability Patches/SniperFix.cs/#L183"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionCommunityPatch/Card/Vanilla Ability Patches/SniperFix.cs/#L306"><i class="bi bi-code-slash"></i></a>
   </h3>
 
+  <div class="markdown level1 summary">
+    <h4>Summary</h4>
+    <p>The following is a brief description of what this member does, and what it is meant for: </p>
+  <p>Determines the number of times the given <span class="xref">DiskCardGame.PlayableCard</span> is present in <code class="paramref">opposingSlots</code>.</p>
+
+  </div>
 
 
   <h4 id="InscryptionCommunityPatch_Card_SniperFix_NumCardTargets_DiskCardGame_PlayableCard_System_Collections_Generic_List_DiskCardGame_CardSlot___syntax">
@@ -1828,7 +1964,8 @@ public class SniperFix</code></pre>
           pc
           </div>
         </td>
-        <td></td>
+        <td><p>The <span class="xref">DiskCardGame.PlayableCard</span> to check for.</p>
+</td>
       </tr>
       <tr>
         <td>
@@ -1839,7 +1976,8 @@ public class SniperFix</code></pre>
           opposingSlots
           </div>
         </td>
-        <td></td>
+        <td><p>The list of card slots to check for <code class="paramref">pc</code>.</p>
+</td>
       </tr>
 
     </tbody>
@@ -1859,7 +1997,8 @@ public class SniperFix</code></pre>
     <tbody>
       <tr>
         <td><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a></td>
-        <td></td>
+        <td><p>The number of times <code class="paramref">pc</code> appears in <code class="paramref">opposingSlots</code>.</p>
+</td>
       </tr>
     </tbody>
   </table>
@@ -1881,9 +2020,15 @@ public class SniperFix</code></pre>
 
   <h3 id="InscryptionCommunityPatch_Card_SniperFix_OpponentSelectTargetSlot_System_Collections_Generic_List_DiskCardGame_CardSlot__System_Collections_Generic_List_DiskCardGame_CardSlot__System_Collections_Generic_List_DiskCardGame_PlayableCard__DiskCardGame_CardSlot_System_Int32_" data-uid="InscryptionCommunityPatch.Card.SniperFix.OpponentSelectTargetSlot(System.Collections.Generic.List{DiskCardGame.CardSlot},System.Collections.Generic.List{DiskCardGame.CardSlot},System.Collections.Generic.List{DiskCardGame.PlayableCard},DiskCardGame.CardSlot,System.Int32)">
   OpponentSelectTargetSlot(List&lt;CardSlot&gt;, List&lt;CardSlot&gt;, List&lt;PlayableCard&gt;, CardSlot, int)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionCommunityPatch/Card/Vanilla Ability Patches/SniperFix.cs/#L127"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionCommunityPatch/Card/Vanilla Ability Patches/SniperFix.cs/#L207"><i class="bi bi-code-slash"></i></a>
   </h3>
 
+  <div class="markdown level1 summary">
+    <h4>Summary</h4>
+    <p>The following is a brief description of what this member does, and what it is meant for: </p>
+  <p>Determines what <span class="xref">DiskCardGame.CardSlot</span> an opponent-controller Sniper card should attack.</p>
+
+  </div>
 
 
   <h4 id="InscryptionCommunityPatch_Card_SniperFix_OpponentSelectTargetSlot_System_Collections_Generic_List_DiskCardGame_CardSlot__System_Collections_Generic_List_DiskCardGame_CardSlot__System_Collections_Generic_List_DiskCardGame_PlayableCard__DiskCardGame_CardSlot_System_Int32__syntax">
@@ -1917,7 +2062,8 @@ public class SniperFix</code></pre>
           opposingSlots
           </div>
         </td>
-        <td></td>
+        <td><p>List of all slots that can be targeted for attack.</p>
+</td>
       </tr>
       <tr>
         <td>
@@ -1928,7 +2074,8 @@ public class SniperFix</code></pre>
           playerSlots
           </div>
         </td>
-        <td></td>
+        <td><p>List of all player slots that can be targeted for attack.</p>
+</td>
       </tr>
       <tr>
         <td>
@@ -1939,7 +2086,8 @@ public class SniperFix</code></pre>
           playerCards
           </div>
         </td>
-        <td></td>
+        <td><p>The list of cards that can be attacked.</p>
+</td>
       </tr>
       <tr>
         <td>
@@ -1950,7 +2098,8 @@ public class SniperFix</code></pre>
           attackingSlot
           </div>
         </td>
-        <td></td>
+        <td><p>The <span class="xref">DiskCardGame.CardSlot</span> of the card currently attacking.</p>
+</td>
       </tr>
       <tr>
         <td>
@@ -1961,7 +2110,8 @@ public class SniperFix</code></pre>
           numAttacks
           </div>
         </td>
-        <td></td>
+        <td><p>How many times the attacking card will attack.</p>
+</td>
       </tr>
 
     </tbody>
@@ -2003,9 +2153,15 @@ public class SniperFix</code></pre>
 
   <h3 id="InscryptionCommunityPatch_Card_SniperFix_OpponentSniperLogic_DiskCardGame_CombatPhaseManager_InscryptionCommunityPatch_Card_Part1SniperVisualizer_System_Collections_Generic_List_DiskCardGame_CardSlot__DiskCardGame_CardSlot_System_Int32_" data-uid="InscryptionCommunityPatch.Card.SniperFix.OpponentSniperLogic(DiskCardGame.CombatPhaseManager,InscryptionCommunityPatch.Card.Part1SniperVisualizer,System.Collections.Generic.List{DiskCardGame.CardSlot},DiskCardGame.CardSlot,System.Int32)">
   OpponentSniperLogic(CombatPhaseManager, Part1SniperVisualizer, List&lt;CardSlot&gt;, CardSlot, int)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionCommunityPatch/Card/Vanilla Ability Patches/SniperFix.cs/#L108"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionCommunityPatch/Card/Vanilla Ability Patches/SniperFix.cs/#L178"><i class="bi bi-code-slash"></i></a>
   </h3>
 
+  <div class="markdown level1 summary">
+    <h4>Summary</h4>
+    <p>The following is a brief description of what this member does, and what it is meant for: </p>
+  <p>The logic for handling opponent-controlled Sniper cards.</p>
+
+  </div>
 
 
   <h4 id="InscryptionCommunityPatch_Card_SniperFix_OpponentSniperLogic_DiskCardGame_CombatPhaseManager_InscryptionCommunityPatch_Card_Part1SniperVisualizer_System_Collections_Generic_List_DiskCardGame_CardSlot__DiskCardGame_CardSlot_System_Int32__syntax">
@@ -2039,7 +2195,8 @@ public class SniperFix</code></pre>
           instance
           </div>
         </td>
-        <td></td>
+        <td><p>The instance of <span class="xref">DiskCardGame.CombatPhaseManager</span> to reference.</p>
+</td>
       </tr>
       <tr>
         <td>
@@ -2050,7 +2207,8 @@ public class SniperFix</code></pre>
           visualizer
           </div>
         </td>
-        <td></td>
+        <td><p>The visualiser class for handling the selection target icon(s).</p>
+</td>
       </tr>
       <tr>
         <td>
@@ -2061,7 +2219,8 @@ public class SniperFix</code></pre>
           opposingSlots
           </div>
         </td>
-        <td></td>
+        <td><p>List of all slots that can be targeted for attack.</p>
+</td>
       </tr>
       <tr>
         <td>
@@ -2072,7 +2231,8 @@ public class SniperFix</code></pre>
           attackingSlot
           </div>
         </td>
-        <td></td>
+        <td><p>The <span class="xref">DiskCardGame.CardSlot</span> of the card currently attacking.</p>
+</td>
       </tr>
       <tr>
         <td>
@@ -2083,7 +2243,8 @@ public class SniperFix</code></pre>
           numAttacks
           </div>
         </td>
-        <td></td>
+        <td><p>How many times the attacking card will attack.</p>
+</td>
       </tr>
 
     </tbody>
@@ -2125,9 +2286,15 @@ public class SniperFix</code></pre>
 
   <h3 id="InscryptionCommunityPatch_Card_SniperFix_PlayerSlotCursorEnterCallback_System_Collections_Generic_List_DiskCardGame_CardSlot__DiskCardGame_CardSlot_DiskCardGame_CardSlot_" data-uid="InscryptionCommunityPatch.Card.SniperFix.PlayerSlotCursorEnterCallback(System.Collections.Generic.List{DiskCardGame.CardSlot},DiskCardGame.CardSlot,DiskCardGame.CardSlot)">
   PlayerSlotCursorEnterCallback(List&lt;CardSlot&gt;, CardSlot, CardSlot)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionCommunityPatch/Card/Vanilla Ability Patches/SniperFix.cs/#L103"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionCommunityPatch/Card/Vanilla Ability Patches/SniperFix.cs/#L165"><i class="bi bi-code-slash"></i></a>
   </h3>
 
+  <div class="markdown level1 summary">
+    <h4>Summary</h4>
+    <p>The following is a brief description of what this member does, and what it is meant for: </p>
+  <p>Callback method for whenever the player's cursor hovers over a <span class="xref">DiskCardGame.CardSlot</span> when selecting targets for Sniper.</p>
+
+  </div>
 
 
   <h4 id="InscryptionCommunityPatch_Card_SniperFix_PlayerSlotCursorEnterCallback_System_Collections_Generic_List_DiskCardGame_CardSlot__DiskCardGame_CardSlot_DiskCardGame_CardSlot__syntax">
@@ -2161,7 +2328,8 @@ public class SniperFix</code></pre>
           opposingSlots
           </div>
         </td>
-        <td></td>
+        <td><p>List of all slots that can be targeted for attack.</p>
+</td>
       </tr>
       <tr>
         <td>
@@ -2172,7 +2340,8 @@ public class SniperFix</code></pre>
           targetSlot
           </div>
         </td>
-        <td></td>
+        <td><p>The <span class="xref">DiskCardGame.CardSlot</span> being moused over.</p>
+</td>
       </tr>
       <tr>
         <td>
@@ -2183,7 +2352,8 @@ public class SniperFix</code></pre>
           attackingSlot
           </div>
         </td>
-        <td></td>
+        <td><p>The <span class="xref">DiskCardGame.CardSlot</span> of the current attacking card.</p>
+</td>
       </tr>
 
     </tbody>
@@ -2197,6 +2367,10 @@ public class SniperFix</code></pre>
 
 
 
+  <h4 class="section" id="InscryptionCommunityPatch_Card_SniperFix_PlayerSlotCursorEnterCallback_System_Collections_Generic_List_DiskCardGame_CardSlot__DiskCardGame_CardSlot_DiskCardGame_CardSlot__remarks">Remarks</h4>
+  <p>The following is additional information related to this member: </p>
+  <div class="markdown level1 remarks"><p>This is a stub method by default. Add behaviour by patching this method.</p>
+</div>
 
 
 
@@ -2207,9 +2381,15 @@ public class SniperFix</code></pre>
 
   <h3 id="InscryptionCommunityPatch_Card_SniperFix_PlayerSniperLogic_DiskCardGame_CombatPhaseManager_InscryptionCommunityPatch_Card_Part1SniperVisualizer_System_Collections_Generic_List_DiskCardGame_CardSlot__DiskCardGame_CardSlot_System_Int32_" data-uid="InscryptionCommunityPatch.Card.SniperFix.PlayerSniperLogic(DiskCardGame.CombatPhaseManager,InscryptionCommunityPatch.Card.Part1SniperVisualizer,System.Collections.Generic.List{DiskCardGame.CardSlot},DiskCardGame.CardSlot,System.Int32)">
   PlayerSniperLogic(CombatPhaseManager, Part1SniperVisualizer, List&lt;CardSlot&gt;, CardSlot, int)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionCommunityPatch/Card/Vanilla Ability Patches/SniperFix.cs/#L68"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionCommunityPatch/Card/Vanilla Ability Patches/SniperFix.cs/#L103"><i class="bi bi-code-slash"></i></a>
   </h3>
 
+  <div class="markdown level1 summary">
+    <h4>Summary</h4>
+    <p>The following is a brief description of what this member does, and what it is meant for: </p>
+  <p>The logic for handling player-controlled Sniper cards.</p>
+
+  </div>
 
 
   <h4 id="InscryptionCommunityPatch_Card_SniperFix_PlayerSniperLogic_DiskCardGame_CombatPhaseManager_InscryptionCommunityPatch_Card_Part1SniperVisualizer_System_Collections_Generic_List_DiskCardGame_CardSlot__DiskCardGame_CardSlot_System_Int32__syntax">
@@ -2243,7 +2423,8 @@ public class SniperFix</code></pre>
           instance
           </div>
         </td>
-        <td></td>
+        <td><p>The instance of <span class="xref">DiskCardGame.CombatPhaseManager</span> to reference.</p>
+</td>
       </tr>
       <tr>
         <td>
@@ -2254,7 +2435,8 @@ public class SniperFix</code></pre>
           visualizer
           </div>
         </td>
-        <td></td>
+        <td><p>The visualiser class for handling the selection target icon(s).</p>
+</td>
       </tr>
       <tr>
         <td>
@@ -2265,7 +2447,8 @@ public class SniperFix</code></pre>
           opposingSlots
           </div>
         </td>
-        <td></td>
+        <td><p>List of all slots that can be targeted for attack.</p>
+</td>
       </tr>
       <tr>
         <td>
@@ -2276,7 +2459,8 @@ public class SniperFix</code></pre>
           attackingSlot
           </div>
         </td>
-        <td></td>
+        <td><p>The <span class="xref">DiskCardGame.CardSlot</span> of the card currently attacking.</p>
+</td>
       </tr>
       <tr>
         <td>
@@ -2287,7 +2471,8 @@ public class SniperFix</code></pre>
           numAttacks
           </div>
         </td>
-        <td></td>
+        <td><p>How many times the attacking card will attack.</p>
+</td>
       </tr>
 
     </tbody>
@@ -2329,9 +2514,15 @@ public class SniperFix</code></pre>
 
   <h3 id="InscryptionCommunityPatch_Card_SniperFix_PlayerTargetSelectedCallback_System_Collections_Generic_List_DiskCardGame_CardSlot__DiskCardGame_CardSlot_DiskCardGame_CardSlot_" data-uid="InscryptionCommunityPatch.Card.SniperFix.PlayerTargetSelectedCallback(System.Collections.Generic.List{DiskCardGame.CardSlot},DiskCardGame.CardSlot,DiskCardGame.CardSlot)">
   PlayerTargetSelectedCallback(List&lt;CardSlot&gt;, CardSlot, CardSlot)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionCommunityPatch/Card/Vanilla Ability Patches/SniperFix.cs/#L99"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionCommunityPatch/Card/Vanilla Ability Patches/SniperFix.cs/#L151"><i class="bi bi-code-slash"></i></a>
   </h3>
 
+  <div class="markdown level1 summary">
+    <h4>Summary</h4>
+    <p>The following is a brief description of what this member does, and what it is meant for: </p>
+  <p>Callback method for whenever the player selects a <span class="xref">DiskCardGame.CardSlot</span> to target for attack with Sniper.</p>
+
+  </div>
 
 
   <h4 id="InscryptionCommunityPatch_Card_SniperFix_PlayerTargetSelectedCallback_System_Collections_Generic_List_DiskCardGame_CardSlot__DiskCardGame_CardSlot_DiskCardGame_CardSlot__syntax">
@@ -2365,7 +2556,8 @@ public class SniperFix</code></pre>
           opposingSlots
           </div>
         </td>
-        <td></td>
+        <td><p>List of all slots that can be targeted for attack.</p>
+</td>
       </tr>
       <tr>
         <td>
@@ -2376,7 +2568,8 @@ public class SniperFix</code></pre>
           targetSlot
           </div>
         </td>
-        <td></td>
+        <td><p>The <span class="xref">DiskCardGame.CardSlot</span> being moused over.</p>
+</td>
       </tr>
       <tr>
         <td>
@@ -2387,7 +2580,8 @@ public class SniperFix</code></pre>
           attackingSlot
           </div>
         </td>
-        <td></td>
+        <td><p>The <span class="xref">DiskCardGame.CardSlot</span> of the current attacking card.</p>
+</td>
       </tr>
 
     </tbody>
@@ -2401,6 +2595,10 @@ public class SniperFix</code></pre>
 
 
 
+  <h4 class="section" id="InscryptionCommunityPatch_Card_SniperFix_PlayerTargetSelectedCallback_System_Collections_Generic_List_DiskCardGame_CardSlot__DiskCardGame_CardSlot_DiskCardGame_CardSlot__remarks">Remarks</h4>
+  <p>The following is additional information related to this member: </p>
+  <div class="markdown level1 remarks"><p>Adds <code class="paramref">targetSlot</code> to <code class="paramref">opposingSlots</code> by default. Add/modify behaviour by patching this method.</p>
+</div>
 
 
 
@@ -2411,9 +2609,15 @@ public class SniperFix</code></pre>
 
   <h3 id="InscryptionCommunityPatch_Card_SniperFix_SniperAttack_DiskCardGame_CombatPhaseManager_DiskCardGame_CardSlot_" data-uid="InscryptionCommunityPatch.Card.SniperFix.SniperAttack(DiskCardGame.CombatPhaseManager,DiskCardGame.CardSlot)">
   SniperAttack(CombatPhaseManager, CardSlot)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionCommunityPatch/Card/Vanilla Ability Patches/SniperFix.cs/#L24"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionCommunityPatch/Card/Vanilla Ability Patches/SniperFix.cs/#L33"><i class="bi bi-code-slash"></i></a>
   </h3>
 
+  <div class="markdown level1 summary">
+    <h4>Summary</h4>
+    <p>The following is a brief description of what this member does, and what it is meant for: </p>
+  <p>The attack sequence called whenever a Sniper-bearing card attacks.</p>
+
+  </div>
 
 
   <h4 id="InscryptionCommunityPatch_Card_SniperFix_SniperAttack_DiskCardGame_CombatPhaseManager_DiskCardGame_CardSlot__syntax">
@@ -2447,7 +2651,8 @@ public class SniperFix</code></pre>
           instance
           </div>
         </td>
-        <td></td>
+        <td><p>The instance of <span class="xref">DiskCardGame.CombatPhaseManager</span> to reference.</p>
+</td>
       </tr>
       <tr>
         <td>
@@ -2458,7 +2663,8 @@ public class SniperFix</code></pre>
           slot
           </div>
         </td>
-        <td></td>
+        <td><p>The <span class="xref">DiskCardGame.CardSlot</span> of the card currently attacking.</p>
+</td>
       </tr>
 
     </tbody>
@@ -2500,9 +2706,15 @@ public class SniperFix</code></pre>
 
   <h3 id="InscryptionCommunityPatch_Card_SniperFix_WillDieFromSharp_DiskCardGame_PlayableCard_DiskCardGame_CardSlot_" data-uid="InscryptionCommunityPatch.Card.SniperFix.WillDieFromSharp(DiskCardGame.PlayableCard,DiskCardGame.CardSlot)">
   WillDieFromSharp(PlayableCard, CardSlot)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionCommunityPatch/Card/Vanilla Ability Patches/SniperFix.cs/#L191"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionCommunityPatch/Card/Vanilla Ability Patches/SniperFix.cs/#L329"><i class="bi bi-code-slash"></i></a>
   </h3>
 
+  <div class="markdown level1 summary">
+    <h4>Summary</h4>
+    <p>The following is a brief description of what this member does, and what it is meant for: </p>
+  <p>Determines if the attacking card will die from Sharp Quills when striking <code class="paramref">pc</code>.</p>
+
+  </div>
 
 
   <h4 id="InscryptionCommunityPatch_Card_SniperFix_WillDieFromSharp_DiskCardGame_PlayableCard_DiskCardGame_CardSlot__syntax">
@@ -2536,7 +2748,8 @@ public class SniperFix</code></pre>
           pc
           </div>
         </td>
-        <td></td>
+        <td><p>The <span class="xref">DiskCardGame.PlayableCard</span> being attacked.</p>
+</td>
       </tr>
       <tr>
         <td>
@@ -2547,7 +2760,8 @@ public class SniperFix</code></pre>
           slot
           </div>
         </td>
-        <td></td>
+        <td><p>The <span class="xref">DiskCardGame.CardSlot</span> of the attacking card.</p>
+</td>
       </tr>
 
     </tbody>
@@ -2567,7 +2781,8 @@ public class SniperFix</code></pre>
     <tbody>
       <tr>
         <td><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></td>
-        <td></td>
+        <td><p>True if attacking <code class="paramref">pc</code> will kill the attacking card.</p>
+</td>
       </tr>
     </tbody>
   </table>

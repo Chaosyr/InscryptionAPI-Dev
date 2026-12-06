@@ -3006,29 +3006,41 @@ references:
 - uid: InscryptionAPI.Ascension.StarterDeckManager.AllDeckInfos
   name: AllDeckInfos
   href: api/InscryptionAPI.Ascension.StarterDeckManager.html#InscryptionAPI_Ascension_StarterDeckManager_AllDeckInfos
-  commentId: P:InscryptionAPI.Ascension.StarterDeckManager.AllDeckInfos
-  fullName: InscryptionAPI.Ascension.StarterDeckManager.AllDeckInfos
-  nameWithType: StarterDeckManager.AllDeckInfos
-- uid: InscryptionAPI.Ascension.StarterDeckManager.AllDeckInfos*
-  name: AllDeckInfos
-  href: api/InscryptionAPI.Ascension.StarterDeckManager.html#InscryptionAPI_Ascension_StarterDeckManager_AllDeckInfos_
-  commentId: Overload:InscryptionAPI.Ascension.StarterDeckManager.AllDeckInfos
-  isSpec: "True"
+  commentId: F:InscryptionAPI.Ascension.StarterDeckManager.AllDeckInfos
   fullName: InscryptionAPI.Ascension.StarterDeckManager.AllDeckInfos
   nameWithType: StarterDeckManager.AllDeckInfos
 - uid: InscryptionAPI.Ascension.StarterDeckManager.AllDecks
   name: AllDecks
   href: api/InscryptionAPI.Ascension.StarterDeckManager.html#InscryptionAPI_Ascension_StarterDeckManager_AllDecks
-  commentId: P:InscryptionAPI.Ascension.StarterDeckManager.AllDecks
+  commentId: F:InscryptionAPI.Ascension.StarterDeckManager.AllDecks
   fullName: InscryptionAPI.Ascension.StarterDeckManager.AllDecks
   nameWithType: StarterDeckManager.AllDecks
-- uid: InscryptionAPI.Ascension.StarterDeckManager.AllDecks*
-  name: AllDecks
-  href: api/InscryptionAPI.Ascension.StarterDeckManager.html#InscryptionAPI_Ascension_StarterDeckManager_AllDecks_
-  commentId: Overload:InscryptionAPI.Ascension.StarterDeckManager.AllDecks
+- uid: InscryptionAPI.Ascension.StarterDeckManager.AllStarterDeckInfos
+  name: AllStarterDeckInfos
+  href: api/InscryptionAPI.Ascension.StarterDeckManager.html#InscryptionAPI_Ascension_StarterDeckManager_AllStarterDeckInfos
+  commentId: P:InscryptionAPI.Ascension.StarterDeckManager.AllStarterDeckInfos
+  fullName: InscryptionAPI.Ascension.StarterDeckManager.AllStarterDeckInfos
+  nameWithType: StarterDeckManager.AllStarterDeckInfos
+- uid: InscryptionAPI.Ascension.StarterDeckManager.AllStarterDeckInfos*
+  name: AllStarterDeckInfos
+  href: api/InscryptionAPI.Ascension.StarterDeckManager.html#InscryptionAPI_Ascension_StarterDeckManager_AllStarterDeckInfos_
+  commentId: Overload:InscryptionAPI.Ascension.StarterDeckManager.AllStarterDeckInfos
   isSpec: "True"
-  fullName: InscryptionAPI.Ascension.StarterDeckManager.AllDecks
-  nameWithType: StarterDeckManager.AllDecks
+  fullName: InscryptionAPI.Ascension.StarterDeckManager.AllStarterDeckInfos
+  nameWithType: StarterDeckManager.AllStarterDeckInfos
+- uid: InscryptionAPI.Ascension.StarterDeckManager.AllStarterDecks
+  name: AllStarterDecks
+  href: api/InscryptionAPI.Ascension.StarterDeckManager.html#InscryptionAPI_Ascension_StarterDeckManager_AllStarterDecks
+  commentId: P:InscryptionAPI.Ascension.StarterDeckManager.AllStarterDecks
+  fullName: InscryptionAPI.Ascension.StarterDeckManager.AllStarterDecks
+  nameWithType: StarterDeckManager.AllStarterDecks
+- uid: InscryptionAPI.Ascension.StarterDeckManager.AllStarterDecks*
+  name: AllStarterDecks
+  href: api/InscryptionAPI.Ascension.StarterDeckManager.html#InscryptionAPI_Ascension_StarterDeckManager_AllStarterDecks_
+  commentId: Overload:InscryptionAPI.Ascension.StarterDeckManager.AllStarterDecks
+  isSpec: "True"
+  fullName: InscryptionAPI.Ascension.StarterDeckManager.AllStarterDecks
+  nameWithType: StarterDeckManager.AllStarterDecks
 - uid: InscryptionAPI.Ascension.StarterDeckManager.BaseGameDecks
   name: BaseGameDecks
   href: api/InscryptionAPI.Ascension.StarterDeckManager.html#InscryptionAPI_Ascension_StarterDeckManager_BaseGameDecks
@@ -3772,6 +3784,43 @@ references:
   isSpec: "True"
   fullName: InscryptionAPI.Card.AbilityExtensions.AddMetaCategories
   nameWithType: AbilityExtensions.AddMetaCategories
+- uid: InscryptionAPI.Card.AbilityExtensions.ClearMetaCategories(DiskCardGame.AbilityInfo)
+  name: ClearMetaCategories(AbilityInfo)
+  href: api/InscryptionAPI.Card.AbilityExtensions.html#InscryptionAPI_Card_AbilityExtensions_ClearMetaCategories_DiskCardGame_AbilityInfo_
+  commentId: M:InscryptionAPI.Card.AbilityExtensions.ClearMetaCategories(DiskCardGame.AbilityInfo)
+  fullName: InscryptionAPI.Card.AbilityExtensions.ClearMetaCategories(DiskCardGame.AbilityInfo)
+  nameWithType: AbilityExtensions.ClearMetaCategories(AbilityInfo)
+- uid: InscryptionAPI.Card.AbilityExtensions.ClearMetaCategories(DiskCardGame.AbilityInfo,System.Collections.Generic.List{DiskCardGame.AbilityMetaCategory}@)
+  name: ClearMetaCategories(AbilityInfo, out List<AbilityMetaCategory>)
+  href: api/InscryptionAPI.Card.AbilityExtensions.html#InscryptionAPI_Card_AbilityExtensions_ClearMetaCategories_DiskCardGame_AbilityInfo_System_Collections_Generic_List_DiskCardGame_AbilityMetaCategory___
+  commentId: M:InscryptionAPI.Card.AbilityExtensions.ClearMetaCategories(DiskCardGame.AbilityInfo,System.Collections.Generic.List{DiskCardGame.AbilityMetaCategory}@)
+  name.vb: ClearMetaCategories(AbilityInfo, List(Of AbilityMetaCategory))
+  fullName: InscryptionAPI.Card.AbilityExtensions.ClearMetaCategories(DiskCardGame.AbilityInfo, out System.Collections.Generic.List<DiskCardGame.AbilityMetaCategory>)
+  fullName.vb: InscryptionAPI.Card.AbilityExtensions.ClearMetaCategories(DiskCardGame.AbilityInfo, System.Collections.Generic.List(Of DiskCardGame.AbilityMetaCategory))
+  nameWithType: AbilityExtensions.ClearMetaCategories(AbilityInfo, out List<AbilityMetaCategory>)
+  nameWithType.vb: AbilityExtensions.ClearMetaCategories(AbilityInfo, List(Of AbilityMetaCategory))
+- uid: InscryptionAPI.Card.AbilityExtensions.ClearMetaCategories(InscryptionAPI.Card.AbilityManager.FullAbility)
+  name: ClearMetaCategories(FullAbility)
+  href: api/InscryptionAPI.Card.AbilityExtensions.html#InscryptionAPI_Card_AbilityExtensions_ClearMetaCategories_InscryptionAPI_Card_AbilityManager_FullAbility_
+  commentId: M:InscryptionAPI.Card.AbilityExtensions.ClearMetaCategories(InscryptionAPI.Card.AbilityManager.FullAbility)
+  fullName: InscryptionAPI.Card.AbilityExtensions.ClearMetaCategories(InscryptionAPI.Card.AbilityManager.FullAbility)
+  nameWithType: AbilityExtensions.ClearMetaCategories(AbilityManager.FullAbility)
+- uid: InscryptionAPI.Card.AbilityExtensions.ClearMetaCategories(InscryptionAPI.Card.AbilityManager.FullAbility,System.Collections.Generic.List{DiskCardGame.AbilityMetaCategory}@)
+  name: ClearMetaCategories(FullAbility, out List<AbilityMetaCategory>)
+  href: api/InscryptionAPI.Card.AbilityExtensions.html#InscryptionAPI_Card_AbilityExtensions_ClearMetaCategories_InscryptionAPI_Card_AbilityManager_FullAbility_System_Collections_Generic_List_DiskCardGame_AbilityMetaCategory___
+  commentId: M:InscryptionAPI.Card.AbilityExtensions.ClearMetaCategories(InscryptionAPI.Card.AbilityManager.FullAbility,System.Collections.Generic.List{DiskCardGame.AbilityMetaCategory}@)
+  name.vb: ClearMetaCategories(FullAbility, List(Of AbilityMetaCategory))
+  fullName: InscryptionAPI.Card.AbilityExtensions.ClearMetaCategories(InscryptionAPI.Card.AbilityManager.FullAbility, out System.Collections.Generic.List<DiskCardGame.AbilityMetaCategory>)
+  fullName.vb: InscryptionAPI.Card.AbilityExtensions.ClearMetaCategories(InscryptionAPI.Card.AbilityManager.FullAbility, System.Collections.Generic.List(Of DiskCardGame.AbilityMetaCategory))
+  nameWithType: AbilityExtensions.ClearMetaCategories(AbilityManager.FullAbility, out List<AbilityMetaCategory>)
+  nameWithType.vb: AbilityExtensions.ClearMetaCategories(AbilityManager.FullAbility, List(Of AbilityMetaCategory))
+- uid: InscryptionAPI.Card.AbilityExtensions.ClearMetaCategories*
+  name: ClearMetaCategories
+  href: api/InscryptionAPI.Card.AbilityExtensions.html#InscryptionAPI_Card_AbilityExtensions_ClearMetaCategories_
+  commentId: Overload:InscryptionAPI.Card.AbilityExtensions.ClearMetaCategories
+  isSpec: "True"
+  fullName: InscryptionAPI.Card.AbilityExtensions.ClearMetaCategories
+  nameWithType: AbilityExtensions.ClearMetaCategories
 - uid: InscryptionAPI.Card.AbilityExtensions.GetBaseRulebookDescription(DiskCardGame.AbilityInfo)
   name: GetBaseRulebookDescription(AbilityInfo)
   href: api/InscryptionAPI.Card.AbilityExtensions.html#InscryptionAPI_Card_AbilityExtensions_GetBaseRulebookDescription_DiskCardGame_AbilityInfo_
@@ -4377,6 +4426,49 @@ references:
   isSpec: "True"
   fullName: InscryptionAPI.Card.AbilityExtensions.SetMagnificusRulebook
   nameWithType: AbilityExtensions.SetMagnificusRulebook
+- uid: InscryptionAPI.Card.AbilityExtensions.SetMetaCategories(DiskCardGame.AbilityInfo,System.Collections.Generic.List{DiskCardGame.AbilityMetaCategory})
+  name: SetMetaCategories(AbilityInfo, List<AbilityMetaCategory>)
+  href: api/InscryptionAPI.Card.AbilityExtensions.html#InscryptionAPI_Card_AbilityExtensions_SetMetaCategories_DiskCardGame_AbilityInfo_System_Collections_Generic_List_DiskCardGame_AbilityMetaCategory__
+  commentId: M:InscryptionAPI.Card.AbilityExtensions.SetMetaCategories(DiskCardGame.AbilityInfo,System.Collections.Generic.List{DiskCardGame.AbilityMetaCategory})
+  name.vb: SetMetaCategories(AbilityInfo, List(Of AbilityMetaCategory))
+  fullName: InscryptionAPI.Card.AbilityExtensions.SetMetaCategories(DiskCardGame.AbilityInfo, System.Collections.Generic.List<DiskCardGame.AbilityMetaCategory>)
+  fullName.vb: InscryptionAPI.Card.AbilityExtensions.SetMetaCategories(DiskCardGame.AbilityInfo, System.Collections.Generic.List(Of DiskCardGame.AbilityMetaCategory))
+  nameWithType: AbilityExtensions.SetMetaCategories(AbilityInfo, List<AbilityMetaCategory>)
+  nameWithType.vb: AbilityExtensions.SetMetaCategories(AbilityInfo, List(Of AbilityMetaCategory))
+- uid: InscryptionAPI.Card.AbilityExtensions.SetMetaCategories(DiskCardGame.AbilityInfo,System.Collections.Generic.List{DiskCardGame.AbilityMetaCategory},System.Collections.Generic.List{DiskCardGame.AbilityMetaCategory}@)
+  name: SetMetaCategories(AbilityInfo, List<AbilityMetaCategory>, out List<AbilityMetaCategory>)
+  href: api/InscryptionAPI.Card.AbilityExtensions.html#InscryptionAPI_Card_AbilityExtensions_SetMetaCategories_DiskCardGame_AbilityInfo_System_Collections_Generic_List_DiskCardGame_AbilityMetaCategory__System_Collections_Generic_List_DiskCardGame_AbilityMetaCategory___
+  commentId: M:InscryptionAPI.Card.AbilityExtensions.SetMetaCategories(DiskCardGame.AbilityInfo,System.Collections.Generic.List{DiskCardGame.AbilityMetaCategory},System.Collections.Generic.List{DiskCardGame.AbilityMetaCategory}@)
+  name.vb: SetMetaCategories(AbilityInfo, List(Of AbilityMetaCategory), List(Of AbilityMetaCategory))
+  fullName: InscryptionAPI.Card.AbilityExtensions.SetMetaCategories(DiskCardGame.AbilityInfo, System.Collections.Generic.List<DiskCardGame.AbilityMetaCategory>, out System.Collections.Generic.List<DiskCardGame.AbilityMetaCategory>)
+  fullName.vb: InscryptionAPI.Card.AbilityExtensions.SetMetaCategories(DiskCardGame.AbilityInfo, System.Collections.Generic.List(Of DiskCardGame.AbilityMetaCategory), System.Collections.Generic.List(Of DiskCardGame.AbilityMetaCategory))
+  nameWithType: AbilityExtensions.SetMetaCategories(AbilityInfo, List<AbilityMetaCategory>, out List<AbilityMetaCategory>)
+  nameWithType.vb: AbilityExtensions.SetMetaCategories(AbilityInfo, List(Of AbilityMetaCategory), List(Of AbilityMetaCategory))
+- uid: InscryptionAPI.Card.AbilityExtensions.SetMetaCategories(InscryptionAPI.Card.AbilityManager.FullAbility,System.Collections.Generic.List{DiskCardGame.AbilityMetaCategory})
+  name: SetMetaCategories(FullAbility, List<AbilityMetaCategory>)
+  href: api/InscryptionAPI.Card.AbilityExtensions.html#InscryptionAPI_Card_AbilityExtensions_SetMetaCategories_InscryptionAPI_Card_AbilityManager_FullAbility_System_Collections_Generic_List_DiskCardGame_AbilityMetaCategory__
+  commentId: M:InscryptionAPI.Card.AbilityExtensions.SetMetaCategories(InscryptionAPI.Card.AbilityManager.FullAbility,System.Collections.Generic.List{DiskCardGame.AbilityMetaCategory})
+  name.vb: SetMetaCategories(FullAbility, List(Of AbilityMetaCategory))
+  fullName: InscryptionAPI.Card.AbilityExtensions.SetMetaCategories(InscryptionAPI.Card.AbilityManager.FullAbility, System.Collections.Generic.List<DiskCardGame.AbilityMetaCategory>)
+  fullName.vb: InscryptionAPI.Card.AbilityExtensions.SetMetaCategories(InscryptionAPI.Card.AbilityManager.FullAbility, System.Collections.Generic.List(Of DiskCardGame.AbilityMetaCategory))
+  nameWithType: AbilityExtensions.SetMetaCategories(AbilityManager.FullAbility, List<AbilityMetaCategory>)
+  nameWithType.vb: AbilityExtensions.SetMetaCategories(AbilityManager.FullAbility, List(Of AbilityMetaCategory))
+- uid: InscryptionAPI.Card.AbilityExtensions.SetMetaCategories(InscryptionAPI.Card.AbilityManager.FullAbility,System.Collections.Generic.List{DiskCardGame.AbilityMetaCategory},System.Collections.Generic.List{DiskCardGame.AbilityMetaCategory}@)
+  name: SetMetaCategories(FullAbility, List<AbilityMetaCategory>, out List<AbilityMetaCategory>)
+  href: api/InscryptionAPI.Card.AbilityExtensions.html#InscryptionAPI_Card_AbilityExtensions_SetMetaCategories_InscryptionAPI_Card_AbilityManager_FullAbility_System_Collections_Generic_List_DiskCardGame_AbilityMetaCategory__System_Collections_Generic_List_DiskCardGame_AbilityMetaCategory___
+  commentId: M:InscryptionAPI.Card.AbilityExtensions.SetMetaCategories(InscryptionAPI.Card.AbilityManager.FullAbility,System.Collections.Generic.List{DiskCardGame.AbilityMetaCategory},System.Collections.Generic.List{DiskCardGame.AbilityMetaCategory}@)
+  name.vb: SetMetaCategories(FullAbility, List(Of AbilityMetaCategory), List(Of AbilityMetaCategory))
+  fullName: InscryptionAPI.Card.AbilityExtensions.SetMetaCategories(InscryptionAPI.Card.AbilityManager.FullAbility, System.Collections.Generic.List<DiskCardGame.AbilityMetaCategory>, out System.Collections.Generic.List<DiskCardGame.AbilityMetaCategory>)
+  fullName.vb: InscryptionAPI.Card.AbilityExtensions.SetMetaCategories(InscryptionAPI.Card.AbilityManager.FullAbility, System.Collections.Generic.List(Of DiskCardGame.AbilityMetaCategory), System.Collections.Generic.List(Of DiskCardGame.AbilityMetaCategory))
+  nameWithType: AbilityExtensions.SetMetaCategories(AbilityManager.FullAbility, List<AbilityMetaCategory>, out List<AbilityMetaCategory>)
+  nameWithType.vb: AbilityExtensions.SetMetaCategories(AbilityManager.FullAbility, List(Of AbilityMetaCategory), List(Of AbilityMetaCategory))
+- uid: InscryptionAPI.Card.AbilityExtensions.SetMetaCategories*
+  name: SetMetaCategories
+  href: api/InscryptionAPI.Card.AbilityExtensions.html#InscryptionAPI_Card_AbilityExtensions_SetMetaCategories_
+  commentId: Overload:InscryptionAPI.Card.AbilityExtensions.SetMetaCategories
+  isSpec: "True"
+  fullName: InscryptionAPI.Card.AbilityExtensions.SetMetaCategories
+  nameWithType: AbilityExtensions.SetMetaCategories
 - uid: InscryptionAPI.Card.AbilityExtensions.SetOpponentUsable(DiskCardGame.AbilityInfo,System.Boolean)
   name: SetOpponentUsable(AbilityInfo, bool)
   href: api/InscryptionAPI.Card.AbilityExtensions.html#InscryptionAPI_Card_AbilityExtensions_SetOpponentUsable_DiskCardGame_AbilityInfo_System_Boolean_
@@ -4386,6 +4478,15 @@ references:
   fullName.vb: InscryptionAPI.Card.AbilityExtensions.SetOpponentUsable(DiskCardGame.AbilityInfo, Boolean)
   nameWithType: AbilityExtensions.SetOpponentUsable(AbilityInfo, bool)
   nameWithType.vb: AbilityExtensions.SetOpponentUsable(AbilityInfo, Boolean)
+- uid: InscryptionAPI.Card.AbilityExtensions.SetOpponentUsable(DiskCardGame.AbilityInfo,System.Boolean@,System.Boolean)
+  name: SetOpponentUsable(AbilityInfo, out bool, bool)
+  href: api/InscryptionAPI.Card.AbilityExtensions.html#InscryptionAPI_Card_AbilityExtensions_SetOpponentUsable_DiskCardGame_AbilityInfo_System_Boolean__System_Boolean_
+  commentId: M:InscryptionAPI.Card.AbilityExtensions.SetOpponentUsable(DiskCardGame.AbilityInfo,System.Boolean@,System.Boolean)
+  name.vb: SetOpponentUsable(AbilityInfo, Boolean, Boolean)
+  fullName: InscryptionAPI.Card.AbilityExtensions.SetOpponentUsable(DiskCardGame.AbilityInfo, out bool, bool)
+  fullName.vb: InscryptionAPI.Card.AbilityExtensions.SetOpponentUsable(DiskCardGame.AbilityInfo, Boolean, Boolean)
+  nameWithType: AbilityExtensions.SetOpponentUsable(AbilityInfo, out bool, bool)
+  nameWithType.vb: AbilityExtensions.SetOpponentUsable(AbilityInfo, Boolean, Boolean)
 - uid: InscryptionAPI.Card.AbilityExtensions.SetOpponentUsable(InscryptionAPI.Card.AbilityManager.FullAbility,System.Boolean)
   name: SetOpponentUsable(FullAbility, bool)
   href: api/InscryptionAPI.Card.AbilityExtensions.html#InscryptionAPI_Card_AbilityExtensions_SetOpponentUsable_InscryptionAPI_Card_AbilityManager_FullAbility_System_Boolean_
@@ -4395,6 +4496,15 @@ references:
   fullName.vb: InscryptionAPI.Card.AbilityExtensions.SetOpponentUsable(InscryptionAPI.Card.AbilityManager.FullAbility, Boolean)
   nameWithType: AbilityExtensions.SetOpponentUsable(AbilityManager.FullAbility, bool)
   nameWithType.vb: AbilityExtensions.SetOpponentUsable(AbilityManager.FullAbility, Boolean)
+- uid: InscryptionAPI.Card.AbilityExtensions.SetOpponentUsable(InscryptionAPI.Card.AbilityManager.FullAbility,System.Boolean@,System.Boolean)
+  name: SetOpponentUsable(FullAbility, out bool, bool)
+  href: api/InscryptionAPI.Card.AbilityExtensions.html#InscryptionAPI_Card_AbilityExtensions_SetOpponentUsable_InscryptionAPI_Card_AbilityManager_FullAbility_System_Boolean__System_Boolean_
+  commentId: M:InscryptionAPI.Card.AbilityExtensions.SetOpponentUsable(InscryptionAPI.Card.AbilityManager.FullAbility,System.Boolean@,System.Boolean)
+  name.vb: SetOpponentUsable(FullAbility, Boolean, Boolean)
+  fullName: InscryptionAPI.Card.AbilityExtensions.SetOpponentUsable(InscryptionAPI.Card.AbilityManager.FullAbility, out bool, bool)
+  fullName.vb: InscryptionAPI.Card.AbilityExtensions.SetOpponentUsable(InscryptionAPI.Card.AbilityManager.FullAbility, Boolean, Boolean)
+  nameWithType: AbilityExtensions.SetOpponentUsable(AbilityManager.FullAbility, out bool, bool)
+  nameWithType.vb: AbilityExtensions.SetOpponentUsable(AbilityManager.FullAbility, Boolean, Boolean)
 - uid: InscryptionAPI.Card.AbilityExtensions.SetOpponentUsable*
   name: SetOpponentUsable
   href: api/InscryptionAPI.Card.AbilityExtensions.html#InscryptionAPI_Card_AbilityExtensions_SetOpponentUsable_
@@ -4497,6 +4607,15 @@ references:
   fullName.vb: InscryptionAPI.Card.AbilityExtensions.SetPowerlevel(DiskCardGame.AbilityInfo, Integer)
   nameWithType: AbilityExtensions.SetPowerlevel(AbilityInfo, int)
   nameWithType.vb: AbilityExtensions.SetPowerlevel(AbilityInfo, Integer)
+- uid: InscryptionAPI.Card.AbilityExtensions.SetPowerlevel(DiskCardGame.AbilityInfo,System.Int32,System.Int32@)
+  name: SetPowerlevel(AbilityInfo, int, out int)
+  href: api/InscryptionAPI.Card.AbilityExtensions.html#InscryptionAPI_Card_AbilityExtensions_SetPowerlevel_DiskCardGame_AbilityInfo_System_Int32_System_Int32__
+  commentId: M:InscryptionAPI.Card.AbilityExtensions.SetPowerlevel(DiskCardGame.AbilityInfo,System.Int32,System.Int32@)
+  name.vb: SetPowerlevel(AbilityInfo, Integer, Integer)
+  fullName: InscryptionAPI.Card.AbilityExtensions.SetPowerlevel(DiskCardGame.AbilityInfo, int, out int)
+  fullName.vb: InscryptionAPI.Card.AbilityExtensions.SetPowerlevel(DiskCardGame.AbilityInfo, Integer, Integer)
+  nameWithType: AbilityExtensions.SetPowerlevel(AbilityInfo, int, out int)
+  nameWithType.vb: AbilityExtensions.SetPowerlevel(AbilityInfo, Integer, Integer)
 - uid: InscryptionAPI.Card.AbilityExtensions.SetPowerlevel(InscryptionAPI.Card.AbilityManager.FullAbility,System.Int32)
   name: SetPowerlevel(FullAbility, int)
   href: api/InscryptionAPI.Card.AbilityExtensions.html#InscryptionAPI_Card_AbilityExtensions_SetPowerlevel_InscryptionAPI_Card_AbilityManager_FullAbility_System_Int32_
@@ -4506,6 +4625,15 @@ references:
   fullName.vb: InscryptionAPI.Card.AbilityExtensions.SetPowerlevel(InscryptionAPI.Card.AbilityManager.FullAbility, Integer)
   nameWithType: AbilityExtensions.SetPowerlevel(AbilityManager.FullAbility, int)
   nameWithType.vb: AbilityExtensions.SetPowerlevel(AbilityManager.FullAbility, Integer)
+- uid: InscryptionAPI.Card.AbilityExtensions.SetPowerlevel(InscryptionAPI.Card.AbilityManager.FullAbility,System.Int32,System.Int32@)
+  name: SetPowerlevel(FullAbility, int, out int)
+  href: api/InscryptionAPI.Card.AbilityExtensions.html#InscryptionAPI_Card_AbilityExtensions_SetPowerlevel_InscryptionAPI_Card_AbilityManager_FullAbility_System_Int32_System_Int32__
+  commentId: M:InscryptionAPI.Card.AbilityExtensions.SetPowerlevel(InscryptionAPI.Card.AbilityManager.FullAbility,System.Int32,System.Int32@)
+  name.vb: SetPowerlevel(FullAbility, Integer, Integer)
+  fullName: InscryptionAPI.Card.AbilityExtensions.SetPowerlevel(InscryptionAPI.Card.AbilityManager.FullAbility, int, out int)
+  fullName.vb: InscryptionAPI.Card.AbilityExtensions.SetPowerlevel(InscryptionAPI.Card.AbilityManager.FullAbility, Integer, Integer)
+  nameWithType: AbilityExtensions.SetPowerlevel(AbilityManager.FullAbility, int, out int)
+  nameWithType.vb: AbilityExtensions.SetPowerlevel(AbilityManager.FullAbility, Integer, Integer)
 - uid: InscryptionAPI.Card.AbilityExtensions.SetPowerlevel*
   name: SetPowerlevel
   href: api/InscryptionAPI.Card.AbilityExtensions.html#InscryptionAPI_Card_AbilityExtensions_SetPowerlevel_
@@ -11293,6 +11421,209 @@ references:
   isSpec: "True"
   fullName: InscryptionAPI.Card.StatIconManager.Remove
   nameWithType: StatIconManager.Remove
+- uid: InscryptionAPI.Card.TribeExtensions
+  name: TribeExtensions
+  href: api/InscryptionAPI.Card.TribeExtensions.html
+  commentId: T:InscryptionAPI.Card.TribeExtensions
+  fullName: InscryptionAPI.Card.TribeExtensions
+  nameWithType: TribeExtensions
+- uid: InscryptionAPI.Card.TribeExtensions.GetAppearInTribeChoices(InscryptionAPI.Card.TribeInfo)
+  name: GetAppearInTribeChoices(TribeInfo)
+  href: api/InscryptionAPI.Card.TribeExtensions.html#InscryptionAPI_Card_TribeExtensions_GetAppearInTribeChoices_InscryptionAPI_Card_TribeInfo_
+  commentId: M:InscryptionAPI.Card.TribeExtensions.GetAppearInTribeChoices(InscryptionAPI.Card.TribeInfo)
+  fullName: InscryptionAPI.Card.TribeExtensions.GetAppearInTribeChoices(InscryptionAPI.Card.TribeInfo)
+  nameWithType: TribeExtensions.GetAppearInTribeChoices(TribeInfo)
+- uid: InscryptionAPI.Card.TribeExtensions.GetAppearInTribeChoices*
+  name: GetAppearInTribeChoices
+  href: api/InscryptionAPI.Card.TribeExtensions.html#InscryptionAPI_Card_TribeExtensions_GetAppearInTribeChoices_
+  commentId: Overload:InscryptionAPI.Card.TribeExtensions.GetAppearInTribeChoices
+  isSpec: "True"
+  fullName: InscryptionAPI.Card.TribeExtensions.GetAppearInTribeChoices
+  nameWithType: TribeExtensions.GetAppearInTribeChoices
+- uid: InscryptionAPI.Card.TribeExtensions.GetDescription(InscryptionAPI.Card.TribeInfo)
+  name: GetDescription(TribeInfo)
+  href: api/InscryptionAPI.Card.TribeExtensions.html#InscryptionAPI_Card_TribeExtensions_GetDescription_InscryptionAPI_Card_TribeInfo_
+  commentId: M:InscryptionAPI.Card.TribeExtensions.GetDescription(InscryptionAPI.Card.TribeInfo)
+  fullName: InscryptionAPI.Card.TribeExtensions.GetDescription(InscryptionAPI.Card.TribeInfo)
+  nameWithType: TribeExtensions.GetDescription(TribeInfo)
+- uid: InscryptionAPI.Card.TribeExtensions.GetDescription*
+  name: GetDescription
+  href: api/InscryptionAPI.Card.TribeExtensions.html#InscryptionAPI_Card_TribeExtensions_GetDescription_
+  commentId: Overload:InscryptionAPI.Card.TribeExtensions.GetDescription
+  isSpec: "True"
+  fullName: InscryptionAPI.Card.TribeExtensions.GetDescription
+  nameWithType: TribeExtensions.GetDescription
+- uid: InscryptionAPI.Card.TribeExtensions.GetDisplayedName(InscryptionAPI.Card.TribeInfo)
+  name: GetDisplayedName(TribeInfo)
+  href: api/InscryptionAPI.Card.TribeExtensions.html#InscryptionAPI_Card_TribeExtensions_GetDisplayedName_InscryptionAPI_Card_TribeInfo_
+  commentId: M:InscryptionAPI.Card.TribeExtensions.GetDisplayedName(InscryptionAPI.Card.TribeInfo)
+  fullName: InscryptionAPI.Card.TribeExtensions.GetDisplayedName(InscryptionAPI.Card.TribeInfo)
+  nameWithType: TribeExtensions.GetDisplayedName(TribeInfo)
+- uid: InscryptionAPI.Card.TribeExtensions.GetDisplayedName*
+  name: GetDisplayedName
+  href: api/InscryptionAPI.Card.TribeExtensions.html#InscryptionAPI_Card_TribeExtensions_GetDisplayedName_
+  commentId: Overload:InscryptionAPI.Card.TribeExtensions.GetDisplayedName
+  isSpec: "True"
+  fullName: InscryptionAPI.Card.TribeExtensions.GetDisplayedName
+  nameWithType: TribeExtensions.GetDisplayedName
+- uid: InscryptionAPI.Card.TribeExtensions.SetAppearInTribeChoices(InscryptionAPI.Card.TribeInfo,System.Boolean)
+  name: SetAppearInTribeChoices(TribeInfo, bool)
+  href: api/InscryptionAPI.Card.TribeExtensions.html#InscryptionAPI_Card_TribeExtensions_SetAppearInTribeChoices_InscryptionAPI_Card_TribeInfo_System_Boolean_
+  commentId: M:InscryptionAPI.Card.TribeExtensions.SetAppearInTribeChoices(InscryptionAPI.Card.TribeInfo,System.Boolean)
+  name.vb: SetAppearInTribeChoices(TribeInfo, Boolean)
+  fullName: InscryptionAPI.Card.TribeExtensions.SetAppearInTribeChoices(InscryptionAPI.Card.TribeInfo, bool)
+  fullName.vb: InscryptionAPI.Card.TribeExtensions.SetAppearInTribeChoices(InscryptionAPI.Card.TribeInfo, Boolean)
+  nameWithType: TribeExtensions.SetAppearInTribeChoices(TribeInfo, bool)
+  nameWithType.vb: TribeExtensions.SetAppearInTribeChoices(TribeInfo, Boolean)
+- uid: InscryptionAPI.Card.TribeExtensions.SetAppearInTribeChoices*
+  name: SetAppearInTribeChoices
+  href: api/InscryptionAPI.Card.TribeExtensions.html#InscryptionAPI_Card_TribeExtensions_SetAppearInTribeChoices_
+  commentId: Overload:InscryptionAPI.Card.TribeExtensions.SetAppearInTribeChoices
+  isSpec: "True"
+  fullName: InscryptionAPI.Card.TribeExtensions.SetAppearInTribeChoices
+  nameWithType: TribeExtensions.SetAppearInTribeChoices
+- uid: InscryptionAPI.Card.TribeExtensions.SetChoiceCardBackTexture(InscryptionAPI.Card.TribeInfo,System.String)
+  name: SetChoiceCardBackTexture(TribeInfo, string)
+  href: api/InscryptionAPI.Card.TribeExtensions.html#InscryptionAPI_Card_TribeExtensions_SetChoiceCardBackTexture_InscryptionAPI_Card_TribeInfo_System_String_
+  commentId: M:InscryptionAPI.Card.TribeExtensions.SetChoiceCardBackTexture(InscryptionAPI.Card.TribeInfo,System.String)
+  name.vb: SetChoiceCardBackTexture(TribeInfo, String)
+  fullName: InscryptionAPI.Card.TribeExtensions.SetChoiceCardBackTexture(InscryptionAPI.Card.TribeInfo, string)
+  fullName.vb: InscryptionAPI.Card.TribeExtensions.SetChoiceCardBackTexture(InscryptionAPI.Card.TribeInfo, String)
+  nameWithType: TribeExtensions.SetChoiceCardBackTexture(TribeInfo, string)
+  nameWithType.vb: TribeExtensions.SetChoiceCardBackTexture(TribeInfo, String)
+- uid: InscryptionAPI.Card.TribeExtensions.SetChoiceCardBackTexture(InscryptionAPI.Card.TribeInfo,UnityEngine.Sprite)
+  name: SetChoiceCardBackTexture(TribeInfo, Sprite)
+  href: api/InscryptionAPI.Card.TribeExtensions.html#InscryptionAPI_Card_TribeExtensions_SetChoiceCardBackTexture_InscryptionAPI_Card_TribeInfo_UnityEngine_Sprite_
+  commentId: M:InscryptionAPI.Card.TribeExtensions.SetChoiceCardBackTexture(InscryptionAPI.Card.TribeInfo,UnityEngine.Sprite)
+  fullName: InscryptionAPI.Card.TribeExtensions.SetChoiceCardBackTexture(InscryptionAPI.Card.TribeInfo, UnityEngine.Sprite)
+  nameWithType: TribeExtensions.SetChoiceCardBackTexture(TribeInfo, Sprite)
+- uid: InscryptionAPI.Card.TribeExtensions.SetChoiceCardBackTexture(InscryptionAPI.Card.TribeInfo,UnityEngine.Texture2D,System.Nullable{UnityEngine.FilterMode})
+  name: SetChoiceCardBackTexture(TribeInfo, Texture2D, FilterMode?)
+  href: api/InscryptionAPI.Card.TribeExtensions.html#InscryptionAPI_Card_TribeExtensions_SetChoiceCardBackTexture_InscryptionAPI_Card_TribeInfo_UnityEngine_Texture2D_System_Nullable_UnityEngine_FilterMode__
+  commentId: M:InscryptionAPI.Card.TribeExtensions.SetChoiceCardBackTexture(InscryptionAPI.Card.TribeInfo,UnityEngine.Texture2D,System.Nullable{UnityEngine.FilterMode})
+  fullName: InscryptionAPI.Card.TribeExtensions.SetChoiceCardBackTexture(InscryptionAPI.Card.TribeInfo, UnityEngine.Texture2D, UnityEngine.FilterMode?)
+  nameWithType: TribeExtensions.SetChoiceCardBackTexture(TribeInfo, Texture2D, FilterMode?)
+- uid: InscryptionAPI.Card.TribeExtensions.SetChoiceCardBackTexture*
+  name: SetChoiceCardBackTexture
+  href: api/InscryptionAPI.Card.TribeExtensions.html#InscryptionAPI_Card_TribeExtensions_SetChoiceCardBackTexture_
+  commentId: Overload:InscryptionAPI.Card.TribeExtensions.SetChoiceCardBackTexture
+  isSpec: "True"
+  fullName: InscryptionAPI.Card.TribeExtensions.SetChoiceCardBackTexture
+  nameWithType: TribeExtensions.SetChoiceCardBackTexture
+- uid: InscryptionAPI.Card.TribeExtensions.SetDescription(InscryptionAPI.Card.TribeInfo,System.String)
+  name: SetDescription(TribeInfo, string)
+  href: api/InscryptionAPI.Card.TribeExtensions.html#InscryptionAPI_Card_TribeExtensions_SetDescription_InscryptionAPI_Card_TribeInfo_System_String_
+  commentId: M:InscryptionAPI.Card.TribeExtensions.SetDescription(InscryptionAPI.Card.TribeInfo,System.String)
+  name.vb: SetDescription(TribeInfo, String)
+  fullName: InscryptionAPI.Card.TribeExtensions.SetDescription(InscryptionAPI.Card.TribeInfo, string)
+  fullName.vb: InscryptionAPI.Card.TribeExtensions.SetDescription(InscryptionAPI.Card.TribeInfo, String)
+  nameWithType: TribeExtensions.SetDescription(TribeInfo, string)
+  nameWithType.vb: TribeExtensions.SetDescription(TribeInfo, String)
+- uid: InscryptionAPI.Card.TribeExtensions.SetDescription*
+  name: SetDescription
+  href: api/InscryptionAPI.Card.TribeExtensions.html#InscryptionAPI_Card_TribeExtensions_SetDescription_
+  commentId: Overload:InscryptionAPI.Card.TribeExtensions.SetDescription
+  isSpec: "True"
+  fullName: InscryptionAPI.Card.TribeExtensions.SetDescription
+  nameWithType: TribeExtensions.SetDescription
+- uid: InscryptionAPI.Card.TribeExtensions.SetDisplayedName(InscryptionAPI.Card.TribeInfo,System.String)
+  name: SetDisplayedName(TribeInfo, string)
+  href: api/InscryptionAPI.Card.TribeExtensions.html#InscryptionAPI_Card_TribeExtensions_SetDisplayedName_InscryptionAPI_Card_TribeInfo_System_String_
+  commentId: M:InscryptionAPI.Card.TribeExtensions.SetDisplayedName(InscryptionAPI.Card.TribeInfo,System.String)
+  name.vb: SetDisplayedName(TribeInfo, String)
+  fullName: InscryptionAPI.Card.TribeExtensions.SetDisplayedName(InscryptionAPI.Card.TribeInfo, string)
+  fullName.vb: InscryptionAPI.Card.TribeExtensions.SetDisplayedName(InscryptionAPI.Card.TribeInfo, String)
+  nameWithType: TribeExtensions.SetDisplayedName(TribeInfo, string)
+  nameWithType.vb: TribeExtensions.SetDisplayedName(TribeInfo, String)
+- uid: InscryptionAPI.Card.TribeExtensions.SetDisplayedName*
+  name: SetDisplayedName
+  href: api/InscryptionAPI.Card.TribeExtensions.html#InscryptionAPI_Card_TribeExtensions_SetDisplayedName_
+  commentId: Overload:InscryptionAPI.Card.TribeExtensions.SetDisplayedName
+  isSpec: "True"
+  fullName: InscryptionAPI.Card.TribeExtensions.SetDisplayedName
+  nameWithType: TribeExtensions.SetDisplayedName
+- uid: InscryptionAPI.Card.TribeExtensions.SetTribeIconTexture(InscryptionAPI.Card.TribeInfo,System.String)
+  name: SetTribeIconTexture(TribeInfo, string)
+  href: api/InscryptionAPI.Card.TribeExtensions.html#InscryptionAPI_Card_TribeExtensions_SetTribeIconTexture_InscryptionAPI_Card_TribeInfo_System_String_
+  commentId: M:InscryptionAPI.Card.TribeExtensions.SetTribeIconTexture(InscryptionAPI.Card.TribeInfo,System.String)
+  name.vb: SetTribeIconTexture(TribeInfo, String)
+  fullName: InscryptionAPI.Card.TribeExtensions.SetTribeIconTexture(InscryptionAPI.Card.TribeInfo, string)
+  fullName.vb: InscryptionAPI.Card.TribeExtensions.SetTribeIconTexture(InscryptionAPI.Card.TribeInfo, String)
+  nameWithType: TribeExtensions.SetTribeIconTexture(TribeInfo, string)
+  nameWithType.vb: TribeExtensions.SetTribeIconTexture(TribeInfo, String)
+- uid: InscryptionAPI.Card.TribeExtensions.SetTribeIconTexture(InscryptionAPI.Card.TribeInfo,UnityEngine.Sprite)
+  name: SetTribeIconTexture(TribeInfo, Sprite)
+  href: api/InscryptionAPI.Card.TribeExtensions.html#InscryptionAPI_Card_TribeExtensions_SetTribeIconTexture_InscryptionAPI_Card_TribeInfo_UnityEngine_Sprite_
+  commentId: M:InscryptionAPI.Card.TribeExtensions.SetTribeIconTexture(InscryptionAPI.Card.TribeInfo,UnityEngine.Sprite)
+  fullName: InscryptionAPI.Card.TribeExtensions.SetTribeIconTexture(InscryptionAPI.Card.TribeInfo, UnityEngine.Sprite)
+  nameWithType: TribeExtensions.SetTribeIconTexture(TribeInfo, Sprite)
+- uid: InscryptionAPI.Card.TribeExtensions.SetTribeIconTexture(InscryptionAPI.Card.TribeInfo,UnityEngine.Texture2D,System.Nullable{UnityEngine.FilterMode})
+  name: SetTribeIconTexture(TribeInfo, Texture2D, FilterMode?)
+  href: api/InscryptionAPI.Card.TribeExtensions.html#InscryptionAPI_Card_TribeExtensions_SetTribeIconTexture_InscryptionAPI_Card_TribeInfo_UnityEngine_Texture2D_System_Nullable_UnityEngine_FilterMode__
+  commentId: M:InscryptionAPI.Card.TribeExtensions.SetTribeIconTexture(InscryptionAPI.Card.TribeInfo,UnityEngine.Texture2D,System.Nullable{UnityEngine.FilterMode})
+  fullName: InscryptionAPI.Card.TribeExtensions.SetTribeIconTexture(InscryptionAPI.Card.TribeInfo, UnityEngine.Texture2D, UnityEngine.FilterMode?)
+  nameWithType: TribeExtensions.SetTribeIconTexture(TribeInfo, Texture2D, FilterMode?)
+- uid: InscryptionAPI.Card.TribeExtensions.SetTribeIconTexture*
+  name: SetTribeIconTexture
+  href: api/InscryptionAPI.Card.TribeExtensions.html#InscryptionAPI_Card_TribeExtensions_SetTribeIconTexture_
+  commentId: Overload:InscryptionAPI.Card.TribeExtensions.SetTribeIconTexture
+  isSpec: "True"
+  fullName: InscryptionAPI.Card.TribeExtensions.SetTribeIconTexture
+  nameWithType: TribeExtensions.SetTribeIconTexture
+- uid: InscryptionAPI.Card.TribeInfo
+  name: TribeInfo
+  href: api/InscryptionAPI.Card.TribeInfo.html
+  commentId: T:InscryptionAPI.Card.TribeInfo
+  fullName: InscryptionAPI.Card.TribeInfo
+  nameWithType: TribeInfo
+- uid: InscryptionAPI.Card.TribeInfo.cardback
+  name: cardback
+  href: api/InscryptionAPI.Card.TribeInfo.html#InscryptionAPI_Card_TribeInfo_cardback
+  commentId: F:InscryptionAPI.Card.TribeInfo.cardback
+  fullName: InscryptionAPI.Card.TribeInfo.cardback
+  nameWithType: TribeInfo.cardback
+- uid: InscryptionAPI.Card.TribeInfo.description
+  name: description
+  href: api/InscryptionAPI.Card.TribeInfo.html#InscryptionAPI_Card_TribeInfo_description
+  commentId: F:InscryptionAPI.Card.TribeInfo.description
+  fullName: InscryptionAPI.Card.TribeInfo.description
+  nameWithType: TribeInfo.description
+- uid: InscryptionAPI.Card.TribeInfo.displayedName
+  name: displayedName
+  href: api/InscryptionAPI.Card.TribeInfo.html#InscryptionAPI_Card_TribeInfo_displayedName
+  commentId: F:InscryptionAPI.Card.TribeInfo.displayedName
+  fullName: InscryptionAPI.Card.TribeInfo.displayedName
+  nameWithType: TribeInfo.displayedName
+- uid: InscryptionAPI.Card.TribeInfo.guid
+  name: guid
+  href: api/InscryptionAPI.Card.TribeInfo.html#InscryptionAPI_Card_TribeInfo_guid
+  commentId: F:InscryptionAPI.Card.TribeInfo.guid
+  fullName: InscryptionAPI.Card.TribeInfo.guid
+  nameWithType: TribeInfo.guid
+- uid: InscryptionAPI.Card.TribeInfo.icon
+  name: icon
+  href: api/InscryptionAPI.Card.TribeInfo.html#InscryptionAPI_Card_TribeInfo_icon
+  commentId: F:InscryptionAPI.Card.TribeInfo.icon
+  fullName: InscryptionAPI.Card.TribeInfo.icon
+  nameWithType: TribeInfo.icon
+- uid: InscryptionAPI.Card.TribeInfo.name
+  name: name
+  href: api/InscryptionAPI.Card.TribeInfo.html#InscryptionAPI_Card_TribeInfo_name
+  commentId: F:InscryptionAPI.Card.TribeInfo.name
+  fullName: InscryptionAPI.Card.TribeInfo.name
+  nameWithType: TribeInfo.name
+- uid: InscryptionAPI.Card.TribeInfo.tribe
+  name: tribe
+  href: api/InscryptionAPI.Card.TribeInfo.html#InscryptionAPI_Card_TribeInfo_tribe
+  commentId: F:InscryptionAPI.Card.TribeInfo.tribe
+  fullName: InscryptionAPI.Card.TribeInfo.tribe
+  nameWithType: TribeInfo.tribe
+- uid: InscryptionAPI.Card.TribeInfo.tribeChoice
+  name: tribeChoice
+  href: api/InscryptionAPI.Card.TribeInfo.html#InscryptionAPI_Card_TribeInfo_tribeChoice
+  commentId: F:InscryptionAPI.Card.TribeInfo.tribeChoice
+  fullName: InscryptionAPI.Card.TribeInfo.tribeChoice
+  nameWithType: TribeInfo.tribeChoice
 - uid: InscryptionAPI.Card.TribeManager
   name: TribeManager
   href: api/InscryptionAPI.Card.TribeManager.html
@@ -11308,6 +11639,24 @@ references:
   fullName.vb: InscryptionAPI.Card.TribeManager.Add(String, String, String, Boolean, String)
   nameWithType: TribeManager.Add(string, string, string, bool, string)
   nameWithType.vb: TribeManager.Add(String, String, String, Boolean, String)
+- uid: InscryptionAPI.Card.TribeManager.Add(System.String,System.String,System.String,System.String,System.String,System.Boolean,System.String)
+  name: Add(string, string, string, string, string, bool, string)
+  href: api/InscryptionAPI.Card.TribeManager.html#InscryptionAPI_Card_TribeManager_Add_System_String_System_String_System_String_System_String_System_String_System_Boolean_System_String_
+  commentId: M:InscryptionAPI.Card.TribeManager.Add(System.String,System.String,System.String,System.String,System.String,System.Boolean,System.String)
+  name.vb: Add(String, String, String, String, String, Boolean, String)
+  fullName: InscryptionAPI.Card.TribeManager.Add(string, string, string, string, string, bool, string)
+  fullName.vb: InscryptionAPI.Card.TribeManager.Add(String, String, String, String, String, Boolean, String)
+  nameWithType: TribeManager.Add(string, string, string, string, string, bool, string)
+  nameWithType.vb: TribeManager.Add(String, String, String, String, String, Boolean, String)
+- uid: InscryptionAPI.Card.TribeManager.Add(System.String,System.String,System.String,System.String,UnityEngine.Texture2D,System.Boolean,UnityEngine.Texture2D)
+  name: Add(string, string, string, string, Texture2D, bool, Texture2D)
+  href: api/InscryptionAPI.Card.TribeManager.html#InscryptionAPI_Card_TribeManager_Add_System_String_System_String_System_String_System_String_UnityEngine_Texture2D_System_Boolean_UnityEngine_Texture2D_
+  commentId: M:InscryptionAPI.Card.TribeManager.Add(System.String,System.String,System.String,System.String,UnityEngine.Texture2D,System.Boolean,UnityEngine.Texture2D)
+  name.vb: Add(String, String, String, String, Texture2D, Boolean, Texture2D)
+  fullName: InscryptionAPI.Card.TribeManager.Add(string, string, string, string, UnityEngine.Texture2D, bool, UnityEngine.Texture2D)
+  fullName.vb: InscryptionAPI.Card.TribeManager.Add(String, String, String, String, UnityEngine.Texture2D, Boolean, UnityEngine.Texture2D)
+  nameWithType: TribeManager.Add(string, string, string, string, Texture2D, bool, Texture2D)
+  nameWithType.vb: TribeManager.Add(String, String, String, String, Texture2D, Boolean, Texture2D)
 - uid: InscryptionAPI.Card.TribeManager.Add(System.String,System.String,UnityEngine.Texture2D,System.Boolean,UnityEngine.Texture2D)
   name: Add(string, string, Texture2D, bool, Texture2D)
   href: api/InscryptionAPI.Card.TribeManager.html#InscryptionAPI_Card_TribeManager_Add_System_String_System_String_UnityEngine_Texture2D_System_Boolean_UnityEngine_Texture2D_
@@ -11324,6 +11673,19 @@ references:
   isSpec: "True"
   fullName: InscryptionAPI.Card.TribeManager.Add
   nameWithType: TribeManager.Add
+- uid: InscryptionAPI.Card.TribeManager.AllModdedTribes
+  name: AllModdedTribes
+  href: api/InscryptionAPI.Card.TribeManager.html#InscryptionAPI_Card_TribeManager_AllModdedTribes
+  commentId: P:InscryptionAPI.Card.TribeManager.AllModdedTribes
+  fullName: InscryptionAPI.Card.TribeManager.AllModdedTribes
+  nameWithType: TribeManager.AllModdedTribes
+- uid: InscryptionAPI.Card.TribeManager.AllModdedTribes*
+  name: AllModdedTribes
+  href: api/InscryptionAPI.Card.TribeManager.html#InscryptionAPI_Card_TribeManager_AllModdedTribes_
+  commentId: Overload:InscryptionAPI.Card.TribeManager.AllModdedTribes
+  isSpec: "True"
+  fullName: InscryptionAPI.Card.TribeManager.AllModdedTribes
+  nameWithType: TribeManager.AllModdedTribes
 - uid: InscryptionAPI.Card.TribeManager.GetCustomTribeInfo(DiskCardGame.Tribe)
   name: GetCustomTribeInfo(Tribe)
   href: api/InscryptionAPI.Card.TribeManager.html#InscryptionAPI_Card_TribeManager_GetCustomTribeInfo_DiskCardGame_Tribe_
@@ -11337,6 +11699,19 @@ references:
   isSpec: "True"
   fullName: InscryptionAPI.Card.TribeManager.GetCustomTribeInfo
   nameWithType: TribeManager.GetCustomTribeInfo
+- uid: InscryptionAPI.Card.TribeManager.GetModdedTribeInfo(DiskCardGame.Tribe)
+  name: GetModdedTribeInfo(Tribe)
+  href: api/InscryptionAPI.Card.TribeManager.html#InscryptionAPI_Card_TribeManager_GetModdedTribeInfo_DiskCardGame_Tribe_
+  commentId: M:InscryptionAPI.Card.TribeManager.GetModdedTribeInfo(DiskCardGame.Tribe)
+  fullName: InscryptionAPI.Card.TribeManager.GetModdedTribeInfo(DiskCardGame.Tribe)
+  nameWithType: TribeManager.GetModdedTribeInfo(Tribe)
+- uid: InscryptionAPI.Card.TribeManager.GetModdedTribeInfo*
+  name: GetModdedTribeInfo
+  href: api/InscryptionAPI.Card.TribeManager.html#InscryptionAPI_Card_TribeManager_GetModdedTribeInfo_
+  commentId: Overload:InscryptionAPI.Card.TribeManager.GetModdedTribeInfo
+  isSpec: "True"
+  fullName: InscryptionAPI.Card.TribeManager.GetModdedTribeInfo
+  nameWithType: TribeManager.GetModdedTribeInfo
 - uid: InscryptionAPI.Card.TribeManager.GetTribeIcon(DiskCardGame.Tribe,System.Boolean)
   name: GetTribeIcon(Tribe, bool)
   href: api/InscryptionAPI.Card.TribeManager.html#InscryptionAPI_Card_TribeManager_GetTribeIcon_DiskCardGame_Tribe_System_Boolean_
@@ -11384,42 +11759,6 @@ references:
   commentId: T:InscryptionAPI.Card.TribeManager.TribeInfo
   fullName: InscryptionAPI.Card.TribeManager.TribeInfo
   nameWithType: TribeManager.TribeInfo
-- uid: InscryptionAPI.Card.TribeManager.TribeInfo.cardback
-  name: cardback
-  href: api/InscryptionAPI.Card.TribeManager.TribeInfo.html#InscryptionAPI_Card_TribeManager_TribeInfo_cardback
-  commentId: F:InscryptionAPI.Card.TribeManager.TribeInfo.cardback
-  fullName: InscryptionAPI.Card.TribeManager.TribeInfo.cardback
-  nameWithType: TribeManager.TribeInfo.cardback
-- uid: InscryptionAPI.Card.TribeManager.TribeInfo.guid
-  name: guid
-  href: api/InscryptionAPI.Card.TribeManager.TribeInfo.html#InscryptionAPI_Card_TribeManager_TribeInfo_guid
-  commentId: F:InscryptionAPI.Card.TribeManager.TribeInfo.guid
-  fullName: InscryptionAPI.Card.TribeManager.TribeInfo.guid
-  nameWithType: TribeManager.TribeInfo.guid
-- uid: InscryptionAPI.Card.TribeManager.TribeInfo.icon
-  name: icon
-  href: api/InscryptionAPI.Card.TribeManager.TribeInfo.html#InscryptionAPI_Card_TribeManager_TribeInfo_icon
-  commentId: F:InscryptionAPI.Card.TribeManager.TribeInfo.icon
-  fullName: InscryptionAPI.Card.TribeManager.TribeInfo.icon
-  nameWithType: TribeManager.TribeInfo.icon
-- uid: InscryptionAPI.Card.TribeManager.TribeInfo.name
-  name: name
-  href: api/InscryptionAPI.Card.TribeManager.TribeInfo.html#InscryptionAPI_Card_TribeManager_TribeInfo_name
-  commentId: F:InscryptionAPI.Card.TribeManager.TribeInfo.name
-  fullName: InscryptionAPI.Card.TribeManager.TribeInfo.name
-  nameWithType: TribeManager.TribeInfo.name
-- uid: InscryptionAPI.Card.TribeManager.TribeInfo.tribe
-  name: tribe
-  href: api/InscryptionAPI.Card.TribeManager.TribeInfo.html#InscryptionAPI_Card_TribeManager_TribeInfo_tribe
-  commentId: F:InscryptionAPI.Card.TribeManager.TribeInfo.tribe
-  fullName: InscryptionAPI.Card.TribeManager.TribeInfo.tribe
-  nameWithType: TribeManager.TribeInfo.tribe
-- uid: InscryptionAPI.Card.TribeManager.TribeInfo.tribeChoice
-  name: tribeChoice
-  href: api/InscryptionAPI.Card.TribeManager.TribeInfo.html#InscryptionAPI_Card_TribeManager_TribeInfo_tribeChoice
-  commentId: F:InscryptionAPI.Card.TribeManager.TribeInfo.tribeChoice
-  fullName: InscryptionAPI.Card.TribeManager.TribeInfo.tribeChoice
-  nameWithType: TribeManager.TribeInfo.tribeChoice
 - uid: InscryptionAPI.CardCosts
   name: InscryptionAPI.CardCosts
   href: api/InscryptionAPI.CardCosts.html
@@ -16288,14 +16627,7 @@ references:
 - uid: InscryptionAPI.Localizing.LocalizationManager.AllLanguages
   name: AllLanguages
   href: api/InscryptionAPI.Localizing.LocalizationManager.html#InscryptionAPI_Localizing_LocalizationManager_AllLanguages
-  commentId: P:InscryptionAPI.Localizing.LocalizationManager.AllLanguages
-  fullName: InscryptionAPI.Localizing.LocalizationManager.AllLanguages
-  nameWithType: LocalizationManager.AllLanguages
-- uid: InscryptionAPI.Localizing.LocalizationManager.AllLanguages*
-  name: AllLanguages
-  href: api/InscryptionAPI.Localizing.LocalizationManager.html#InscryptionAPI_Localizing_LocalizationManager_AllLanguages_
-  commentId: Overload:InscryptionAPI.Localizing.LocalizationManager.AllLanguages
-  isSpec: "True"
+  commentId: F:InscryptionAPI.Localizing.LocalizationManager.AllLanguages
   fullName: InscryptionAPI.Localizing.LocalizationManager.AllLanguages
   nameWithType: LocalizationManager.AllLanguages
 - uid: InscryptionAPI.Localizing.LocalizationManager.CodeToLanguage(System.String)
@@ -16371,14 +16703,7 @@ references:
 - uid: InscryptionAPI.Localizing.LocalizationManager.CustomTranslations
   name: CustomTranslations
   href: api/InscryptionAPI.Localizing.LocalizationManager.html#InscryptionAPI_Localizing_LocalizationManager_CustomTranslations
-  commentId: P:InscryptionAPI.Localizing.LocalizationManager.CustomTranslations
-  fullName: InscryptionAPI.Localizing.LocalizationManager.CustomTranslations
-  nameWithType: LocalizationManager.CustomTranslations
-- uid: InscryptionAPI.Localizing.LocalizationManager.CustomTranslations*
-  name: CustomTranslations
-  href: api/InscryptionAPI.Localizing.LocalizationManager.html#InscryptionAPI_Localizing_LocalizationManager_CustomTranslations_
-  commentId: Overload:InscryptionAPI.Localizing.LocalizationManager.CustomTranslations
-  isSpec: "True"
+  commentId: F:InscryptionAPI.Localizing.LocalizationManager.CustomTranslations
   fullName: InscryptionAPI.Localizing.LocalizationManager.CustomTranslations
   nameWithType: LocalizationManager.CustomTranslations
 - uid: InscryptionAPI.Localizing.LocalizationManager.ExportAllToCSV
@@ -16507,14 +16832,7 @@ references:
 - uid: InscryptionAPI.Localizing.LocalizationManager.NewLanguages
   name: NewLanguages
   href: api/InscryptionAPI.Localizing.LocalizationManager.html#InscryptionAPI_Localizing_LocalizationManager_NewLanguages
-  commentId: P:InscryptionAPI.Localizing.LocalizationManager.NewLanguages
-  fullName: InscryptionAPI.Localizing.LocalizationManager.NewLanguages
-  nameWithType: LocalizationManager.NewLanguages
-- uid: InscryptionAPI.Localizing.LocalizationManager.NewLanguages*
-  name: NewLanguages
-  href: api/InscryptionAPI.Localizing.LocalizationManager.html#InscryptionAPI_Localizing_LocalizationManager_NewLanguages_
-  commentId: Overload:InscryptionAPI.Localizing.LocalizationManager.NewLanguages
-  isSpec: "True"
+  commentId: F:InscryptionAPI.Localizing.LocalizationManager.NewLanguages
   fullName: InscryptionAPI.Localizing.LocalizationManager.NewLanguages
   nameWithType: LocalizationManager.NewLanguages
 - uid: InscryptionAPI.Localizing.LocalizationManager.OnLanguageLoaded
@@ -16523,6 +16841,45 @@ references:
   commentId: F:InscryptionAPI.Localizing.LocalizationManager.OnLanguageLoaded
   fullName: InscryptionAPI.Localizing.LocalizationManager.OnLanguageLoaded
   nameWithType: LocalizationManager.OnLanguageLoaded
+- uid: InscryptionAPI.Localizing.LocalizationManager.RegisteredCustomLanguages
+  name: RegisteredCustomLanguages
+  href: api/InscryptionAPI.Localizing.LocalizationManager.html#InscryptionAPI_Localizing_LocalizationManager_RegisteredCustomLanguages
+  commentId: P:InscryptionAPI.Localizing.LocalizationManager.RegisteredCustomLanguages
+  fullName: InscryptionAPI.Localizing.LocalizationManager.RegisteredCustomLanguages
+  nameWithType: LocalizationManager.RegisteredCustomLanguages
+- uid: InscryptionAPI.Localizing.LocalizationManager.RegisteredCustomLanguages*
+  name: RegisteredCustomLanguages
+  href: api/InscryptionAPI.Localizing.LocalizationManager.html#InscryptionAPI_Localizing_LocalizationManager_RegisteredCustomLanguages_
+  commentId: Overload:InscryptionAPI.Localizing.LocalizationManager.RegisteredCustomLanguages
+  isSpec: "True"
+  fullName: InscryptionAPI.Localizing.LocalizationManager.RegisteredCustomLanguages
+  nameWithType: LocalizationManager.RegisteredCustomLanguages
+- uid: InscryptionAPI.Localizing.LocalizationManager.RegisteredCustomTranslations
+  name: RegisteredCustomTranslations
+  href: api/InscryptionAPI.Localizing.LocalizationManager.html#InscryptionAPI_Localizing_LocalizationManager_RegisteredCustomTranslations
+  commentId: P:InscryptionAPI.Localizing.LocalizationManager.RegisteredCustomTranslations
+  fullName: InscryptionAPI.Localizing.LocalizationManager.RegisteredCustomTranslations
+  nameWithType: LocalizationManager.RegisteredCustomTranslations
+- uid: InscryptionAPI.Localizing.LocalizationManager.RegisteredCustomTranslations*
+  name: RegisteredCustomTranslations
+  href: api/InscryptionAPI.Localizing.LocalizationManager.html#InscryptionAPI_Localizing_LocalizationManager_RegisteredCustomTranslations_
+  commentId: Overload:InscryptionAPI.Localizing.LocalizationManager.RegisteredCustomTranslations
+  isSpec: "True"
+  fullName: InscryptionAPI.Localizing.LocalizationManager.RegisteredCustomTranslations
+  nameWithType: LocalizationManager.RegisteredCustomTranslations
+- uid: InscryptionAPI.Localizing.LocalizationManager.RegisteredLanguages
+  name: RegisteredLanguages
+  href: api/InscryptionAPI.Localizing.LocalizationManager.html#InscryptionAPI_Localizing_LocalizationManager_RegisteredLanguages
+  commentId: P:InscryptionAPI.Localizing.LocalizationManager.RegisteredLanguages
+  fullName: InscryptionAPI.Localizing.LocalizationManager.RegisteredLanguages
+  nameWithType: LocalizationManager.RegisteredLanguages
+- uid: InscryptionAPI.Localizing.LocalizationManager.RegisteredLanguages*
+  name: RegisteredLanguages
+  href: api/InscryptionAPI.Localizing.LocalizationManager.html#InscryptionAPI_Localizing_LocalizationManager_RegisteredLanguages_
+  commentId: Overload:InscryptionAPI.Localizing.LocalizationManager.RegisteredLanguages
+  isSpec: "True"
+  fullName: InscryptionAPI.Localizing.LocalizationManager.RegisteredLanguages
+  nameWithType: LocalizationManager.RegisteredLanguages
 - uid: InscryptionAPI.Localizing.LocalizationManager.Translate(System.String,System.String,System.String,System.String,Language)
   name: Translate(string, string, string, string, Language)
   href: api/InscryptionAPI.Localizing.LocalizationManager.html#InscryptionAPI_Localizing_LocalizationManager_Translate_System_String_System_String_System_String_System_String_Language_
@@ -26583,6 +26940,49 @@ references:
   isSpec: "True"
   fullName: InscryptionCommunityPatch.Card.SentryTailOnHitFix.NewOnCardGettingAttacked
   nameWithType: SentryTailOnHitFix.NewOnCardGettingAttacked
+- uid: InscryptionCommunityPatch.Card.SigilDisablerAndEnablerClass
+  name: SigilDisablerAndEnablerClass
+  href: community/InscryptionCommunityPatch.Card.SigilDisablerAndEnablerClass.html
+  commentId: T:InscryptionCommunityPatch.Card.SigilDisablerAndEnablerClass
+  fullName: InscryptionCommunityPatch.Card.SigilDisablerAndEnablerClass
+  nameWithType: SigilDisablerAndEnablerClass
+- uid: InscryptionCommunityPatch.Card.SigilDisablerAndEnablerClass.AbilitiesToExcludeByForce
+  name: AbilitiesToExcludeByForce
+  href: community/InscryptionCommunityPatch.Card.SigilDisablerAndEnablerClass.html#InscryptionCommunityPatch_Card_SigilDisablerAndEnablerClass_AbilitiesToExcludeByForce
+  commentId: F:InscryptionCommunityPatch.Card.SigilDisablerAndEnablerClass.AbilitiesToExcludeByForce
+  fullName: InscryptionCommunityPatch.Card.SigilDisablerAndEnablerClass.AbilitiesToExcludeByForce
+  nameWithType: SigilDisablerAndEnablerClass.AbilitiesToExcludeByForce
+- uid: InscryptionCommunityPatch.Card.SigilDisablerAndEnablerClass.AbilitiesToIncludeByForce
+  name: AbilitiesToIncludeByForce
+  href: community/InscryptionCommunityPatch.Card.SigilDisablerAndEnablerClass.html#InscryptionCommunityPatch_Card_SigilDisablerAndEnablerClass_AbilitiesToIncludeByForce
+  commentId: F:InscryptionCommunityPatch.Card.SigilDisablerAndEnablerClass.AbilitiesToIncludeByForce
+  fullName: InscryptionCommunityPatch.Card.SigilDisablerAndEnablerClass.AbilitiesToIncludeByForce
+  nameWithType: SigilDisablerAndEnablerClass.AbilitiesToIncludeByForce
+- uid: InscryptionCommunityPatch.Card.SigilDisablerAndEnablerClass.EnableSigilDisabler
+  name: EnableSigilDisabler
+  href: community/InscryptionCommunityPatch.Card.SigilDisablerAndEnablerClass.html#InscryptionCommunityPatch_Card_SigilDisablerAndEnablerClass_EnableSigilDisabler
+  commentId: F:InscryptionCommunityPatch.Card.SigilDisablerAndEnablerClass.EnableSigilDisabler
+  fullName: InscryptionCommunityPatch.Card.SigilDisablerAndEnablerClass.EnableSigilDisabler
+  nameWithType: SigilDisablerAndEnablerClass.EnableSigilDisabler
+- uid: InscryptionCommunityPatch.Card.SigilDisablerAndEnablerClass.EnableSigilEnabler
+  name: EnableSigilEnabler
+  href: community/InscryptionCommunityPatch.Card.SigilDisablerAndEnablerClass.html#InscryptionCommunityPatch_Card_SigilDisablerAndEnablerClass_EnableSigilEnabler
+  commentId: F:InscryptionCommunityPatch.Card.SigilDisablerAndEnablerClass.EnableSigilEnabler
+  fullName: InscryptionCommunityPatch.Card.SigilDisablerAndEnablerClass.EnableSigilEnabler
+  nameWithType: SigilDisablerAndEnablerClass.EnableSigilEnabler
+- uid: InscryptionCommunityPatch.Card.SigilDisablerAndEnablerClass.SigilDisablerAndEnabler
+  name: SigilDisablerAndEnabler()
+  href: community/InscryptionCommunityPatch.Card.SigilDisablerAndEnablerClass.html#InscryptionCommunityPatch_Card_SigilDisablerAndEnablerClass_SigilDisablerAndEnabler
+  commentId: M:InscryptionCommunityPatch.Card.SigilDisablerAndEnablerClass.SigilDisablerAndEnabler
+  fullName: InscryptionCommunityPatch.Card.SigilDisablerAndEnablerClass.SigilDisablerAndEnabler()
+  nameWithType: SigilDisablerAndEnablerClass.SigilDisablerAndEnabler()
+- uid: InscryptionCommunityPatch.Card.SigilDisablerAndEnablerClass.SigilDisablerAndEnabler*
+  name: SigilDisablerAndEnabler
+  href: community/InscryptionCommunityPatch.Card.SigilDisablerAndEnablerClass.html#InscryptionCommunityPatch_Card_SigilDisablerAndEnablerClass_SigilDisablerAndEnabler_
+  commentId: Overload:InscryptionCommunityPatch.Card.SigilDisablerAndEnablerClass.SigilDisablerAndEnabler
+  isSpec: "True"
+  fullName: InscryptionCommunityPatch.Card.SigilDisablerAndEnablerClass.SigilDisablerAndEnabler
+  nameWithType: SigilDisablerAndEnablerClass.SigilDisablerAndEnabler
 - uid: InscryptionCommunityPatch.Card.SniperFix
   name: SniperFix
   href: community/InscryptionCommunityPatch.Card.SniperFix.html

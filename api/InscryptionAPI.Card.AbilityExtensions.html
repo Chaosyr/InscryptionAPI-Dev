@@ -664,7 +664,7 @@ Class AbilityExtensions  <a class="header-action link-secondary" title="View sou
   <div class="markdown level1 summary">
     <h4>Summary</h4>
     <p>The following is a brief description of what this member does, and what it is meant for: </p>
-  <p>Adds one or more metacategories to the ability. Duplicate categories will not be added.</p>
+  <p>Adds one or more <span class="xref">DiskCardGame.AbilityMetaCategory</span> to the ability. Duplicate categories will not be added.</p>
 
   </div>
 
@@ -712,7 +712,7 @@ Class AbilityExtensions  <a class="header-action link-secondary" title="View sou
           categories
           </div>
         </td>
-        <td><p>The metacategories to add.</p>
+        <td><p>The <span class="xref">DiskCardGame.AbilityMetaCategory</span> to add.</p>
 </td>
       </tr>
 
@@ -756,7 +756,7 @@ Class AbilityExtensions  <a class="header-action link-secondary" title="View sou
 
   <h3 id="InscryptionAPI_Card_AbilityExtensions_AddMetaCategories_DiskCardGame_StatIconInfo_DiskCardGame_AbilityMetaCategory___" data-uid="InscryptionAPI.Card.AbilityExtensions.AddMetaCategories(DiskCardGame.StatIconInfo,DiskCardGame.AbilityMetaCategory[])">
   AddMetaCategories(StatIconInfo, params AbilityMetaCategory[])
-  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Card/AbilityExtensions.cs/#L673"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Card/AbilityExtensions.cs/#L822"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary">
@@ -832,6 +832,374 @@ Class AbilityExtensions  <a class="header-action link-secondary" title="View sou
       <tr>
         <td><span class="xref">StatIconInfo</span></td>
         <td><p>The same <span class="xref">DiskCardGame.StatIconInfo</span> so a chain can continue.</p>
+</td>
+      </tr>
+    </tbody>
+  </table>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="InscryptionAPI_Card_AbilityExtensions_ClearMetaCategories_" data-uid="InscryptionAPI.Card.AbilityExtensions.ClearMetaCategories*" data-overload></a>
+
+  <h3 id="InscryptionAPI_Card_AbilityExtensions_ClearMetaCategories_DiskCardGame_AbilityInfo_" data-uid="InscryptionAPI.Card.AbilityExtensions.ClearMetaCategories(DiskCardGame.AbilityInfo)">
+  ClearMetaCategories(AbilityInfo)
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Card/AbilityExtensions.cs/#L230"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary">
+    <h4>Summary</h4>
+    <p>The following is a brief description of what this member does, and what it is meant for: </p>
+  <p>Clears out all of the <span class="xref">DiskCardGame.AbilityInfo</span>'s <span class="xref">DiskCardGame.AbilityMetaCategory</span> List and returns it as a List.</p>
+
+  </div>
+
+
+  <h4 id="InscryptionAPI_Card_AbilityExtensions_ClearMetaCategories_DiskCardGame_AbilityInfo__syntax">
+    Syntax
+  </h4>
+  <p>The following codeblock is the declaration syntax of this member found in the code: </p>
+
+  <div class="codewrapper">
+    <pre><code class="lang- hljs">public static AbilityInfo ClearMetaCategories(this AbilityInfo info)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <p>The following table is a full list of parameters used by this member, in the form of <code>type, name | description</code> for your ease of convenience, if you don't know what a given type is, you can click it and it will link to its definition at the associated documentation. The table is below: </p>
+
+  <table class="api-parameters">
+    <thead>
+      <tr>
+        <th>Name</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+
+    <tbody>
+
+      <tr>
+        <td>
+          <div class="parameter-type">
+          <span class="xref">AbilityInfo</span>
+          </div>
+          <div class="parametername">
+          info
+          </div>
+        </td>
+        <td><p>The <span class="xref">DiskCardGame.AbilityInfo</span> you want to modify.</p>
+</td>
+      </tr>
+
+    </tbody>
+  </table>
+
+  <h4 class="section">Returns</h4>
+  <p>The following table is a full list of returns used by this member, in the form of <code>type, name | description</code> for your ease of convenience, if you don't know what a given type is, you can click it and it will link to its definition at the associated documentation. The table is below: </p>
+
+  <table class="api-returns">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+
+    <tbody>
+      <tr>
+        <td><span class="xref">AbilityInfo</span></td>
+        <td><p>The same <span class="xref">DiskCardGame.AbilityInfo</span> so a chain can continue.</p>
+</td>
+      </tr>
+    </tbody>
+  </table>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="InscryptionAPI_Card_AbilityExtensions_ClearMetaCategories_" data-uid="InscryptionAPI.Card.AbilityExtensions.ClearMetaCategories*" data-overload></a>
+
+  <h3 id="InscryptionAPI_Card_AbilityExtensions_ClearMetaCategories_DiskCardGame_AbilityInfo_System_Collections_Generic_List_DiskCardGame_AbilityMetaCategory___" data-uid="InscryptionAPI.Card.AbilityExtensions.ClearMetaCategories(DiskCardGame.AbilityInfo,System.Collections.Generic.List{DiskCardGame.AbilityMetaCategory}@)">
+  ClearMetaCategories(AbilityInfo, out List&lt;AbilityMetaCategory&gt;)
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Card/AbilityExtensions.cs/#L207"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary">
+    <h4>Summary</h4>
+    <p>The following is a brief description of what this member does, and what it is meant for: </p>
+  <p>Clears out all of the <span class="xref">DiskCardGame.AbilityInfo</span>'s <span class="xref">DiskCardGame.AbilityMetaCategory</span> List and returns it as a List.</p>
+
+  </div>
+
+
+  <h4 id="InscryptionAPI_Card_AbilityExtensions_ClearMetaCategories_DiskCardGame_AbilityInfo_System_Collections_Generic_List_DiskCardGame_AbilityMetaCategory____syntax">
+    Syntax
+  </h4>
+  <p>The following codeblock is the declaration syntax of this member found in the code: </p>
+
+  <div class="codewrapper">
+    <pre><code class="lang- hljs">public static AbilityInfo ClearMetaCategories(this AbilityInfo info, out List&lt;AbilityMetaCategory&gt; metaCategories)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <p>The following table is a full list of parameters used by this member, in the form of <code>type, name | description</code> for your ease of convenience, if you don't know what a given type is, you can click it and it will link to its definition at the associated documentation. The table is below: </p>
+
+  <table class="api-parameters">
+    <thead>
+      <tr>
+        <th>Name</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+
+    <tbody>
+
+      <tr>
+        <td>
+          <div class="parameter-type">
+          <span class="xref">AbilityInfo</span>
+          </div>
+          <div class="parametername">
+          info
+          </div>
+        </td>
+        <td><p>The <span class="xref">DiskCardGame.AbilityInfo</span> you want to modify.</p>
+</td>
+      </tr>
+      <tr>
+        <td>
+          <div class="parameter-type">
+          <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;<span class="xref">AbilityMetaCategory</span>&gt;
+          </div>
+          <div class="parametername">
+          metaCategories
+          </div>
+        </td>
+        <td><p>The original <span class="xref">DiskCardGame.AbilityMetaCategory</span> List prior to it being cleared.</p>
+</td>
+      </tr>
+
+    </tbody>
+  </table>
+
+  <h4 class="section">Returns</h4>
+  <p>The following table is a full list of returns used by this member, in the form of <code>type, name | description</code> for your ease of convenience, if you don't know what a given type is, you can click it and it will link to its definition at the associated documentation. The table is below: </p>
+
+  <table class="api-returns">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+
+    <tbody>
+      <tr>
+        <td><span class="xref">AbilityInfo</span></td>
+        <td><p>The same <span class="xref">DiskCardGame.AbilityInfo</span> so a chain can continue.</p>
+</td>
+      </tr>
+    </tbody>
+  </table>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="InscryptionAPI_Card_AbilityExtensions_ClearMetaCategories_" data-uid="InscryptionAPI.Card.AbilityExtensions.ClearMetaCategories*" data-overload></a>
+
+  <h3 id="InscryptionAPI_Card_AbilityExtensions_ClearMetaCategories_InscryptionAPI_Card_AbilityManager_FullAbility_" data-uid="InscryptionAPI.Card.AbilityExtensions.ClearMetaCategories(InscryptionAPI.Card.AbilityManager.FullAbility)">
+  ClearMetaCategories(FullAbility)
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Card/AbilityExtensions.cs/#L240"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary">
+    <h4>Summary</h4>
+    <p>The following is a brief description of what this member does, and what it is meant for: </p>
+  <p>Clears out all of the <a class="xref" href="InscryptionAPI.Card.AbilityManager.FullAbility.html">AbilityManager.FullAbility</a>'s <span class="xref">DiskCardGame.AbilityMetaCategory</span> List and returns it as a List.</p>
+
+  </div>
+
+
+  <h4 id="InscryptionAPI_Card_AbilityExtensions_ClearMetaCategories_InscryptionAPI_Card_AbilityManager_FullAbility__syntax">
+    Syntax
+  </h4>
+  <p>The following codeblock is the declaration syntax of this member found in the code: </p>
+
+  <div class="codewrapper">
+    <pre><code class="lang- hljs">public static AbilityManager.FullAbility ClearMetaCategories(this AbilityManager.FullAbility info)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <p>The following table is a full list of parameters used by this member, in the form of <code>type, name | description</code> for your ease of convenience, if you don't know what a given type is, you can click it and it will link to its definition at the associated documentation. The table is below: </p>
+
+  <table class="api-parameters">
+    <thead>
+      <tr>
+        <th>Name</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+
+    <tbody>
+
+      <tr>
+        <td>
+          <div class="parameter-type">
+          <a class="xref" href="InscryptionAPI.Card.AbilityManager.html">AbilityManager</a>.<a class="xref" href="InscryptionAPI.Card.AbilityManager.FullAbility.html">FullAbility</a>
+          </div>
+          <div class="parametername">
+          info
+          </div>
+        </td>
+        <td><p>The <a class="xref" href="InscryptionAPI.Card.AbilityManager.FullAbility.html">AbilityManager.FullAbility</a> you want to modify.</p>
+</td>
+      </tr>
+
+    </tbody>
+  </table>
+
+  <h4 class="section">Returns</h4>
+  <p>The following table is a full list of returns used by this member, in the form of <code>type, name | description</code> for your ease of convenience, if you don't know what a given type is, you can click it and it will link to its definition at the associated documentation. The table is below: </p>
+
+  <table class="api-returns">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+
+    <tbody>
+      <tr>
+        <td><a class="xref" href="InscryptionAPI.Card.AbilityManager.html">AbilityManager</a>.<a class="xref" href="InscryptionAPI.Card.AbilityManager.FullAbility.html">FullAbility</a></td>
+        <td><p>The same <a class="xref" href="InscryptionAPI.Card.AbilityManager.FullAbility.html">AbilityManager.FullAbility</a> so a chain can continue.</p>
+</td>
+      </tr>
+    </tbody>
+  </table>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="InscryptionAPI_Card_AbilityExtensions_ClearMetaCategories_" data-uid="InscryptionAPI.Card.AbilityExtensions.ClearMetaCategories*" data-overload></a>
+
+  <h3 id="InscryptionAPI_Card_AbilityExtensions_ClearMetaCategories_InscryptionAPI_Card_AbilityManager_FullAbility_System_Collections_Generic_List_DiskCardGame_AbilityMetaCategory___" data-uid="InscryptionAPI.Card.AbilityExtensions.ClearMetaCategories(InscryptionAPI.Card.AbilityManager.FullAbility,System.Collections.Generic.List{DiskCardGame.AbilityMetaCategory}@)">
+  ClearMetaCategories(FullAbility, out List&lt;AbilityMetaCategory&gt;)
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Card/AbilityExtensions.cs/#L219"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary">
+    <h4>Summary</h4>
+    <p>The following is a brief description of what this member does, and what it is meant for: </p>
+  <p>Clears out all of the <a class="xref" href="InscryptionAPI.Card.AbilityManager.FullAbility.html">AbilityManager.FullAbility</a>'s <span class="xref">DiskCardGame.AbilityMetaCategory</span> List and returns it as a List.</p>
+
+  </div>
+
+
+  <h4 id="InscryptionAPI_Card_AbilityExtensions_ClearMetaCategories_InscryptionAPI_Card_AbilityManager_FullAbility_System_Collections_Generic_List_DiskCardGame_AbilityMetaCategory____syntax">
+    Syntax
+  </h4>
+  <p>The following codeblock is the declaration syntax of this member found in the code: </p>
+
+  <div class="codewrapper">
+    <pre><code class="lang- hljs">public static AbilityManager.FullAbility ClearMetaCategories(this AbilityManager.FullAbility info, out List&lt;AbilityMetaCategory&gt; metaCategories)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <p>The following table is a full list of parameters used by this member, in the form of <code>type, name | description</code> for your ease of convenience, if you don't know what a given type is, you can click it and it will link to its definition at the associated documentation. The table is below: </p>
+
+  <table class="api-parameters">
+    <thead>
+      <tr>
+        <th>Name</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+
+    <tbody>
+
+      <tr>
+        <td>
+          <div class="parameter-type">
+          <a class="xref" href="InscryptionAPI.Card.AbilityManager.html">AbilityManager</a>.<a class="xref" href="InscryptionAPI.Card.AbilityManager.FullAbility.html">FullAbility</a>
+          </div>
+          <div class="parametername">
+          info
+          </div>
+        </td>
+        <td><p>The <a class="xref" href="InscryptionAPI.Card.AbilityManager.FullAbility.html">AbilityManager.FullAbility</a> you want to modify.</p>
+</td>
+      </tr>
+      <tr>
+        <td>
+          <div class="parameter-type">
+          <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;<span class="xref">AbilityMetaCategory</span>&gt;
+          </div>
+          <div class="parametername">
+          metaCategories
+          </div>
+        </td>
+        <td><p>The original <span class="xref">DiskCardGame.AbilityMetaCategory</span> List prior to it being cleared.</p>
+</td>
+      </tr>
+
+    </tbody>
+  </table>
+
+  <h4 class="section">Returns</h4>
+  <p>The following table is a full list of returns used by this member, in the form of <code>type, name | description</code> for your ease of convenience, if you don't know what a given type is, you can click it and it will link to its definition at the associated documentation. The table is below: </p>
+
+  <table class="api-returns">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+
+    <tbody>
+      <tr>
+        <td><a class="xref" href="InscryptionAPI.Card.AbilityManager.html">AbilityManager</a>.<a class="xref" href="InscryptionAPI.Card.AbilityManager.FullAbility.html">FullAbility</a></td>
+        <td><p>The same <a class="xref" href="InscryptionAPI.Card.AbilityManager.FullAbility.html">AbilityManager.FullAbility</a> so a chain can continue.</p>
 </td>
       </tr>
     </tbody>
@@ -940,7 +1308,7 @@ Class AbilityExtensions  <a class="header-action link-secondary" title="View sou
 
   <h3 id="InscryptionAPI_Card_AbilityExtensions_GetExtendedProperty_DiskCardGame_Ability_System_String_" data-uid="InscryptionAPI.Card.AbilityExtensions.GetExtendedProperty(DiskCardGame.Ability,System.String)">
   GetExtendedProperty(Ability, string)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Card/AbilityExtensions.cs/#L802"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Card/AbilityExtensions.cs/#L951"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary">
@@ -1038,7 +1406,7 @@ Class AbilityExtensions  <a class="header-action link-secondary" title="View sou
 
   <h3 id="InscryptionAPI_Card_AbilityExtensions_GetExtendedProperty_DiskCardGame_AbilityInfo_System_String_" data-uid="InscryptionAPI.Card.AbilityExtensions.GetExtendedProperty(DiskCardGame.AbilityInfo,System.String)">
   GetExtendedProperty(AbilityInfo, string)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Card/AbilityExtensions.cs/#L813"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Card/AbilityExtensions.cs/#L962"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary">
@@ -1136,7 +1504,7 @@ Class AbilityExtensions  <a class="header-action link-secondary" title="View sou
 
   <h3 id="InscryptionAPI_Card_AbilityExtensions_GetExtendedPropertyAsBool_DiskCardGame_Ability_System_String_" data-uid="InscryptionAPI.Card.AbilityExtensions.GetExtendedPropertyAsBool(DiskCardGame.Ability,System.String)">
   GetExtendedPropertyAsBool(Ability, string)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Card/AbilityExtensions.cs/#L871"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Card/AbilityExtensions.cs/#L1020"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary">
@@ -1234,7 +1602,7 @@ Class AbilityExtensions  <a class="header-action link-secondary" title="View sou
 
   <h3 id="InscryptionAPI_Card_AbilityExtensions_GetExtendedPropertyAsBool_DiskCardGame_AbilityInfo_System_String_" data-uid="InscryptionAPI.Card.AbilityExtensions.GetExtendedPropertyAsBool(DiskCardGame.AbilityInfo,System.String)">
   GetExtendedPropertyAsBool(AbilityInfo, string)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Card/AbilityExtensions.cs/#L882"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Card/AbilityExtensions.cs/#L1031"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary">
@@ -1332,7 +1700,7 @@ Class AbilityExtensions  <a class="header-action link-secondary" title="View sou
 
   <h3 id="InscryptionAPI_Card_AbilityExtensions_GetExtendedPropertyAsFloat_DiskCardGame_Ability_System_String_" data-uid="InscryptionAPI.Card.AbilityExtensions.GetExtendedPropertyAsFloat(DiskCardGame.Ability,System.String)">
   GetExtendedPropertyAsFloat(Ability, string)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Card/AbilityExtensions.cs/#L848"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Card/AbilityExtensions.cs/#L997"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary">
@@ -1430,7 +1798,7 @@ Class AbilityExtensions  <a class="header-action link-secondary" title="View sou
 
   <h3 id="InscryptionAPI_Card_AbilityExtensions_GetExtendedPropertyAsFloat_DiskCardGame_AbilityInfo_System_String_" data-uid="InscryptionAPI.Card.AbilityExtensions.GetExtendedPropertyAsFloat(DiskCardGame.AbilityInfo,System.String)">
   GetExtendedPropertyAsFloat(AbilityInfo, string)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Card/AbilityExtensions.cs/#L859"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Card/AbilityExtensions.cs/#L1008"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary">
@@ -1528,7 +1896,7 @@ Class AbilityExtensions  <a class="header-action link-secondary" title="View sou
 
   <h3 id="InscryptionAPI_Card_AbilityExtensions_GetExtendedPropertyAsInt_DiskCardGame_Ability_System_String_" data-uid="InscryptionAPI.Card.AbilityExtensions.GetExtendedPropertyAsInt(DiskCardGame.Ability,System.String)">
   GetExtendedPropertyAsInt(Ability, string)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Card/AbilityExtensions.cs/#L825"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Card/AbilityExtensions.cs/#L974"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary">
@@ -1626,7 +1994,7 @@ Class AbilityExtensions  <a class="header-action link-secondary" title="View sou
 
   <h3 id="InscryptionAPI_Card_AbilityExtensions_GetExtendedPropertyAsInt_DiskCardGame_AbilityInfo_System_String_" data-uid="InscryptionAPI.Card.AbilityExtensions.GetExtendedPropertyAsInt(DiskCardGame.AbilityInfo,System.String)">
   GetExtendedPropertyAsInt(AbilityInfo, string)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Card/AbilityExtensions.cs/#L836"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Card/AbilityExtensions.cs/#L985"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary">
@@ -1724,7 +2092,7 @@ Class AbilityExtensions  <a class="header-action link-secondary" title="View sou
 
   <h3 id="InscryptionAPI_Card_AbilityExtensions_GetHideSingleStacks_DiskCardGame_Ability_" data-uid="InscryptionAPI.Card.AbilityExtensions.GetHideSingleStacks(DiskCardGame.Ability)">
   GetHideSingleStacks(Ability)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Card/AbilityExtensions.cs/#L754"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Card/AbilityExtensions.cs/#L903"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary">
@@ -1810,7 +2178,7 @@ Class AbilityExtensions  <a class="header-action link-secondary" title="View sou
 
   <h3 id="InscryptionAPI_Card_AbilityExtensions_GetHideSingleStacks_DiskCardGame_AbilityInfo_" data-uid="InscryptionAPI.Card.AbilityExtensions.GetHideSingleStacks(DiskCardGame.AbilityInfo)">
   GetHideSingleStacks(AbilityInfo)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Card/AbilityExtensions.cs/#L763"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Card/AbilityExtensions.cs/#L912"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary">
@@ -1896,7 +2264,7 @@ Class AbilityExtensions  <a class="header-action link-secondary" title="View sou
 
   <h3 id="InscryptionAPI_Card_AbilityExtensions_GetTriggersOncePerStack_DiskCardGame_Ability_" data-uid="InscryptionAPI.Card.AbilityExtensions.GetTriggersOncePerStack(DiskCardGame.Ability)">
   GetTriggersOncePerStack(Ability)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Card/AbilityExtensions.cs/#L719"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Card/AbilityExtensions.cs/#L868"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary">
@@ -1982,7 +2350,7 @@ Class AbilityExtensions  <a class="header-action link-secondary" title="View sou
 
   <h3 id="InscryptionAPI_Card_AbilityExtensions_GetTriggersOncePerStack_DiskCardGame_AbilityInfo_" data-uid="InscryptionAPI.Card.AbilityExtensions.GetTriggersOncePerStack(DiskCardGame.AbilityInfo)">
   GetTriggersOncePerStack(AbilityInfo)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Card/AbilityExtensions.cs/#L729"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Card/AbilityExtensions.cs/#L878"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary">
@@ -2068,7 +2436,7 @@ Class AbilityExtensions  <a class="header-action link-secondary" title="View sou
 
   <h3 id="InscryptionAPI_Card_AbilityExtensions_HasMetaCategories_DiskCardGame_AbilityInfo_DiskCardGame_AbilityMetaCategory___" data-uid="InscryptionAPI.Card.AbilityExtensions.HasMetaCategories(DiskCardGame.AbilityInfo,DiskCardGame.AbilityMetaCategory[])">
   HasMetaCategories(AbilityInfo, params AbilityMetaCategory[])
-  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Card/AbilityExtensions.cs/#L566"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Card/AbilityExtensions.cs/#L715"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary">
@@ -2166,7 +2534,7 @@ Class AbilityExtensions  <a class="header-action link-secondary" title="View sou
 
   <h3 id="InscryptionAPI_Card_AbilityExtensions_HasMetaCategory_DiskCardGame_AbilityInfo_DiskCardGame_AbilityMetaCategory_" data-uid="InscryptionAPI.Card.AbilityExtensions.HasMetaCategory(DiskCardGame.AbilityInfo,DiskCardGame.AbilityMetaCategory)">
   HasMetaCategory(AbilityInfo, AbilityMetaCategory)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Card/AbilityExtensions.cs/#L581"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Card/AbilityExtensions.cs/#L730"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary">
@@ -2264,7 +2632,7 @@ Class AbilityExtensions  <a class="header-action link-secondary" title="View sou
 
   <h3 id="InscryptionAPI_Card_AbilityExtensions_ResetDescription_DiskCardGame_AbilityInfo_" data-uid="InscryptionAPI.Card.AbilityExtensions.ResetDescription(DiskCardGame.AbilityInfo)">
   ResetDescription(AbilityInfo)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Card/AbilityExtensions.cs/#L517"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Card/AbilityExtensions.cs/#L666"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary">
@@ -2351,7 +2719,7 @@ Useful for anyone messing with altering descriptions.</p>
 
   <h3 id="InscryptionAPI_Card_AbilityExtensions_SetAbilityLearnedDialogue_DiskCardGame_AbilityInfo_DialogueEvent_Line___" data-uid="InscryptionAPI.Card.AbilityExtensions.SetAbilityLearnedDialogue(DiskCardGame.AbilityInfo,DialogueEvent.Line[])">
   SetAbilityLearnedDialogue(AbilityInfo, params Line[])
-  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Card/AbilityExtensions.cs/#L201"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Card/AbilityExtensions.cs/#L298"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary">
@@ -2449,7 +2817,7 @@ Useful for anyone messing with altering descriptions.</p>
 
   <h3 id="InscryptionAPI_Card_AbilityExtensions_SetAbilityLearnedDialogue_DiskCardGame_AbilityInfo_System_String___" data-uid="InscryptionAPI.Card.AbilityExtensions.SetAbilityLearnedDialogue(DiskCardGame.AbilityInfo,System.String[])">
   SetAbilityLearnedDialogue(AbilityInfo, params string[])
-  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Card/AbilityExtensions.cs/#L182"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Card/AbilityExtensions.cs/#L279"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary">
@@ -2547,7 +2915,7 @@ Useful for anyone messing with altering descriptions.</p>
 
   <h3 id="InscryptionAPI_Card_AbilityExtensions_SetActivated_DiskCardGame_AbilityInfo_System_Boolean_" data-uid="InscryptionAPI.Card.AbilityExtensions.SetActivated(DiskCardGame.AbilityInfo,System.Boolean)">
   SetActivated(AbilityInfo, bool)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Card/AbilityExtensions.cs/#L303"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Card/AbilityExtensions.cs/#L427"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary">
@@ -2645,7 +3013,7 @@ Useful for anyone messing with altering descriptions.</p>
 
   <h3 id="InscryptionAPI_Card_AbilityExtensions_SetActivated_InscryptionAPI_Card_AbilityManager_FullAbility_System_Boolean_" data-uid="InscryptionAPI.Card.AbilityExtensions.SetActivated(InscryptionAPI.Card.AbilityManager.FullAbility,System.Boolean)">
   SetActivated(FullAbility, bool)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Card/AbilityExtensions.cs/#L314"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Card/AbilityExtensions.cs/#L438"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary">
@@ -2743,7 +3111,7 @@ Useful for anyone messing with altering descriptions.</p>
 
   <h3 id="InscryptionAPI_Card_AbilityExtensions_SetAppliesToStats_DiskCardGame_StatIconInfo_System_Boolean_System_Boolean_" data-uid="InscryptionAPI.Card.AbilityExtensions.SetAppliesToStats(DiskCardGame.StatIconInfo,System.Boolean,System.Boolean)">
   SetAppliesToStats(StatIconInfo, bool, bool)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Card/AbilityExtensions.cs/#L637"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Card/AbilityExtensions.cs/#L786"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary">
@@ -2857,7 +3225,7 @@ Useful for anyone messing with altering descriptions.</p>
 
   <h3 id="InscryptionAPI_Card_AbilityExtensions_SetCanStack_DiskCardGame_AbilityInfo_System_Boolean_System_Boolean_" data-uid="InscryptionAPI.Card.AbilityExtensions.SetCanStack(DiskCardGame.AbilityInfo,System.Boolean,System.Boolean)">
   SetCanStack(AbilityInfo, bool, bool)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Card/AbilityExtensions.cs/#L415"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Card/AbilityExtensions.cs/#L564"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary">
@@ -2968,7 +3336,7 @@ Optional parameter for setting the ability to only trigger once per stack when a
 
   <h3 id="InscryptionAPI_Card_AbilityExtensions_SetCanStack_InscryptionAPI_Card_AbilityManager_FullAbility_System_Boolean_System_Boolean_" data-uid="InscryptionAPI.Card.AbilityExtensions.SetCanStack(InscryptionAPI.Card.AbilityManager.FullAbility,System.Boolean,System.Boolean)">
   SetCanStack(FullAbility, bool, bool)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Card/AbilityExtensions.cs/#L429"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Card/AbilityExtensions.cs/#L578"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary">
@@ -3079,7 +3447,7 @@ Optional parameter for setting the ability to only trigger once per stack when a
 
   <h3 id="InscryptionAPI_Card_AbilityExtensions_SetConduit_DiskCardGame_AbilityInfo_System_Boolean_" data-uid="InscryptionAPI.Card.AbilityExtensions.SetConduit(DiskCardGame.AbilityInfo,System.Boolean)">
   SetConduit(AbilityInfo, bool)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Card/AbilityExtensions.cs/#L369"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Card/AbilityExtensions.cs/#L518"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary">
@@ -3177,7 +3545,7 @@ Optional parameter for setting the ability to only trigger once per stack when a
 
   <h3 id="InscryptionAPI_Card_AbilityExtensions_SetConduit_InscryptionAPI_Card_AbilityManager_FullAbility_System_Boolean_" data-uid="InscryptionAPI.Card.AbilityExtensions.SetConduit(InscryptionAPI.Card.AbilityManager.FullAbility,System.Boolean)">
   SetConduit(FullAbility, bool)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Card/AbilityExtensions.cs/#L380"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Card/AbilityExtensions.cs/#L529"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary">
@@ -3275,7 +3643,7 @@ Optional parameter for setting the ability to only trigger once per stack when a
 
   <h3 id="InscryptionAPI_Card_AbilityExtensions_SetConduitCell_DiskCardGame_AbilityInfo_System_Boolean_" data-uid="InscryptionAPI.Card.AbilityExtensions.SetConduitCell(DiskCardGame.AbilityInfo,System.Boolean)">
   SetConduitCell(AbilityInfo, bool)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Card/AbilityExtensions.cs/#L391"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Card/AbilityExtensions.cs/#L540"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary">
@@ -3373,7 +3741,7 @@ Optional parameter for setting the ability to only trigger once per stack when a
 
   <h3 id="InscryptionAPI_Card_AbilityExtensions_SetConduitCell_InscryptionAPI_Card_AbilityManager_FullAbility_System_Boolean_" data-uid="InscryptionAPI.Card.AbilityExtensions.SetConduitCell(InscryptionAPI.Card.AbilityManager.FullAbility,System.Boolean)">
   SetConduitCell(FullAbility, bool)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Card/AbilityExtensions.cs/#L402"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Card/AbilityExtensions.cs/#L551"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary">
@@ -3673,7 +4041,7 @@ if you try to do this to an instance of <span class="xref">DiskCardGame.AbilityI
 
   <h3 id="InscryptionAPI_Card_AbilityExtensions_SetDefaultPart1Ability_DiskCardGame_AbilityInfo_" data-uid="InscryptionAPI.Card.AbilityExtensions.SetDefaultPart1Ability(DiskCardGame.AbilityInfo)">
   SetDefaultPart1Ability(AbilityInfo)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Card/AbilityExtensions.cs/#L154"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Card/AbilityExtensions.cs/#L251"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary">
@@ -3759,7 +4127,7 @@ if you try to do this to an instance of <span class="xref">DiskCardGame.AbilityI
 
   <h3 id="InscryptionAPI_Card_AbilityExtensions_SetDefaultPart1Ability_DiskCardGame_StatIconInfo_" data-uid="InscryptionAPI.Card.AbilityExtensions.SetDefaultPart1Ability(DiskCardGame.StatIconInfo)">
   SetDefaultPart1Ability(StatIconInfo)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Card/AbilityExtensions.cs/#L686"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Card/AbilityExtensions.cs/#L835"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary">
@@ -3845,7 +4213,7 @@ if you try to do this to an instance of <span class="xref">DiskCardGame.AbilityI
 
   <h3 id="InscryptionAPI_Card_AbilityExtensions_SetDefaultPart2Ability_DiskCardGame_AbilityInfo_" data-uid="InscryptionAPI.Card.AbilityExtensions.SetDefaultPart2Ability(DiskCardGame.AbilityInfo)">
   SetDefaultPart2Ability(AbilityInfo)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Card/AbilityExtensions.cs/#L164"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Card/AbilityExtensions.cs/#L261"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary">
@@ -3931,7 +4299,7 @@ if you try to do this to an instance of <span class="xref">DiskCardGame.AbilityI
 
   <h3 id="InscryptionAPI_Card_AbilityExtensions_SetDefaultPart3Ability_DiskCardGame_AbilityInfo_" data-uid="InscryptionAPI.Card.AbilityExtensions.SetDefaultPart3Ability(DiskCardGame.AbilityInfo)">
   SetDefaultPart3Ability(AbilityInfo)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Card/AbilityExtensions.cs/#L171"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Card/AbilityExtensions.cs/#L268"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary">
@@ -4017,7 +4385,7 @@ if you try to do this to an instance of <span class="xref">DiskCardGame.AbilityI
 
   <h3 id="InscryptionAPI_Card_AbilityExtensions_SetDefaultPart3Ability_DiskCardGame_StatIconInfo_" data-uid="InscryptionAPI.Card.AbilityExtensions.SetDefaultPart3Ability(DiskCardGame.StatIconInfo)">
   SetDefaultPart3Ability(StatIconInfo)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Card/AbilityExtensions.cs/#L695"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Card/AbilityExtensions.cs/#L844"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary">
@@ -4103,7 +4471,7 @@ if you try to do this to an instance of <span class="xref">DiskCardGame.AbilityI
 
   <h3 id="InscryptionAPI_Card_AbilityExtensions_SetExtendedProperty_DiskCardGame_AbilityInfo_System_String_System_Object_" data-uid="InscryptionAPI.Card.AbilityExtensions.SetExtendedProperty(DiskCardGame.AbilityInfo,System.String,System.Object)">
   SetExtendedProperty(AbilityInfo, string, object)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Card/AbilityExtensions.cs/#L778"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Card/AbilityExtensions.cs/#L927"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary">
@@ -4213,7 +4581,7 @@ if you try to do this to an instance of <span class="xref">DiskCardGame.AbilityI
 
   <h3 id="InscryptionAPI_Card_AbilityExtensions_SetExtendedProperty_InscryptionAPI_Card_AbilityManager_FullAbility_System_String_System_Object_" data-uid="InscryptionAPI.Card.AbilityExtensions.SetExtendedProperty(InscryptionAPI.Card.AbilityManager.FullAbility,System.String,System.Object)">
   SetExtendedProperty(FullAbility, string, object)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Card/AbilityExtensions.cs/#L790"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Card/AbilityExtensions.cs/#L939"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary">
@@ -4323,7 +4691,7 @@ if you try to do this to an instance of <span class="xref">DiskCardGame.AbilityI
 
   <h3 id="InscryptionAPI_Card_AbilityExtensions_SetFlipYIfOpponent_DiskCardGame_AbilityInfo_System_Boolean_" data-uid="InscryptionAPI.Card.AbilityExtensions.SetFlipYIfOpponent(DiskCardGame.AbilityInfo,System.Boolean)">
   SetFlipYIfOpponent(AbilityInfo, bool)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Card/AbilityExtensions.cs/#L440"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Card/AbilityExtensions.cs/#L589"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary">
@@ -4421,7 +4789,7 @@ if you try to do this to an instance of <span class="xref">DiskCardGame.AbilityI
 
   <h3 id="InscryptionAPI_Card_AbilityExtensions_SetFlipYIfOpponent_InscryptionAPI_Card_AbilityManager_FullAbility_System_Boolean_" data-uid="InscryptionAPI.Card.AbilityExtensions.SetFlipYIfOpponent(InscryptionAPI.Card.AbilityManager.FullAbility,System.Boolean)">
   SetFlipYIfOpponent(FullAbility, bool)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Card/AbilityExtensions.cs/#L451"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Card/AbilityExtensions.cs/#L600"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary">
@@ -4519,7 +4887,7 @@ if you try to do this to an instance of <span class="xref">DiskCardGame.AbilityI
 
   <h3 id="InscryptionAPI_Card_AbilityExtensions_SetGBCTriggerText_DiskCardGame_AbilityInfo_System_String_" data-uid="InscryptionAPI.Card.AbilityExtensions.SetGBCTriggerText(DiskCardGame.AbilityInfo,System.String)">
   SetGBCTriggerText(AbilityInfo, string)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Card/AbilityExtensions.cs/#L215"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Card/AbilityExtensions.cs/#L312"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary">
@@ -4617,7 +4985,7 @@ if you try to do this to an instance of <span class="xref">DiskCardGame.AbilityI
 
   <h3 id="InscryptionAPI_Card_AbilityExtensions_SetGBCTriggerText_InscryptionAPI_Card_AbilityManager_FullAbility_System_String_" data-uid="InscryptionAPI.Card.AbilityExtensions.SetGBCTriggerText(InscryptionAPI.Card.AbilityManager.FullAbility,System.String)">
   SetGBCTriggerText(FullAbility, string)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Card/AbilityExtensions.cs/#L226"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Card/AbilityExtensions.cs/#L323"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary">
@@ -4715,7 +5083,7 @@ if you try to do this to an instance of <span class="xref">DiskCardGame.AbilityI
 
   <h3 id="InscryptionAPI_Card_AbilityExtensions_SetGrimoraRulebook_InscryptionAPI_Card_AbilityManager_FullAbility_" data-uid="InscryptionAPI.Card.AbilityExtensions.SetGrimoraRulebook(InscryptionAPI.Card.AbilityManager.FullAbility)">
   SetGrimoraRulebook(FullAbility)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Card/AbilityExtensions.cs/#L546"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Card/AbilityExtensions.cs/#L695"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary">
@@ -4801,7 +5169,7 @@ if you try to do this to an instance of <span class="xref">DiskCardGame.AbilityI
 
   <h3 id="InscryptionAPI_Card_AbilityExtensions_SetHasColorOverride_DiskCardGame_AbilityInfo_System_Boolean_UnityEngine_Color_" data-uid="InscryptionAPI.Card.AbilityExtensions.SetHasColorOverride(DiskCardGame.AbilityInfo,System.Boolean,UnityEngine.Color)">
   SetHasColorOverride(AbilityInfo, bool, Color)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Card/AbilityExtensions.cs/#L464"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Card/AbilityExtensions.cs/#L613"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary">
@@ -4912,7 +5280,7 @@ The colour override only applies to the default ability icons; totem and merge i
 
   <h3 id="InscryptionAPI_Card_AbilityExtensions_SetHasColorOverride_InscryptionAPI_Card_AbilityManager_FullAbility_System_Boolean_UnityEngine_Color_" data-uid="InscryptionAPI.Card.AbilityExtensions.SetHasColorOverride(InscryptionAPI.Card.AbilityManager.FullAbility,System.Boolean,UnityEngine.Color)">
   SetHasColorOverride(FullAbility, bool, Color)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Card/AbilityExtensions.cs/#L481"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Card/AbilityExtensions.cs/#L630"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary">
@@ -5023,7 +5391,7 @@ The colour override only applies to the default ability icons; totem and merge i
 
   <h3 id="InscryptionAPI_Card_AbilityExtensions_SetHideSingleStacks_DiskCardGame_AbilityInfo_System_Boolean_" data-uid="InscryptionAPI.Card.AbilityExtensions.SetHideSingleStacks(DiskCardGame.AbilityInfo,System.Boolean)">
   SetHideSingleStacks(AbilityInfo, bool)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Card/AbilityExtensions.cs/#L743"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Card/AbilityExtensions.cs/#L892"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary">
@@ -5245,7 +5613,7 @@ if you try to do this to an instance of <span class="xref">DiskCardGame.AbilityI
 
   <h3 id="InscryptionAPI_Card_AbilityExtensions_SetIcon_DiskCardGame_StatIconInfo_System_String_System_Nullable_UnityEngine_FilterMode__" data-uid="InscryptionAPI.Card.AbilityExtensions.SetIcon(DiskCardGame.StatIconInfo,System.String,System.Nullable{UnityEngine.FilterMode})">
   SetIcon(StatIconInfo, string, FilterMode?)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Card/AbilityExtensions.cs/#L608"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Card/AbilityExtensions.cs/#L757"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary">
@@ -5355,7 +5723,7 @@ if you try to do this to an instance of <span class="xref">DiskCardGame.AbilityI
 
   <h3 id="InscryptionAPI_Card_AbilityExtensions_SetIcon_DiskCardGame_StatIconInfo_UnityEngine_Texture2D_System_Nullable_UnityEngine_FilterMode__" data-uid="InscryptionAPI.Card.AbilityExtensions.SetIcon(DiskCardGame.StatIconInfo,UnityEngine.Texture2D,System.Nullable{UnityEngine.FilterMode})">
   SetIcon(StatIconInfo, Texture2D, FilterMode?)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Card/AbilityExtensions.cs/#L594"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Card/AbilityExtensions.cs/#L743"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary">
@@ -5544,7 +5912,7 @@ if you try to do this to an instance of <span class="xref">DiskCardGame.AbilityI
 
   <h3 id="InscryptionAPI_Card_AbilityExtensions_SetKeywordAbility_DiskCardGame_AbilityInfo_System_Boolean_" data-uid="InscryptionAPI.Card.AbilityExtensions.SetKeywordAbility(DiskCardGame.AbilityInfo,System.Boolean)">
   SetKeywordAbility(AbilityInfo, bool)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Card/AbilityExtensions.cs/#L493"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Card/AbilityExtensions.cs/#L642"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary">
@@ -5643,7 +6011,7 @@ If false, only the ability's description will be shown.</p>
 
   <h3 id="InscryptionAPI_Card_AbilityExtensions_SetKeywordAbility_InscryptionAPI_Card_AbilityManager_FullAbility_System_Boolean_" data-uid="InscryptionAPI.Card.AbilityExtensions.SetKeywordAbility(InscryptionAPI.Card.AbilityManager.FullAbility,System.Boolean)">
   SetKeywordAbility(FullAbility, bool)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Card/AbilityExtensions.cs/#L506"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Card/AbilityExtensions.cs/#L655"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary">
@@ -5742,7 +6110,7 @@ If false, only the ability's description will be shown.</p>
 
   <h3 id="InscryptionAPI_Card_AbilityExtensions_SetMagnificusRulebook_InscryptionAPI_Card_AbilityManager_FullAbility_" data-uid="InscryptionAPI.Card.AbilityExtensions.SetMagnificusRulebook(InscryptionAPI.Card.AbilityManager.FullAbility)">
   SetMagnificusRulebook(FullAbility)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Card/AbilityExtensions.cs/#L555"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Card/AbilityExtensions.cs/#L704"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary">
@@ -5824,11 +6192,427 @@ If false, only the ability's description will be shown.</p>
 
 
 
+  <a id="InscryptionAPI_Card_AbilityExtensions_SetMetaCategories_" data-uid="InscryptionAPI.Card.AbilityExtensions.SetMetaCategories*" data-overload></a>
+
+  <h3 id="InscryptionAPI_Card_AbilityExtensions_SetMetaCategories_DiskCardGame_AbilityInfo_System_Collections_Generic_List_DiskCardGame_AbilityMetaCategory__" data-uid="InscryptionAPI.Card.AbilityExtensions.SetMetaCategories(DiskCardGame.AbilityInfo,System.Collections.Generic.List{DiskCardGame.AbilityMetaCategory})">
+  SetMetaCategories(AbilityInfo, List&lt;AbilityMetaCategory&gt;)
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Card/AbilityExtensions.cs/#L155"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary">
+    <h4>Summary</h4>
+    <p>The following is a brief description of what this member does, and what it is meant for: </p>
+  <p>Adds one or more <span class="xref">DiskCardGame.AbilityMetaCategory</span> to the ability. Duplicate categories will not be added.</p>
+
+  </div>
+
+
+  <h4 id="InscryptionAPI_Card_AbilityExtensions_SetMetaCategories_DiskCardGame_AbilityInfo_System_Collections_Generic_List_DiskCardGame_AbilityMetaCategory___syntax">
+    Syntax
+  </h4>
+  <p>The following codeblock is the declaration syntax of this member found in the code: </p>
+
+  <div class="codewrapper">
+    <pre><code class="lang- hljs">public static AbilityInfo SetMetaCategories(this AbilityInfo info, List&lt;AbilityMetaCategory&gt; metaCategories)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <p>The following table is a full list of parameters used by this member, in the form of <code>type, name | description</code> for your ease of convenience, if you don't know what a given type is, you can click it and it will link to its definition at the associated documentation. The table is below: </p>
+
+  <table class="api-parameters">
+    <thead>
+      <tr>
+        <th>Name</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+
+    <tbody>
+
+      <tr>
+        <td>
+          <div class="parameter-type">
+          <span class="xref">AbilityInfo</span>
+          </div>
+          <div class="parametername">
+          info
+          </div>
+        </td>
+        <td><p>The instance of <span class="xref">DiskCardGame.AbilityInfo</span>.</p>
+</td>
+      </tr>
+      <tr>
+        <td>
+          <div class="parameter-type">
+          <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;<span class="xref">AbilityMetaCategory</span>&gt;
+          </div>
+          <div class="parametername">
+          metaCategories
+          </div>
+        </td>
+        <td><p>The <span class="xref">DiskCardGame.AbilityMetaCategory</span> to add.</p>
+</td>
+      </tr>
+
+    </tbody>
+  </table>
+
+  <h4 class="section">Returns</h4>
+  <p>The following table is a full list of returns used by this member, in the form of <code>type, name | description</code> for your ease of convenience, if you don't know what a given type is, you can click it and it will link to its definition at the associated documentation. The table is below: </p>
+
+  <table class="api-returns">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+
+    <tbody>
+      <tr>
+        <td><span class="xref">AbilityInfo</span></td>
+        <td><p>The same <span class="xref">DiskCardGame.AbilityInfo</span> so a chain can continue.</p>
+</td>
+      </tr>
+    </tbody>
+  </table>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="InscryptionAPI_Card_AbilityExtensions_SetMetaCategories_" data-uid="InscryptionAPI.Card.AbilityExtensions.SetMetaCategories*" data-overload></a>
+
+  <h3 id="InscryptionAPI_Card_AbilityExtensions_SetMetaCategories_DiskCardGame_AbilityInfo_System_Collections_Generic_List_DiskCardGame_AbilityMetaCategory__System_Collections_Generic_List_DiskCardGame_AbilityMetaCategory___" data-uid="InscryptionAPI.Card.AbilityExtensions.SetMetaCategories(DiskCardGame.AbilityInfo,System.Collections.Generic.List{DiskCardGame.AbilityMetaCategory},System.Collections.Generic.List{DiskCardGame.AbilityMetaCategory}@)">
+  SetMetaCategories(AbilityInfo, List&lt;AbilityMetaCategory&gt;, out List&lt;AbilityMetaCategory&gt;)
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Card/AbilityExtensions.cs/#L180"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary">
+    <h4>Summary</h4>
+    <p>The following is a brief description of what this member does, and what it is meant for: </p>
+  <p>Adds one or more <span class="xref">DiskCardGame.AbilityMetaCategory</span> to the ability. Duplicate categories will not be added.</p>
+
+  </div>
+
+
+  <h4 id="InscryptionAPI_Card_AbilityExtensions_SetMetaCategories_DiskCardGame_AbilityInfo_System_Collections_Generic_List_DiskCardGame_AbilityMetaCategory__System_Collections_Generic_List_DiskCardGame_AbilityMetaCategory____syntax">
+    Syntax
+  </h4>
+  <p>The following codeblock is the declaration syntax of this member found in the code: </p>
+
+  <div class="codewrapper">
+    <pre><code class="lang- hljs">public static AbilityInfo SetMetaCategories(this AbilityInfo info, List&lt;AbilityMetaCategory&gt; metaCategories, out List&lt;AbilityMetaCategory&gt; originalMetaCategories)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <p>The following table is a full list of parameters used by this member, in the form of <code>type, name | description</code> for your ease of convenience, if you don't know what a given type is, you can click it and it will link to its definition at the associated documentation. The table is below: </p>
+
+  <table class="api-parameters">
+    <thead>
+      <tr>
+        <th>Name</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+
+    <tbody>
+
+      <tr>
+        <td>
+          <div class="parameter-type">
+          <span class="xref">AbilityInfo</span>
+          </div>
+          <div class="parametername">
+          info
+          </div>
+        </td>
+        <td><p>The instance of <span class="xref">DiskCardGame.AbilityInfo</span>.</p>
+</td>
+      </tr>
+      <tr>
+        <td>
+          <div class="parameter-type">
+          <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;<span class="xref">AbilityMetaCategory</span>&gt;
+          </div>
+          <div class="parametername">
+          metaCategories
+          </div>
+        </td>
+        <td><p>The <span class="xref">DiskCardGame.AbilityMetaCategory</span> to add.</p>
+</td>
+      </tr>
+      <tr>
+        <td>
+          <div class="parameter-type">
+          <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;<span class="xref">AbilityMetaCategory</span>&gt;
+          </div>
+          <div class="parametername">
+          originalMetaCategories
+          </div>
+        </td>
+        <td><p>The original <span class="xref">DiskCardGame.AbilityMetaCategory</span> List prior to it being cleared.</p>
+</td>
+      </tr>
+
+    </tbody>
+  </table>
+
+  <h4 class="section">Returns</h4>
+  <p>The following table is a full list of returns used by this member, in the form of <code>type, name | description</code> for your ease of convenience, if you don't know what a given type is, you can click it and it will link to its definition at the associated documentation. The table is below: </p>
+
+  <table class="api-returns">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+
+    <tbody>
+      <tr>
+        <td><span class="xref">AbilityInfo</span></td>
+        <td><p>The same <span class="xref">DiskCardGame.AbilityInfo</span> so a chain can continue.</p>
+</td>
+      </tr>
+    </tbody>
+  </table>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="InscryptionAPI_Card_AbilityExtensions_SetMetaCategories_" data-uid="InscryptionAPI.Card.AbilityExtensions.SetMetaCategories*" data-overload></a>
+
+  <h3 id="InscryptionAPI_Card_AbilityExtensions_SetMetaCategories_InscryptionAPI_Card_AbilityManager_FullAbility_System_Collections_Generic_List_DiskCardGame_AbilityMetaCategory__" data-uid="InscryptionAPI.Card.AbilityExtensions.SetMetaCategories(InscryptionAPI.Card.AbilityManager.FullAbility,System.Collections.Generic.List{DiskCardGame.AbilityMetaCategory})">
+  SetMetaCategories(FullAbility, List&lt;AbilityMetaCategory&gt;)
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Card/AbilityExtensions.cs/#L167"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary">
+    <h4>Summary</h4>
+    <p>The following is a brief description of what this member does, and what it is meant for: </p>
+  <p>Adds one or more <span class="xref">DiskCardGame.AbilityMetaCategory</span> to the ability. Duplicate categories will not be added.</p>
+
+  </div>
+
+
+  <h4 id="InscryptionAPI_Card_AbilityExtensions_SetMetaCategories_InscryptionAPI_Card_AbilityManager_FullAbility_System_Collections_Generic_List_DiskCardGame_AbilityMetaCategory___syntax">
+    Syntax
+  </h4>
+  <p>The following codeblock is the declaration syntax of this member found in the code: </p>
+
+  <div class="codewrapper">
+    <pre><code class="lang- hljs">public static AbilityManager.FullAbility SetMetaCategories(this AbilityManager.FullAbility info, List&lt;AbilityMetaCategory&gt; metaCategories)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <p>The following table is a full list of parameters used by this member, in the form of <code>type, name | description</code> for your ease of convenience, if you don't know what a given type is, you can click it and it will link to its definition at the associated documentation. The table is below: </p>
+
+  <table class="api-parameters">
+    <thead>
+      <tr>
+        <th>Name</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+
+    <tbody>
+
+      <tr>
+        <td>
+          <div class="parameter-type">
+          <a class="xref" href="InscryptionAPI.Card.AbilityManager.html">AbilityManager</a>.<a class="xref" href="InscryptionAPI.Card.AbilityManager.FullAbility.html">FullAbility</a>
+          </div>
+          <div class="parametername">
+          info
+          </div>
+        </td>
+        <td><p>The instance of <a class="xref" href="InscryptionAPI.Card.AbilityManager.FullAbility.html">AbilityManager.FullAbility</a>.</p>
+</td>
+      </tr>
+      <tr>
+        <td>
+          <div class="parameter-type">
+          <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;<span class="xref">AbilityMetaCategory</span>&gt;
+          </div>
+          <div class="parametername">
+          metaCategories
+          </div>
+        </td>
+        <td><p>The <span class="xref">DiskCardGame.AbilityMetaCategory</span> to add.</p>
+</td>
+      </tr>
+
+    </tbody>
+  </table>
+
+  <h4 class="section">Returns</h4>
+  <p>The following table is a full list of returns used by this member, in the form of <code>type, name | description</code> for your ease of convenience, if you don't know what a given type is, you can click it and it will link to its definition at the associated documentation. The table is below: </p>
+
+  <table class="api-returns">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+
+    <tbody>
+      <tr>
+        <td><a class="xref" href="InscryptionAPI.Card.AbilityManager.html">AbilityManager</a>.<a class="xref" href="InscryptionAPI.Card.AbilityManager.FullAbility.html">FullAbility</a></td>
+        <td><p>The same <a class="xref" href="InscryptionAPI.Card.AbilityManager.FullAbility.html">AbilityManager.FullAbility</a> so a chain can continue.</p>
+</td>
+      </tr>
+    </tbody>
+  </table>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="InscryptionAPI_Card_AbilityExtensions_SetMetaCategories_" data-uid="InscryptionAPI.Card.AbilityExtensions.SetMetaCategories*" data-overload></a>
+
+  <h3 id="InscryptionAPI_Card_AbilityExtensions_SetMetaCategories_InscryptionAPI_Card_AbilityManager_FullAbility_System_Collections_Generic_List_DiskCardGame_AbilityMetaCategory__System_Collections_Generic_List_DiskCardGame_AbilityMetaCategory___" data-uid="InscryptionAPI.Card.AbilityExtensions.SetMetaCategories(InscryptionAPI.Card.AbilityManager.FullAbility,System.Collections.Generic.List{DiskCardGame.AbilityMetaCategory},System.Collections.Generic.List{DiskCardGame.AbilityMetaCategory}@)">
+  SetMetaCategories(FullAbility, List&lt;AbilityMetaCategory&gt;, out List&lt;AbilityMetaCategory&gt;)
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Card/AbilityExtensions.cs/#L194"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary">
+    <h4>Summary</h4>
+    <p>The following is a brief description of what this member does, and what it is meant for: </p>
+  <p>Adds one or more <span class="xref">DiskCardGame.AbilityMetaCategory</span> to the ability. Duplicate categories will not be added.</p>
+
+  </div>
+
+
+  <h4 id="InscryptionAPI_Card_AbilityExtensions_SetMetaCategories_InscryptionAPI_Card_AbilityManager_FullAbility_System_Collections_Generic_List_DiskCardGame_AbilityMetaCategory__System_Collections_Generic_List_DiskCardGame_AbilityMetaCategory____syntax">
+    Syntax
+  </h4>
+  <p>The following codeblock is the declaration syntax of this member found in the code: </p>
+
+  <div class="codewrapper">
+    <pre><code class="lang- hljs">public static AbilityManager.FullAbility SetMetaCategories(this AbilityManager.FullAbility info, List&lt;AbilityMetaCategory&gt; metaCategories, out List&lt;AbilityMetaCategory&gt; originalMetaCategories)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <p>The following table is a full list of parameters used by this member, in the form of <code>type, name | description</code> for your ease of convenience, if you don't know what a given type is, you can click it and it will link to its definition at the associated documentation. The table is below: </p>
+
+  <table class="api-parameters">
+    <thead>
+      <tr>
+        <th>Name</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+
+    <tbody>
+
+      <tr>
+        <td>
+          <div class="parameter-type">
+          <a class="xref" href="InscryptionAPI.Card.AbilityManager.html">AbilityManager</a>.<a class="xref" href="InscryptionAPI.Card.AbilityManager.FullAbility.html">FullAbility</a>
+          </div>
+          <div class="parametername">
+          info
+          </div>
+        </td>
+        <td><p>The instance of <a class="xref" href="InscryptionAPI.Card.AbilityManager.FullAbility.html">AbilityManager.FullAbility</a>.</p>
+</td>
+      </tr>
+      <tr>
+        <td>
+          <div class="parameter-type">
+          <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;<span class="xref">AbilityMetaCategory</span>&gt;
+          </div>
+          <div class="parametername">
+          metaCategories
+          </div>
+        </td>
+        <td><p>The <span class="xref">DiskCardGame.AbilityMetaCategory</span> to add.</p>
+</td>
+      </tr>
+      <tr>
+        <td>
+          <div class="parameter-type">
+          <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.generic.list-1">List</a>&lt;<span class="xref">AbilityMetaCategory</span>&gt;
+          </div>
+          <div class="parametername">
+          originalMetaCategories
+          </div>
+        </td>
+        <td><p>The original <span class="xref">DiskCardGame.AbilityMetaCategory</span> List prior to it being cleared.</p>
+</td>
+      </tr>
+
+    </tbody>
+  </table>
+
+  <h4 class="section">Returns</h4>
+  <p>The following table is a full list of returns used by this member, in the form of <code>type, name | description</code> for your ease of convenience, if you don't know what a given type is, you can click it and it will link to its definition at the associated documentation. The table is below: </p>
+
+  <table class="api-returns">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+
+    <tbody>
+      <tr>
+        <td><a class="xref" href="InscryptionAPI.Card.AbilityManager.html">AbilityManager</a>.<a class="xref" href="InscryptionAPI.Card.AbilityManager.FullAbility.html">FullAbility</a></td>
+        <td><p>The same <a class="xref" href="InscryptionAPI.Card.AbilityManager.FullAbility.html">AbilityManager.FullAbility</a> so a chain can continue.</p>
+</td>
+      </tr>
+    </tbody>
+  </table>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
   <a id="InscryptionAPI_Card_AbilityExtensions_SetOpponentUsable_" data-uid="InscryptionAPI.Card.AbilityExtensions.SetOpponentUsable*" data-overload></a>
 
   <h3 id="InscryptionAPI_Card_AbilityExtensions_SetOpponentUsable_DiskCardGame_AbilityInfo_System_Boolean_" data-uid="InscryptionAPI.Card.AbilityExtensions.SetOpponentUsable(DiskCardGame.AbilityInfo,System.Boolean)">
   SetOpponentUsable(AbilityInfo, bool)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Card/AbilityExtensions.cs/#L347"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Card/AbilityExtensions.cs/#L471"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary">
@@ -5924,9 +6708,119 @@ If false, only the ability's description will be shown.</p>
 
   <a id="InscryptionAPI_Card_AbilityExtensions_SetOpponentUsable_" data-uid="InscryptionAPI.Card.AbilityExtensions.SetOpponentUsable*" data-overload></a>
 
+  <h3 id="InscryptionAPI_Card_AbilityExtensions_SetOpponentUsable_DiskCardGame_AbilityInfo_System_Boolean__System_Boolean_" data-uid="InscryptionAPI.Card.AbilityExtensions.SetOpponentUsable(DiskCardGame.AbilityInfo,System.Boolean@,System.Boolean)">
+  SetOpponentUsable(AbilityInfo, out bool, bool)
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Card/AbilityExtensions.cs/#L493"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary">
+    <h4>Summary</h4>
+    <p>The following is a brief description of what this member does, and what it is meant for: </p>
+  <p>Sets whether or not the ability can be used by the opponent.</p>
+
+  </div>
+
+
+  <h4 id="InscryptionAPI_Card_AbilityExtensions_SetOpponentUsable_DiskCardGame_AbilityInfo_System_Boolean__System_Boolean__syntax">
+    Syntax
+  </h4>
+  <p>The following codeblock is the declaration syntax of this member found in the code: </p>
+
+  <div class="codewrapper">
+    <pre><code class="lang- hljs">public static AbilityInfo SetOpponentUsable(this AbilityInfo abilityInfo, out bool originalOpponentUsable, bool opponentUsable = true)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <p>The following table is a full list of parameters used by this member, in the form of <code>type, name | description</code> for your ease of convenience, if you don't know what a given type is, you can click it and it will link to its definition at the associated documentation. The table is below: </p>
+
+  <table class="api-parameters">
+    <thead>
+      <tr>
+        <th>Name</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+
+    <tbody>
+
+      <tr>
+        <td>
+          <div class="parameter-type">
+          <span class="xref">AbilityInfo</span>
+          </div>
+          <div class="parametername">
+          abilityInfo
+          </div>
+        </td>
+        <td><p>The instance of <span class="xref">DiskCardGame.AbilityInfo</span>.</p>
+</td>
+      </tr>
+      <tr>
+        <td>
+          <div class="parameter-type">
+          <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a>
+          </div>
+          <div class="parametername">
+          originalOpponentUsable
+          </div>
+        </td>
+        <td><p>The original value of OpponentUsable.</p>
+</td>
+      </tr>
+      <tr>
+        <td>
+          <div class="parameter-type">
+          <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a>
+          </div>
+          <div class="parametername">
+          opponentUsable
+          </div>
+        </td>
+        <td><p>If the ability is usable by the opponent.</p>
+</td>
+      </tr>
+
+    </tbody>
+  </table>
+
+  <h4 class="section">Returns</h4>
+  <p>The following table is a full list of returns used by this member, in the form of <code>type, name | description</code> for your ease of convenience, if you don't know what a given type is, you can click it and it will link to its definition at the associated documentation. The table is below: </p>
+
+  <table class="api-returns">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+
+    <tbody>
+      <tr>
+        <td><span class="xref">AbilityInfo</span></td>
+        <td><p>The same <span class="xref">DiskCardGame.AbilityInfo</span> so a chain can continue.</p>
+</td>
+      </tr>
+    </tbody>
+  </table>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="InscryptionAPI_Card_AbilityExtensions_SetOpponentUsable_" data-uid="InscryptionAPI.Card.AbilityExtensions.SetOpponentUsable*" data-overload></a>
+
   <h3 id="InscryptionAPI_Card_AbilityExtensions_SetOpponentUsable_InscryptionAPI_Card_AbilityManager_FullAbility_System_Boolean_" data-uid="InscryptionAPI.Card.AbilityExtensions.SetOpponentUsable(InscryptionAPI.Card.AbilityManager.FullAbility,System.Boolean)">
   SetOpponentUsable(FullAbility, bool)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Card/AbilityExtensions.cs/#L358"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Card/AbilityExtensions.cs/#L482"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary">
@@ -6020,11 +6914,121 @@ If false, only the ability's description will be shown.</p>
 
 
 
+  <a id="InscryptionAPI_Card_AbilityExtensions_SetOpponentUsable_" data-uid="InscryptionAPI.Card.AbilityExtensions.SetOpponentUsable*" data-overload></a>
+
+  <h3 id="InscryptionAPI_Card_AbilityExtensions_SetOpponentUsable_InscryptionAPI_Card_AbilityManager_FullAbility_System_Boolean__System_Boolean_" data-uid="InscryptionAPI.Card.AbilityExtensions.SetOpponentUsable(InscryptionAPI.Card.AbilityManager.FullAbility,System.Boolean@,System.Boolean)">
+  SetOpponentUsable(FullAbility, out bool, bool)
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Card/AbilityExtensions.cs/#L506"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary">
+    <h4>Summary</h4>
+    <p>The following is a brief description of what this member does, and what it is meant for: </p>
+  <p>Sets whether or not the ability can be used by the opponent.</p>
+
+  </div>
+
+
+  <h4 id="InscryptionAPI_Card_AbilityExtensions_SetOpponentUsable_InscryptionAPI_Card_AbilityManager_FullAbility_System_Boolean__System_Boolean__syntax">
+    Syntax
+  </h4>
+  <p>The following codeblock is the declaration syntax of this member found in the code: </p>
+
+  <div class="codewrapper">
+    <pre><code class="lang- hljs">public static AbilityManager.FullAbility SetOpponentUsable(this AbilityManager.FullAbility fullAbility, out bool originalOpponentUsable, bool opponentUsable = true)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <p>The following table is a full list of parameters used by this member, in the form of <code>type, name | description</code> for your ease of convenience, if you don't know what a given type is, you can click it and it will link to its definition at the associated documentation. The table is below: </p>
+
+  <table class="api-parameters">
+    <thead>
+      <tr>
+        <th>Name</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+
+    <tbody>
+
+      <tr>
+        <td>
+          <div class="parameter-type">
+          <a class="xref" href="InscryptionAPI.Card.AbilityManager.html">AbilityManager</a>.<a class="xref" href="InscryptionAPI.Card.AbilityManager.FullAbility.html">FullAbility</a>
+          </div>
+          <div class="parametername">
+          fullAbility
+          </div>
+        </td>
+        <td><p>The instance of <a class="xref" href="InscryptionAPI.Card.AbilityManager.FullAbility.html">AbilityManager.FullAbility</a>.</p>
+</td>
+      </tr>
+      <tr>
+        <td>
+          <div class="parameter-type">
+          <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a>
+          </div>
+          <div class="parametername">
+          originalOpponentUsable
+          </div>
+        </td>
+        <td><p>The original value of OpponentUsable.</p>
+</td>
+      </tr>
+      <tr>
+        <td>
+          <div class="parameter-type">
+          <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a>
+          </div>
+          <div class="parametername">
+          opponentUsable
+          </div>
+        </td>
+        <td><p>If the ability is usable by the opponent.</p>
+</td>
+      </tr>
+
+    </tbody>
+  </table>
+
+  <h4 class="section">Returns</h4>
+  <p>The following table is a full list of returns used by this member, in the form of <code>type, name | description</code> for your ease of convenience, if you don't know what a given type is, you can click it and it will link to its definition at the associated documentation. The table is below: </p>
+
+  <table class="api-returns">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+
+    <tbody>
+      <tr>
+        <td><a class="xref" href="InscryptionAPI.Card.AbilityManager.html">AbilityManager</a>.<a class="xref" href="InscryptionAPI.Card.AbilityManager.FullAbility.html">FullAbility</a></td>
+        <td><p>The same <a class="xref" href="InscryptionAPI.Card.AbilityManager.FullAbility.html">AbilityManager.FullAbility</a> so a chain can continue.</p>
+</td>
+      </tr>
+    </tbody>
+  </table>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
   <a id="InscryptionAPI_Card_AbilityExtensions_SetPart1Rulebook_" data-uid="InscryptionAPI.Card.AbilityExtensions.SetPart1Rulebook*" data-overload></a>
 
   <h3 id="InscryptionAPI_Card_AbilityExtensions_SetPart1Rulebook_InscryptionAPI_Card_AbilityManager_FullAbility_" data-uid="InscryptionAPI.Card.AbilityExtensions.SetPart1Rulebook(InscryptionAPI.Card.AbilityManager.FullAbility)">
   SetPart1Rulebook(FullAbility)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Card/AbilityExtensions.cs/#L528"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Card/AbilityExtensions.cs/#L677"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary">
@@ -6110,7 +7114,7 @@ If false, only the ability's description will be shown.</p>
 
   <h3 id="InscryptionAPI_Card_AbilityExtensions_SetPart3Rulebook_InscryptionAPI_Card_AbilityManager_FullAbility_" data-uid="InscryptionAPI.Card.AbilityExtensions.SetPart3Rulebook(InscryptionAPI.Card.AbilityManager.FullAbility)">
   SetPart3Rulebook(FullAbility)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Card/AbilityExtensions.cs/#L537"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Card/AbilityExtensions.cs/#L686"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary">
@@ -6196,7 +7200,7 @@ If false, only the ability's description will be shown.</p>
 
   <h3 id="InscryptionAPI_Card_AbilityExtensions_SetPassive_DiskCardGame_AbilityInfo_System_Boolean_" data-uid="InscryptionAPI.Card.AbilityExtensions.SetPassive(DiskCardGame.AbilityInfo,System.Boolean)">
   SetPassive(AbilityInfo, bool)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Card/AbilityExtensions.cs/#L325"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Card/AbilityExtensions.cs/#L449"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary">
@@ -6294,7 +7298,7 @@ If false, only the ability's description will be shown.</p>
 
   <h3 id="InscryptionAPI_Card_AbilityExtensions_SetPassive_InscryptionAPI_Card_AbilityManager_FullAbility_System_Boolean_" data-uid="InscryptionAPI.Card.AbilityExtensions.SetPassive(InscryptionAPI.Card.AbilityManager.FullAbility,System.Boolean)">
   SetPassive(FullAbility, bool)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Card/AbilityExtensions.cs/#L336"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Card/AbilityExtensions.cs/#L460"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary">
@@ -6502,7 +7506,7 @@ If false, only the ability's description will be shown.</p>
 
   <h3 id="InscryptionAPI_Card_AbilityExtensions_SetPixelIcon_DiskCardGame_StatIconInfo_System_String_System_Nullable_UnityEngine_FilterMode__" data-uid="InscryptionAPI.Card.AbilityExtensions.SetPixelIcon(DiskCardGame.StatIconInfo,System.String,System.Nullable{UnityEngine.FilterMode})">
   SetPixelIcon(StatIconInfo, string, FilterMode?)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Card/AbilityExtensions.cs/#L661"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Card/AbilityExtensions.cs/#L810"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary">
@@ -6612,7 +7616,7 @@ If false, only the ability's description will be shown.</p>
 
   <h3 id="InscryptionAPI_Card_AbilityExtensions_SetPixelIcon_DiskCardGame_StatIconInfo_UnityEngine_Texture2D_System_Nullable_UnityEngine_FilterMode__" data-uid="InscryptionAPI.Card.AbilityExtensions.SetPixelIcon(DiskCardGame.StatIconInfo,UnityEngine.Texture2D,System.Nullable{UnityEngine.FilterMode})">
   SetPixelIcon(StatIconInfo, Texture2D, FilterMode?)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Card/AbilityExtensions.cs/#L650"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Card/AbilityExtensions.cs/#L799"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary">
@@ -6722,7 +7726,7 @@ If false, only the ability's description will be shown.</p>
 
   <h3 id="InscryptionAPI_Card_AbilityExtensions_SetPowerlevel_DiskCardGame_AbilityInfo_System_Int32_" data-uid="InscryptionAPI.Card.AbilityExtensions.SetPowerlevel(DiskCardGame.AbilityInfo,System.Int32)">
   SetPowerlevel(AbilityInfo, int)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Card/AbilityExtensions.cs/#L238"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Card/AbilityExtensions.cs/#L335"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary">
@@ -6819,9 +7823,120 @@ Vanilla power levels range from -3 to 5, and values above or below are ignored i
 
   <a id="InscryptionAPI_Card_AbilityExtensions_SetPowerlevel_" data-uid="InscryptionAPI.Card.AbilityExtensions.SetPowerlevel*" data-overload></a>
 
+  <h3 id="InscryptionAPI_Card_AbilityExtensions_SetPowerlevel_DiskCardGame_AbilityInfo_System_Int32_System_Int32__" data-uid="InscryptionAPI.Card.AbilityExtensions.SetPowerlevel(DiskCardGame.AbilityInfo,System.Int32,System.Int32@)">
+  SetPowerlevel(AbilityInfo, int, out int)
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Card/AbilityExtensions.cs/#L359"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary">
+    <h4>Summary</h4>
+    <p>The following is a brief description of what this member does, and what it is meant for: </p>
+  <p>Sets the power level of the ability, used in some game logic like determining the opponent totem's ability.
+Vanilla power levels range from -3 to 5, and values above or below are ignored in most cases.</p>
+
+  </div>
+
+
+  <h4 id="InscryptionAPI_Card_AbilityExtensions_SetPowerlevel_DiskCardGame_AbilityInfo_System_Int32_System_Int32___syntax">
+    Syntax
+  </h4>
+  <p>The following codeblock is the declaration syntax of this member found in the code: </p>
+
+  <div class="codewrapper">
+    <pre><code class="lang- hljs">public static AbilityInfo SetPowerlevel(this AbilityInfo abilityInfo, int powerLevel, out int originalPowerLevel)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <p>The following table is a full list of parameters used by this member, in the form of <code>type, name | description</code> for your ease of convenience, if you don't know what a given type is, you can click it and it will link to its definition at the associated documentation. The table is below: </p>
+
+  <table class="api-parameters">
+    <thead>
+      <tr>
+        <th>Name</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+
+    <tbody>
+
+      <tr>
+        <td>
+          <div class="parameter-type">
+          <span class="xref">AbilityInfo</span>
+          </div>
+          <div class="parametername">
+          abilityInfo
+          </div>
+        </td>
+        <td><p>The instance of <span class="xref">DiskCardGame.AbilityInfo</span>.</p>
+</td>
+      </tr>
+      <tr>
+        <td>
+          <div class="parameter-type">
+          <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a>
+          </div>
+          <div class="parametername">
+          powerLevel
+          </div>
+        </td>
+        <td><p>The ability's power level. Should be equal to or between -3 and 5.</p>
+</td>
+      </tr>
+      <tr>
+        <td>
+          <div class="parameter-type">
+          <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a>
+          </div>
+          <div class="parametername">
+          originalPowerLevel
+          </div>
+        </td>
+        <td><p>The original power level prior to modification.</p>
+</td>
+      </tr>
+
+    </tbody>
+  </table>
+
+  <h4 class="section">Returns</h4>
+  <p>The following table is a full list of returns used by this member, in the form of <code>type, name | description</code> for your ease of convenience, if you don't know what a given type is, you can click it and it will link to its definition at the associated documentation. The table is below: </p>
+
+  <table class="api-returns">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+
+    <tbody>
+      <tr>
+        <td><span class="xref">AbilityInfo</span></td>
+        <td><p>The same <span class="xref">DiskCardGame.AbilityInfo</span> so a chain can continue.</p>
+</td>
+      </tr>
+    </tbody>
+  </table>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="InscryptionAPI_Card_AbilityExtensions_SetPowerlevel_" data-uid="InscryptionAPI.Card.AbilityExtensions.SetPowerlevel*" data-overload></a>
+
   <h3 id="InscryptionAPI_Card_AbilityExtensions_SetPowerlevel_InscryptionAPI_Card_AbilityManager_FullAbility_System_Int32_" data-uid="InscryptionAPI.Card.AbilityExtensions.SetPowerlevel(InscryptionAPI.Card.AbilityManager.FullAbility,System.Int32)">
   SetPowerlevel(FullAbility, int)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Card/AbilityExtensions.cs/#L250"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Card/AbilityExtensions.cs/#L347"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary">
@@ -6916,11 +8031,122 @@ Vanilla power levels range from -3 to 5, and values above or below are ignored i
 
 
 
+  <a id="InscryptionAPI_Card_AbilityExtensions_SetPowerlevel_" data-uid="InscryptionAPI.Card.AbilityExtensions.SetPowerlevel*" data-overload></a>
+
+  <h3 id="InscryptionAPI_Card_AbilityExtensions_SetPowerlevel_InscryptionAPI_Card_AbilityManager_FullAbility_System_Int32_System_Int32__" data-uid="InscryptionAPI.Card.AbilityExtensions.SetPowerlevel(InscryptionAPI.Card.AbilityManager.FullAbility,System.Int32,System.Int32@)">
+  SetPowerlevel(FullAbility, int, out int)
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Card/AbilityExtensions.cs/#L373"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary">
+    <h4>Summary</h4>
+    <p>The following is a brief description of what this member does, and what it is meant for: </p>
+  <p>Sets the power level of the ability, used in some game logic like determining the opponent totem's ability.
+Vanilla power levels range from -3 to 5, and values above or below are ignored in most cases.</p>
+
+  </div>
+
+
+  <h4 id="InscryptionAPI_Card_AbilityExtensions_SetPowerlevel_InscryptionAPI_Card_AbilityManager_FullAbility_System_Int32_System_Int32___syntax">
+    Syntax
+  </h4>
+  <p>The following codeblock is the declaration syntax of this member found in the code: </p>
+
+  <div class="codewrapper">
+    <pre><code class="lang- hljs">public static AbilityManager.FullAbility SetPowerlevel(this AbilityManager.FullAbility fullAbility, int powerLevel, out int originalPowerLevel)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <p>The following table is a full list of parameters used by this member, in the form of <code>type, name | description</code> for your ease of convenience, if you don't know what a given type is, you can click it and it will link to its definition at the associated documentation. The table is below: </p>
+
+  <table class="api-parameters">
+    <thead>
+      <tr>
+        <th>Name</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+
+    <tbody>
+
+      <tr>
+        <td>
+          <div class="parameter-type">
+          <a class="xref" href="InscryptionAPI.Card.AbilityManager.html">AbilityManager</a>.<a class="xref" href="InscryptionAPI.Card.AbilityManager.FullAbility.html">FullAbility</a>
+          </div>
+          <div class="parametername">
+          fullAbility
+          </div>
+        </td>
+        <td><p>The instance of <a class="xref" href="InscryptionAPI.Card.AbilityManager.FullAbility.html">AbilityManager.FullAbility</a>.</p>
+</td>
+      </tr>
+      <tr>
+        <td>
+          <div class="parameter-type">
+          <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a>
+          </div>
+          <div class="parametername">
+          powerLevel
+          </div>
+        </td>
+        <td><p>The ability's power level. Should be equal to or between -3 and 5.</p>
+</td>
+      </tr>
+      <tr>
+        <td>
+          <div class="parameter-type">
+          <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.int32">int</a>
+          </div>
+          <div class="parametername">
+          originalPowerLevel
+          </div>
+        </td>
+        <td><p>The original power level prior to modification.</p>
+</td>
+      </tr>
+
+    </tbody>
+  </table>
+
+  <h4 class="section">Returns</h4>
+  <p>The following table is a full list of returns used by this member, in the form of <code>type, name | description</code> for your ease of convenience, if you don't know what a given type is, you can click it and it will link to its definition at the associated documentation. The table is below: </p>
+
+  <table class="api-returns">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+
+    <tbody>
+      <tr>
+        <td><a class="xref" href="InscryptionAPI.Card.AbilityManager.html">AbilityManager</a>.<a class="xref" href="InscryptionAPI.Card.AbilityManager.FullAbility.html">FullAbility</a></td>
+        <td><p>The same <a class="xref" href="InscryptionAPI.Card.AbilityManager.FullAbility.html">AbilityManager.FullAbility</a> so a chain can continue.</p>
+</td>
+      </tr>
+    </tbody>
+  </table>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
   <a id="InscryptionAPI_Card_AbilityExtensions_SetRulebookDescription_" data-uid="InscryptionAPI.Card.AbilityExtensions.SetRulebookDescription*" data-overload></a>
 
   <h3 id="InscryptionAPI_Card_AbilityExtensions_SetRulebookDescription_DiskCardGame_AbilityInfo_System_String_" data-uid="InscryptionAPI.Card.AbilityExtensions.SetRulebookDescription(DiskCardGame.AbilityInfo,System.String)">
   SetRulebookDescription(AbilityInfo, string)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Card/AbilityExtensions.cs/#L260"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Card/AbilityExtensions.cs/#L384"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary">
@@ -7018,7 +8244,7 @@ Vanilla power levels range from -3 to 5, and values above or below are ignored i
 
   <h3 id="InscryptionAPI_Card_AbilityExtensions_SetRulebookDescription_InscryptionAPI_Card_AbilityManager_FullAbility_System_String_" data-uid="InscryptionAPI.Card.AbilityExtensions.SetRulebookDescription(InscryptionAPI.Card.AbilityManager.FullAbility,System.String)">
   SetRulebookDescription(FullAbility, string)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Card/AbilityExtensions.cs/#L271"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Card/AbilityExtensions.cs/#L395"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary">
@@ -7116,7 +8342,7 @@ Vanilla power levels range from -3 to 5, and values above or below are ignored i
 
   <h3 id="InscryptionAPI_Card_AbilityExtensions_SetRulebookInfo_DiskCardGame_StatIconInfo_System_String_System_String_" data-uid="InscryptionAPI.Card.AbilityExtensions.SetRulebookInfo(DiskCardGame.StatIconInfo,System.String,System.String)">
   SetRulebookInfo(StatIconInfo, string, string)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Card/AbilityExtensions.cs/#L622"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Card/AbilityExtensions.cs/#L771"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary">
@@ -7226,7 +8452,7 @@ Vanilla power levels range from -3 to 5, and values above or below are ignored i
 
   <h3 id="InscryptionAPI_Card_AbilityExtensions_SetRulebookName_DiskCardGame_AbilityInfo_System_String_" data-uid="InscryptionAPI.Card.AbilityExtensions.SetRulebookName(DiskCardGame.AbilityInfo,System.String)">
   SetRulebookName(AbilityInfo, string)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Card/AbilityExtensions.cs/#L281"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Card/AbilityExtensions.cs/#L405"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary">
@@ -7324,7 +8550,7 @@ Vanilla power levels range from -3 to 5, and values above or below are ignored i
 
   <h3 id="InscryptionAPI_Card_AbilityExtensions_SetRulebookName_InscryptionAPI_Card_AbilityManager_FullAbility_System_String_" data-uid="InscryptionAPI.Card.AbilityExtensions.SetRulebookName(InscryptionAPI.Card.AbilityManager.FullAbility,System.String)">
   SetRulebookName(FullAbility, string)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Card/AbilityExtensions.cs/#L292"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Card/AbilityExtensions.cs/#L416"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary">
@@ -7422,7 +8648,7 @@ Vanilla power levels range from -3 to 5, and values above or below are ignored i
 
   <h3 id="InscryptionAPI_Card_AbilityExtensions_SetTriggersOncePerStack_DiskCardGame_AbilityInfo_System_Boolean_" data-uid="InscryptionAPI.Card.AbilityExtensions.SetTriggersOncePerStack(DiskCardGame.AbilityInfo,System.Boolean)">
   SetTriggersOncePerStack(AbilityInfo, bool)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Card/AbilityExtensions.cs/#L708"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Card/AbilityExtensions.cs/#L857"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary">
