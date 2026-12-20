@@ -9,6 +9,7 @@
     <meta name="title" content="Class Act1LatchAbilityFix | InscryptionAPI ">
 
 
+    <meta name="description" content="Fixes Latch abilities to work outside Act 3.">
 
     <!-- Open Graph / Discord Embeds -->
     <meta property="og:type" content="website">
@@ -16,6 +17,7 @@
     <meta property="og:title" content="Class Act1LatchAbilityFix">
 
 
+        <meta property="og:description" content="Fixes Latch abilities to work outside Act 3.">
 
     <meta property="og:image" content="https://Chaosyr.github.io/InscryptionAPI-Dev/DiscordIcon.png">
 
@@ -24,6 +26,7 @@
     <meta name="twitter:title" content="Class Act1LatchAbilityFix">
 
 
+        <meta name="twitter:description" content="Fixes Latch abilities to work outside Act 3.">
 
     <meta name="twitter:image" content="https://Chaosyr.github.io/InscryptionAPI-Dev/DiscordIcon.png">
 
@@ -354,7 +357,7 @@
 
 
   <h1 id="InscryptionCommunityPatch_Card_Act1LatchAbilityFix" data-uid="InscryptionCommunityPatch.Card.Act1LatchAbilityFix" class="text-break">
-Class Act1LatchAbilityFix  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionCommunityPatch/Card/Vanilla Ability Patches/Act1LatchAbilityFix.cs/#L10"><i class="bi bi-code-slash"></i></a>
+Class Act1LatchAbilityFix  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionCommunityPatch/Card/Vanilla Ability Patches/Act1LatchAbilityFix.cs/#L13"><i class="bi bi-code-slash"></i></a>
   </h1>
 
   <div class="facts text-secondary">
@@ -368,6 +371,12 @@ Class Act1LatchAbilityFix  <a class="header-action link-secondary" title="View s
       </dl>
   </div>
 
+  <div class="markdown summary">
+    <h2>Summary</h2>
+    <p>The following is a brief description of what this type does, and what it is meant for: </p>
+  <p>Fixes Latch abilities to work outside Act 3.</p>
+
+  </div>
 
 
   <div class="inheritance">
@@ -453,9 +462,16 @@ public class Act1LatchAbilityFix</code></pre>
 
   <h3 id="InscryptionCommunityPatch_Card_Act1LatchAbilityFix__clawPrefab" data-uid="InscryptionCommunityPatch.Card.Act1LatchAbilityFix._clawPrefab">
   _clawPrefab
-  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionCommunityPatch/Card/Vanilla Ability Patches/Act1LatchAbilityFix.cs/#L13"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionCommunityPatch/Card/Vanilla Ability Patches/Act1LatchAbilityFix.cs/#L23"><i class="bi bi-code-slash"></i></a>
   </h3>
 
+  <div class="markdown level1 summary">
+    <h4>Summary</h4>
+    <p>The following is a brief description of what this member does, and what it is meant for: </p>
+  <p>Static reference to the game object used for the Latch claw prefab.
+Defaults to the vanilla latch claw prefab, but can be modified if desired.</p>
+
+  </div>
 
 
   <h4 id="InscryptionCommunityPatch_Card_Act1LatchAbilityFix__clawPrefab_syntax">
@@ -470,6 +486,265 @@ public class Act1LatchAbilityFix</code></pre>
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <h2 class="section" id="methods">Methods
+</h2>
+
+
+  <a id="InscryptionCommunityPatch_Card_Act1LatchAbilityFix_AimWeaponAnim_" data-uid="InscryptionCommunityPatch.Card.Act1LatchAbilityFix.AimWeaponAnim*" data-overload></a>
+
+  <h3 id="InscryptionCommunityPatch_Card_Act1LatchAbilityFix_AimWeaponAnim_DiskCardGame_DiskCardAnimationController_UnityEngine_GameObject_UnityEngine_Vector3_" data-uid="InscryptionCommunityPatch.Card.Act1LatchAbilityFix.AimWeaponAnim(DiskCardGame.DiskCardAnimationController,UnityEngine.GameObject,UnityEngine.Vector3)">
+  AimWeaponAnim(DiskCardAnimationController, GameObject, Vector3)
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionCommunityPatch/Card/Vanilla Ability Patches/Act1LatchAbilityFix.cs/#L80"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary">
+    <h4>Summary</h4>
+    <p>The following is a brief description of what this member does, and what it is meant for: </p>
+  <p>Wrapper method for aiming the claw object. If this is Act 3, calls <span class="xref">DiskCardGame.DiskCardAnimationController.AimWeaponAnim(UnityEngine.Vector3)</span>.</p>
+
+  </div>
+
+
+  <h4 id="InscryptionCommunityPatch_Card_Act1LatchAbilityFix_AimWeaponAnim_DiskCardGame_DiskCardAnimationController_UnityEngine_GameObject_UnityEngine_Vector3__syntax">
+    Syntax
+  </h4>
+  <p>The following codeblock is the declaration syntax of this member found in the code: </p>
+
+  <div class="codewrapper">
+    <pre><code class="lang- hljs">public static void AimWeaponAnim(DiskCardAnimationController diskAnim, GameObject tweenObj, Vector3 target)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <p>The following table is a full list of parameters used by this member, in the form of <code>type, name | description</code> for your ease of convenience, if you don't know what a given type is, you can click it and it will link to its definition at the associated documentation. The table is below: </p>
+
+  <table class="api-parameters">
+    <thead>
+      <tr>
+        <th>Name</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+
+    <tbody>
+
+      <tr>
+        <td>
+          <div class="parameter-type">
+          <span class="xref">DiskCardAnimationController</span>
+          </div>
+          <div class="parametername">
+          diskAnim
+          </div>
+        </td>
+        <td><p>The animation controller for Act 3 cards.</p>
+</td>
+      </tr>
+      <tr>
+        <td>
+          <div class="parameter-type">
+          <a class="xref" href="https://docs.unity3d.com/2019.4/Documentation/ScriptReference/GameObject.html">GameObject</a>
+          </div>
+          <div class="parametername">
+          tweenObj
+          </div>
+        </td>
+        <td><p>The parent object of the claw. Only used outside Act 3.</p>
+</td>
+      </tr>
+      <tr>
+        <td>
+          <div class="parameter-type">
+          <a class="xref" href="https://docs.unity3d.com/2019.4/Documentation/ScriptReference/Vector3.html">Vector3</a>
+          </div>
+          <div class="parametername">
+          target
+          </div>
+        </td>
+        <td><p>The position that the claw should point towards.</p>
+</td>
+      </tr>
+
+    </tbody>
+  </table>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="InscryptionCommunityPatch_Card_Act1LatchAbilityFix_LatchCard_" data-uid="InscryptionCommunityPatch.Card.Act1LatchAbilityFix.LatchCard*" data-overload></a>
+
+  <h3 id="InscryptionCommunityPatch_Card_Act1LatchAbilityFix_LatchCard_DiskCardGame_Latch_DiskCardGame_CardSlot_" data-uid="InscryptionCommunityPatch.Card.Act1LatchAbilityFix.LatchCard(DiskCardGame.Latch,DiskCardGame.CardSlot)">
+  LatchCard(Latch, CardSlot)
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionCommunityPatch/Card/Vanilla Ability Patches/Act1LatchAbilityFix.cs/#L205"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary">
+    <h4>Summary</h4>
+    <p>The following is a brief description of what this member does, and what it is meant for: </p>
+  <p>Logic for when a card is successfully latched.</p>
+
+  </div>
+
+
+  <h4 id="InscryptionCommunityPatch_Card_Act1LatchAbilityFix_LatchCard_DiskCardGame_Latch_DiskCardGame_CardSlot__syntax">
+    Syntax
+  </h4>
+  <p>The following codeblock is the declaration syntax of this member found in the code: </p>
+
+  <div class="codewrapper">
+    <pre><code class="lang- hljs">public static void LatchCard(Latch instance, CardSlot selectedSlot)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <p>The following table is a full list of parameters used by this member, in the form of <code>type, name | description</code> for your ease of convenience, if you don't know what a given type is, you can click it and it will link to its definition at the associated documentation. The table is below: </p>
+
+  <table class="api-parameters">
+    <thead>
+      <tr>
+        <th>Name</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+
+    <tbody>
+
+      <tr>
+        <td>
+          <div class="parameter-type">
+          <span class="xref">Latch</span>
+          </div>
+          <div class="parametername">
+          instance
+          </div>
+        </td>
+        <td><p>The <span class="xref">DiskCardGame.Latch</span> instance.</p>
+</td>
+      </tr>
+      <tr>
+        <td>
+          <div class="parameter-type">
+          <span class="xref">CardSlot</span>
+          </div>
+          <div class="parametername">
+          selectedSlot
+          </div>
+        </td>
+        <td><p>The <span class="xref">DiskCardGame.CardSlot</span> of the card being latched.</p>
+</td>
+      </tr>
+
+    </tbody>
+  </table>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="InscryptionCommunityPatch_Card_Act1LatchAbilityFix_LatchSequence_" data-uid="InscryptionCommunityPatch.Card.Act1LatchAbilityFix.LatchSequence*" data-overload></a>
+
+  <h3 id="InscryptionCommunityPatch_Card_Act1LatchAbilityFix_LatchSequence_DiskCardGame_Latch_" data-uid="InscryptionCommunityPatch.Card.Act1LatchAbilityFix.LatchSequence(DiskCardGame.Latch)">
+  LatchSequence(Latch)
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionCommunityPatch/Card/Vanilla Ability Patches/Act1LatchAbilityFix.cs/#L230"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary">
+    <h4>Summary</h4>
+    <p>The following is a brief description of what this member does, and what it is meant for: </p>
+  <p>The full logic for latch sigils, with fixes so they work outside Act 3.</p>
+
+  </div>
+
+
+  <h4 id="InscryptionCommunityPatch_Card_Act1LatchAbilityFix_LatchSequence_DiskCardGame_Latch__syntax">
+    Syntax
+  </h4>
+  <p>The following codeblock is the declaration syntax of this member found in the code: </p>
+
+  <div class="codewrapper">
+    <pre><code class="lang- hljs">public static IEnumerator LatchSequence(Latch instance)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <p>The following table is a full list of parameters used by this member, in the form of <code>type, name | description</code> for your ease of convenience, if you don't know what a given type is, you can click it and it will link to its definition at the associated documentation. The table is below: </p>
+
+  <table class="api-parameters">
+    <thead>
+      <tr>
+        <th>Name</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+
+    <tbody>
+
+      <tr>
+        <td>
+          <div class="parameter-type">
+          <span class="xref">Latch</span>
+          </div>
+          <div class="parametername">
+          instance
+          </div>
+        </td>
+        <td><p>The <span class="xref">DiskCardGame.Latch</span> instance.</p>
+</td>
+      </tr>
+
+    </tbody>
+  </table>
+
+  <h4 class="section">Returns</h4>
+  <p>The following table is a full list of returns used by this member, in the form of <code>type, name | description</code> for your ease of convenience, if you don't know what a given type is, you can click it and it will link to its definition at the associated documentation. The table is below: </p>
+
+  <table class="api-returns">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+
+    <tbody>
+      <tr>
+        <td><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.collections.ienumerator">IEnumerator</a></td>
+        <td></td>
+      </tr>
+    </tbody>
+  </table>
 
 
 

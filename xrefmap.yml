@@ -8502,6 +8502,28 @@ references:
   isSpec: "True"
   fullName: InscryptionAPI.Card.CardExtensions.SetTerrain
   nameWithType: CardExtensions.SetTerrain
+- uid: InscryptionAPI.Card.CardExtensions.SetTitle(DiskCardGame.CardInfo,System.String)
+  name: SetTitle(CardInfo, string)
+  href: api/InscryptionAPI.Card.CardExtensions.html#InscryptionAPI_Card_CardExtensions_SetTitle_DiskCardGame_CardInfo_System_String_
+  commentId: M:InscryptionAPI.Card.CardExtensions.SetTitle(DiskCardGame.CardInfo,System.String)
+  name.vb: SetTitle(CardInfo, String)
+  fullName: InscryptionAPI.Card.CardExtensions.SetTitle(DiskCardGame.CardInfo, string)
+  fullName.vb: InscryptionAPI.Card.CardExtensions.SetTitle(DiskCardGame.CardInfo, String)
+  nameWithType: CardExtensions.SetTitle(CardInfo, string)
+  nameWithType.vb: CardExtensions.SetTitle(CardInfo, String)
+- uid: InscryptionAPI.Card.CardExtensions.SetTitle(DiskCardGame.CardInfo,UnityEngine.Texture2D)
+  name: SetTitle(CardInfo, Texture2D)
+  href: api/InscryptionAPI.Card.CardExtensions.html#InscryptionAPI_Card_CardExtensions_SetTitle_DiskCardGame_CardInfo_UnityEngine_Texture2D_
+  commentId: M:InscryptionAPI.Card.CardExtensions.SetTitle(DiskCardGame.CardInfo,UnityEngine.Texture2D)
+  fullName: InscryptionAPI.Card.CardExtensions.SetTitle(DiskCardGame.CardInfo, UnityEngine.Texture2D)
+  nameWithType: CardExtensions.SetTitle(CardInfo, Texture2D)
+- uid: InscryptionAPI.Card.CardExtensions.SetTitle*
+  name: SetTitle
+  href: api/InscryptionAPI.Card.CardExtensions.html#InscryptionAPI_Card_CardExtensions_SetTitle_
+  commentId: Overload:InscryptionAPI.Card.CardExtensions.SetTitle
+  isSpec: "True"
+  fullName: InscryptionAPI.Card.CardExtensions.SetTitle
+  nameWithType: CardExtensions.SetTitle
 - uid: InscryptionAPI.Card.CardExtensions.SetTraits(DiskCardGame.CardInfo,DiskCardGame.Trait[])
   name: SetTraits(CardInfo, params Trait[])
   href: api/InscryptionAPI.Card.CardExtensions.html#InscryptionAPI_Card_CardExtensions_SetTraits_DiskCardGame_CardInfo_DiskCardGame_Trait___
@@ -20407,6 +20429,481 @@ references:
   commentId: T:InscryptionAPI.RuleBook.RuleBookManager
   fullName: InscryptionAPI.RuleBook.RuleBookManager
   nameWithType: RuleBookManager
+- uid: InscryptionAPI.RuleBook.RuleBookManager.AddAdditivePrefabToAbilityPage(DiskCardGame.Ability,UnityEngine.GameObject)
+  name: AddAdditivePrefabToAbilityPage(Ability, GameObject)
+  href: api/InscryptionAPI.RuleBook.RuleBookManager.html#InscryptionAPI_RuleBook_RuleBookManager_AddAdditivePrefabToAbilityPage_DiskCardGame_Ability_UnityEngine_GameObject_
+  commentId: M:InscryptionAPI.RuleBook.RuleBookManager.AddAdditivePrefabToAbilityPage(DiskCardGame.Ability,UnityEngine.GameObject)
+  fullName: InscryptionAPI.RuleBook.RuleBookManager.AddAdditivePrefabToAbilityPage(DiskCardGame.Ability, UnityEngine.GameObject)
+  nameWithType: RuleBookManager.AddAdditivePrefabToAbilityPage(Ability, GameObject)
+- uid: InscryptionAPI.RuleBook.RuleBookManager.AddAdditivePrefabToAbilityPage*
+  name: AddAdditivePrefabToAbilityPage
+  href: api/InscryptionAPI.RuleBook.RuleBookManager.html#InscryptionAPI_RuleBook_RuleBookManager_AddAdditivePrefabToAbilityPage_
+  commentId: Overload:InscryptionAPI.RuleBook.RuleBookManager.AddAdditivePrefabToAbilityPage
+  isSpec: "True"
+  fullName: InscryptionAPI.RuleBook.RuleBookManager.AddAdditivePrefabToAbilityPage
+  nameWithType: RuleBookManager.AddAdditivePrefabToAbilityPage
+- uid: InscryptionAPI.RuleBook.RuleBookManager.AddAdditivePrefabToBoonPage(DiskCardGame.BoonData.Type,UnityEngine.GameObject)
+  name: AddAdditivePrefabToBoonPage(Type, GameObject)
+  href: api/InscryptionAPI.RuleBook.RuleBookManager.html#InscryptionAPI_RuleBook_RuleBookManager_AddAdditivePrefabToBoonPage_DiskCardGame_BoonData_Type_UnityEngine_GameObject_
+  commentId: M:InscryptionAPI.RuleBook.RuleBookManager.AddAdditivePrefabToBoonPage(DiskCardGame.BoonData.Type,UnityEngine.GameObject)
+  fullName: InscryptionAPI.RuleBook.RuleBookManager.AddAdditivePrefabToBoonPage(DiskCardGame.BoonData.Type, UnityEngine.GameObject)
+  nameWithType: RuleBookManager.AddAdditivePrefabToBoonPage(BoonData.Type, GameObject)
+- uid: InscryptionAPI.RuleBook.RuleBookManager.AddAdditivePrefabToBoonPage*
+  name: AddAdditivePrefabToBoonPage
+  href: api/InscryptionAPI.RuleBook.RuleBookManager.html#InscryptionAPI_RuleBook_RuleBookManager_AddAdditivePrefabToBoonPage_
+  commentId: Overload:InscryptionAPI.RuleBook.RuleBookManager.AddAdditivePrefabToBoonPage
+  isSpec: "True"
+  fullName: InscryptionAPI.RuleBook.RuleBookManager.AddAdditivePrefabToBoonPage
+  nameWithType: RuleBookManager.AddAdditivePrefabToBoonPage
+- uid: InscryptionAPI.RuleBook.RuleBookManager.AddAdditivePrefabToCustomPage(System.String,UnityEngine.GameObject)
+  name: AddAdditivePrefabToCustomPage(string, GameObject)
+  href: api/InscryptionAPI.RuleBook.RuleBookManager.html#InscryptionAPI_RuleBook_RuleBookManager_AddAdditivePrefabToCustomPage_System_String_UnityEngine_GameObject_
+  commentId: M:InscryptionAPI.RuleBook.RuleBookManager.AddAdditivePrefabToCustomPage(System.String,UnityEngine.GameObject)
+  name.vb: AddAdditivePrefabToCustomPage(String, GameObject)
+  fullName: InscryptionAPI.RuleBook.RuleBookManager.AddAdditivePrefabToCustomPage(string, UnityEngine.GameObject)
+  fullName.vb: InscryptionAPI.RuleBook.RuleBookManager.AddAdditivePrefabToCustomPage(String, UnityEngine.GameObject)
+  nameWithType: RuleBookManager.AddAdditivePrefabToCustomPage(string, GameObject)
+  nameWithType.vb: RuleBookManager.AddAdditivePrefabToCustomPage(String, GameObject)
+- uid: InscryptionAPI.RuleBook.RuleBookManager.AddAdditivePrefabToCustomPage*
+  name: AddAdditivePrefabToCustomPage
+  href: api/InscryptionAPI.RuleBook.RuleBookManager.html#InscryptionAPI_RuleBook_RuleBookManager_AddAdditivePrefabToCustomPage_
+  commentId: Overload:InscryptionAPI.RuleBook.RuleBookManager.AddAdditivePrefabToCustomPage
+  isSpec: "True"
+  fullName: InscryptionAPI.RuleBook.RuleBookManager.AddAdditivePrefabToCustomPage
+  nameWithType: RuleBookManager.AddAdditivePrefabToCustomPage
+- uid: InscryptionAPI.RuleBook.RuleBookManager.AddAdditivePrefabToItemPage(System.String,UnityEngine.GameObject)
+  name: AddAdditivePrefabToItemPage(string, GameObject)
+  href: api/InscryptionAPI.RuleBook.RuleBookManager.html#InscryptionAPI_RuleBook_RuleBookManager_AddAdditivePrefabToItemPage_System_String_UnityEngine_GameObject_
+  commentId: M:InscryptionAPI.RuleBook.RuleBookManager.AddAdditivePrefabToItemPage(System.String,UnityEngine.GameObject)
+  name.vb: AddAdditivePrefabToItemPage(String, GameObject)
+  fullName: InscryptionAPI.RuleBook.RuleBookManager.AddAdditivePrefabToItemPage(string, UnityEngine.GameObject)
+  fullName.vb: InscryptionAPI.RuleBook.RuleBookManager.AddAdditivePrefabToItemPage(String, UnityEngine.GameObject)
+  nameWithType: RuleBookManager.AddAdditivePrefabToItemPage(string, GameObject)
+  nameWithType.vb: RuleBookManager.AddAdditivePrefabToItemPage(String, GameObject)
+- uid: InscryptionAPI.RuleBook.RuleBookManager.AddAdditivePrefabToItemPage*
+  name: AddAdditivePrefabToItemPage
+  href: api/InscryptionAPI.RuleBook.RuleBookManager.html#InscryptionAPI_RuleBook_RuleBookManager_AddAdditivePrefabToItemPage_
+  commentId: Overload:InscryptionAPI.RuleBook.RuleBookManager.AddAdditivePrefabToItemPage
+  isSpec: "True"
+  fullName: InscryptionAPI.RuleBook.RuleBookManager.AddAdditivePrefabToItemPage
+  nameWithType: RuleBookManager.AddAdditivePrefabToItemPage
+- uid: InscryptionAPI.RuleBook.RuleBookManager.AddAdditivePrefabToSlotModificationPage(InscryptionAPI.Slots.SlotModificationManager.Info,UnityEngine.GameObject)
+  name: AddAdditivePrefabToSlotModificationPage(Info, GameObject)
+  href: api/InscryptionAPI.RuleBook.RuleBookManager.html#InscryptionAPI_RuleBook_RuleBookManager_AddAdditivePrefabToSlotModificationPage_InscryptionAPI_Slots_SlotModificationManager_Info_UnityEngine_GameObject_
+  commentId: M:InscryptionAPI.RuleBook.RuleBookManager.AddAdditivePrefabToSlotModificationPage(InscryptionAPI.Slots.SlotModificationManager.Info,UnityEngine.GameObject)
+  fullName: InscryptionAPI.RuleBook.RuleBookManager.AddAdditivePrefabToSlotModificationPage(InscryptionAPI.Slots.SlotModificationManager.Info, UnityEngine.GameObject)
+  nameWithType: RuleBookManager.AddAdditivePrefabToSlotModificationPage(SlotModificationManager.Info, GameObject)
+- uid: InscryptionAPI.RuleBook.RuleBookManager.AddAdditivePrefabToSlotModificationPage(InscryptionAPI.Slots.SlotModificationManager.ModificationType,UnityEngine.GameObject)
+  name: AddAdditivePrefabToSlotModificationPage(ModificationType, GameObject)
+  href: api/InscryptionAPI.RuleBook.RuleBookManager.html#InscryptionAPI_RuleBook_RuleBookManager_AddAdditivePrefabToSlotModificationPage_InscryptionAPI_Slots_SlotModificationManager_ModificationType_UnityEngine_GameObject_
+  commentId: M:InscryptionAPI.RuleBook.RuleBookManager.AddAdditivePrefabToSlotModificationPage(InscryptionAPI.Slots.SlotModificationManager.ModificationType,UnityEngine.GameObject)
+  fullName: InscryptionAPI.RuleBook.RuleBookManager.AddAdditivePrefabToSlotModificationPage(InscryptionAPI.Slots.SlotModificationManager.ModificationType, UnityEngine.GameObject)
+  nameWithType: RuleBookManager.AddAdditivePrefabToSlotModificationPage(SlotModificationManager.ModificationType, GameObject)
+- uid: InscryptionAPI.RuleBook.RuleBookManager.AddAdditivePrefabToSlotModificationPage*
+  name: AddAdditivePrefabToSlotModificationPage
+  href: api/InscryptionAPI.RuleBook.RuleBookManager.html#InscryptionAPI_RuleBook_RuleBookManager_AddAdditivePrefabToSlotModificationPage_
+  commentId: Overload:InscryptionAPI.RuleBook.RuleBookManager.AddAdditivePrefabToSlotModificationPage
+  isSpec: "True"
+  fullName: InscryptionAPI.RuleBook.RuleBookManager.AddAdditivePrefabToSlotModificationPage
+  nameWithType: RuleBookManager.AddAdditivePrefabToSlotModificationPage
+- uid: InscryptionAPI.RuleBook.RuleBookManager.AddAdditivePrefabToStatIconPage(DiskCardGame.SpecialStatIcon,UnityEngine.GameObject)
+  name: AddAdditivePrefabToStatIconPage(SpecialStatIcon, GameObject)
+  href: api/InscryptionAPI.RuleBook.RuleBookManager.html#InscryptionAPI_RuleBook_RuleBookManager_AddAdditivePrefabToStatIconPage_DiskCardGame_SpecialStatIcon_UnityEngine_GameObject_
+  commentId: M:InscryptionAPI.RuleBook.RuleBookManager.AddAdditivePrefabToStatIconPage(DiskCardGame.SpecialStatIcon,UnityEngine.GameObject)
+  fullName: InscryptionAPI.RuleBook.RuleBookManager.AddAdditivePrefabToStatIconPage(DiskCardGame.SpecialStatIcon, UnityEngine.GameObject)
+  nameWithType: RuleBookManager.AddAdditivePrefabToStatIconPage(SpecialStatIcon, GameObject)
+- uid: InscryptionAPI.RuleBook.RuleBookManager.AddAdditivePrefabToStatIconPage*
+  name: AddAdditivePrefabToStatIconPage
+  href: api/InscryptionAPI.RuleBook.RuleBookManager.html#InscryptionAPI_RuleBook_RuleBookManager_AddAdditivePrefabToStatIconPage_
+  commentId: Overload:InscryptionAPI.RuleBook.RuleBookManager.AddAdditivePrefabToStatIconPage
+  isSpec: "True"
+  fullName: InscryptionAPI.RuleBook.RuleBookManager.AddAdditivePrefabToStatIconPage
+  nameWithType: RuleBookManager.AddAdditivePrefabToStatIconPage
+- uid: InscryptionAPI.RuleBook.RuleBookManager.AddAdditiveRulebookPrefab(DiskCardGame.AbilityInfo,UnityEngine.GameObject)
+  name: AddAdditiveRulebookPrefab(AbilityInfo, GameObject)
+  href: api/InscryptionAPI.RuleBook.RuleBookManager.html#InscryptionAPI_RuleBook_RuleBookManager_AddAdditiveRulebookPrefab_DiskCardGame_AbilityInfo_UnityEngine_GameObject_
+  commentId: M:InscryptionAPI.RuleBook.RuleBookManager.AddAdditiveRulebookPrefab(DiskCardGame.AbilityInfo,UnityEngine.GameObject)
+  fullName: InscryptionAPI.RuleBook.RuleBookManager.AddAdditiveRulebookPrefab(DiskCardGame.AbilityInfo, UnityEngine.GameObject)
+  nameWithType: RuleBookManager.AddAdditiveRulebookPrefab(AbilityInfo, GameObject)
+- uid: InscryptionAPI.RuleBook.RuleBookManager.AddAdditiveRulebookPrefab(DiskCardGame.BoonData,UnityEngine.GameObject)
+  name: AddAdditiveRulebookPrefab(BoonData, GameObject)
+  href: api/InscryptionAPI.RuleBook.RuleBookManager.html#InscryptionAPI_RuleBook_RuleBookManager_AddAdditiveRulebookPrefab_DiskCardGame_BoonData_UnityEngine_GameObject_
+  commentId: M:InscryptionAPI.RuleBook.RuleBookManager.AddAdditiveRulebookPrefab(DiskCardGame.BoonData,UnityEngine.GameObject)
+  fullName: InscryptionAPI.RuleBook.RuleBookManager.AddAdditiveRulebookPrefab(DiskCardGame.BoonData, UnityEngine.GameObject)
+  nameWithType: RuleBookManager.AddAdditiveRulebookPrefab(BoonData, GameObject)
+- uid: InscryptionAPI.RuleBook.RuleBookManager.AddAdditiveRulebookPrefab(DiskCardGame.BoonData.Type,UnityEngine.GameObject)
+  name: AddAdditiveRulebookPrefab(Type, GameObject)
+  href: api/InscryptionAPI.RuleBook.RuleBookManager.html#InscryptionAPI_RuleBook_RuleBookManager_AddAdditiveRulebookPrefab_DiskCardGame_BoonData_Type_UnityEngine_GameObject_
+  commentId: M:InscryptionAPI.RuleBook.RuleBookManager.AddAdditiveRulebookPrefab(DiskCardGame.BoonData.Type,UnityEngine.GameObject)
+  fullName: InscryptionAPI.RuleBook.RuleBookManager.AddAdditiveRulebookPrefab(DiskCardGame.BoonData.Type, UnityEngine.GameObject)
+  nameWithType: RuleBookManager.AddAdditiveRulebookPrefab(BoonData.Type, GameObject)
+- uid: InscryptionAPI.RuleBook.RuleBookManager.AddAdditiveRulebookPrefab(DiskCardGame.ConsumableItemData,UnityEngine.GameObject)
+  name: AddAdditiveRulebookPrefab(ConsumableItemData, GameObject)
+  href: api/InscryptionAPI.RuleBook.RuleBookManager.html#InscryptionAPI_RuleBook_RuleBookManager_AddAdditiveRulebookPrefab_DiskCardGame_ConsumableItemData_UnityEngine_GameObject_
+  commentId: M:InscryptionAPI.RuleBook.RuleBookManager.AddAdditiveRulebookPrefab(DiskCardGame.ConsumableItemData,UnityEngine.GameObject)
+  fullName: InscryptionAPI.RuleBook.RuleBookManager.AddAdditiveRulebookPrefab(DiskCardGame.ConsumableItemData, UnityEngine.GameObject)
+  nameWithType: RuleBookManager.AddAdditiveRulebookPrefab(ConsumableItemData, GameObject)
+- uid: InscryptionAPI.RuleBook.RuleBookManager.AddAdditiveRulebookPrefab(DiskCardGame.RuleBookPageInfo,UnityEngine.GameObject)
+  name: AddAdditiveRulebookPrefab(RuleBookPageInfo, GameObject)
+  href: api/InscryptionAPI.RuleBook.RuleBookManager.html#InscryptionAPI_RuleBook_RuleBookManager_AddAdditiveRulebookPrefab_DiskCardGame_RuleBookPageInfo_UnityEngine_GameObject_
+  commentId: M:InscryptionAPI.RuleBook.RuleBookManager.AddAdditiveRulebookPrefab(DiskCardGame.RuleBookPageInfo,UnityEngine.GameObject)
+  fullName: InscryptionAPI.RuleBook.RuleBookManager.AddAdditiveRulebookPrefab(DiskCardGame.RuleBookPageInfo, UnityEngine.GameObject)
+  nameWithType: RuleBookManager.AddAdditiveRulebookPrefab(RuleBookPageInfo, GameObject)
+- uid: InscryptionAPI.RuleBook.RuleBookManager.AddAdditiveRulebookPrefab(DiskCardGame.StatIconInfo,UnityEngine.GameObject)
+  name: AddAdditiveRulebookPrefab(StatIconInfo, GameObject)
+  href: api/InscryptionAPI.RuleBook.RuleBookManager.html#InscryptionAPI_RuleBook_RuleBookManager_AddAdditiveRulebookPrefab_DiskCardGame_StatIconInfo_UnityEngine_GameObject_
+  commentId: M:InscryptionAPI.RuleBook.RuleBookManager.AddAdditiveRulebookPrefab(DiskCardGame.StatIconInfo,UnityEngine.GameObject)
+  fullName: InscryptionAPI.RuleBook.RuleBookManager.AddAdditiveRulebookPrefab(DiskCardGame.StatIconInfo, UnityEngine.GameObject)
+  nameWithType: RuleBookManager.AddAdditiveRulebookPrefab(StatIconInfo, GameObject)
+- uid: InscryptionAPI.RuleBook.RuleBookManager.AddAdditiveRulebookPrefab(InscryptionAPI.Boons.BoonManager.FullBoon,UnityEngine.GameObject)
+  name: AddAdditiveRulebookPrefab(FullBoon, GameObject)
+  href: api/InscryptionAPI.RuleBook.RuleBookManager.html#InscryptionAPI_RuleBook_RuleBookManager_AddAdditiveRulebookPrefab_InscryptionAPI_Boons_BoonManager_FullBoon_UnityEngine_GameObject_
+  commentId: M:InscryptionAPI.RuleBook.RuleBookManager.AddAdditiveRulebookPrefab(InscryptionAPI.Boons.BoonManager.FullBoon,UnityEngine.GameObject)
+  fullName: InscryptionAPI.RuleBook.RuleBookManager.AddAdditiveRulebookPrefab(InscryptionAPI.Boons.BoonManager.FullBoon, UnityEngine.GameObject)
+  nameWithType: RuleBookManager.AddAdditiveRulebookPrefab(BoonManager.FullBoon, GameObject)
+- uid: InscryptionAPI.RuleBook.RuleBookManager.AddAdditiveRulebookPrefab(InscryptionAPI.Card.AbilityManager.FullAbility,UnityEngine.GameObject)
+  name: AddAdditiveRulebookPrefab(FullAbility, GameObject)
+  href: api/InscryptionAPI.RuleBook.RuleBookManager.html#InscryptionAPI_RuleBook_RuleBookManager_AddAdditiveRulebookPrefab_InscryptionAPI_Card_AbilityManager_FullAbility_UnityEngine_GameObject_
+  commentId: M:InscryptionAPI.RuleBook.RuleBookManager.AddAdditiveRulebookPrefab(InscryptionAPI.Card.AbilityManager.FullAbility,UnityEngine.GameObject)
+  fullName: InscryptionAPI.RuleBook.RuleBookManager.AddAdditiveRulebookPrefab(InscryptionAPI.Card.AbilityManager.FullAbility, UnityEngine.GameObject)
+  nameWithType: RuleBookManager.AddAdditiveRulebookPrefab(AbilityManager.FullAbility, GameObject)
+- uid: InscryptionAPI.RuleBook.RuleBookManager.AddAdditiveRulebookPrefab(InscryptionAPI.Card.StatIconManager.FullStatIcon,UnityEngine.GameObject)
+  name: AddAdditiveRulebookPrefab(FullStatIcon, GameObject)
+  href: api/InscryptionAPI.RuleBook.RuleBookManager.html#InscryptionAPI_RuleBook_RuleBookManager_AddAdditiveRulebookPrefab_InscryptionAPI_Card_StatIconManager_FullStatIcon_UnityEngine_GameObject_
+  commentId: M:InscryptionAPI.RuleBook.RuleBookManager.AddAdditiveRulebookPrefab(InscryptionAPI.Card.StatIconManager.FullStatIcon,UnityEngine.GameObject)
+  fullName: InscryptionAPI.RuleBook.RuleBookManager.AddAdditiveRulebookPrefab(InscryptionAPI.Card.StatIconManager.FullStatIcon, UnityEngine.GameObject)
+  nameWithType: RuleBookManager.AddAdditiveRulebookPrefab(StatIconManager.FullStatIcon, GameObject)
+- uid: InscryptionAPI.RuleBook.RuleBookManager.AddAdditiveRulebookPrefab(InscryptionAPI.Items.ConsumableItemManager.FullConsumableItemData,UnityEngine.GameObject)
+  name: AddAdditiveRulebookPrefab(FullConsumableItemData, GameObject)
+  href: api/InscryptionAPI.RuleBook.RuleBookManager.html#InscryptionAPI_RuleBook_RuleBookManager_AddAdditiveRulebookPrefab_InscryptionAPI_Items_ConsumableItemManager_FullConsumableItemData_UnityEngine_GameObject_
+  commentId: M:InscryptionAPI.RuleBook.RuleBookManager.AddAdditiveRulebookPrefab(InscryptionAPI.Items.ConsumableItemManager.FullConsumableItemData,UnityEngine.GameObject)
+  fullName: InscryptionAPI.RuleBook.RuleBookManager.AddAdditiveRulebookPrefab(InscryptionAPI.Items.ConsumableItemManager.FullConsumableItemData, UnityEngine.GameObject)
+  nameWithType: RuleBookManager.AddAdditiveRulebookPrefab(ConsumableItemManager.FullConsumableItemData, GameObject)
+- uid: InscryptionAPI.RuleBook.RuleBookManager.AddAdditiveRulebookPrefab(InscryptionAPI.RuleBook.RuleBookManager.FullRuleBookRangeInfo,System.String,UnityEngine.GameObject)
+  name: AddAdditiveRulebookPrefab(FullRuleBookRangeInfo, string, GameObject)
+  href: api/InscryptionAPI.RuleBook.RuleBookManager.html#InscryptionAPI_RuleBook_RuleBookManager_AddAdditiveRulebookPrefab_InscryptionAPI_RuleBook_RuleBookManager_FullRuleBookRangeInfo_System_String_UnityEngine_GameObject_
+  commentId: M:InscryptionAPI.RuleBook.RuleBookManager.AddAdditiveRulebookPrefab(InscryptionAPI.RuleBook.RuleBookManager.FullRuleBookRangeInfo,System.String,UnityEngine.GameObject)
+  name.vb: AddAdditiveRulebookPrefab(FullRuleBookRangeInfo, String, GameObject)
+  fullName: InscryptionAPI.RuleBook.RuleBookManager.AddAdditiveRulebookPrefab(InscryptionAPI.RuleBook.RuleBookManager.FullRuleBookRangeInfo, string, UnityEngine.GameObject)
+  fullName.vb: InscryptionAPI.RuleBook.RuleBookManager.AddAdditiveRulebookPrefab(InscryptionAPI.RuleBook.RuleBookManager.FullRuleBookRangeInfo, String, UnityEngine.GameObject)
+  nameWithType: RuleBookManager.AddAdditiveRulebookPrefab(RuleBookManager.FullRuleBookRangeInfo, string, GameObject)
+  nameWithType.vb: RuleBookManager.AddAdditiveRulebookPrefab(RuleBookManager.FullRuleBookRangeInfo, String, GameObject)
+- uid: InscryptionAPI.RuleBook.RuleBookManager.AddAdditiveRulebookPrefab(InscryptionAPI.Slots.SlotModificationManager.Info,UnityEngine.GameObject)
+  name: AddAdditiveRulebookPrefab(Info, GameObject)
+  href: api/InscryptionAPI.RuleBook.RuleBookManager.html#InscryptionAPI_RuleBook_RuleBookManager_AddAdditiveRulebookPrefab_InscryptionAPI_Slots_SlotModificationManager_Info_UnityEngine_GameObject_
+  commentId: M:InscryptionAPI.RuleBook.RuleBookManager.AddAdditiveRulebookPrefab(InscryptionAPI.Slots.SlotModificationManager.Info,UnityEngine.GameObject)
+  fullName: InscryptionAPI.RuleBook.RuleBookManager.AddAdditiveRulebookPrefab(InscryptionAPI.Slots.SlotModificationManager.Info, UnityEngine.GameObject)
+  nameWithType: RuleBookManager.AddAdditiveRulebookPrefab(SlotModificationManager.Info, GameObject)
+- uid: InscryptionAPI.RuleBook.RuleBookManager.AddAdditiveRulebookPrefab(InscryptionAPI.Slots.SlotModificationManager.ModificationType,UnityEngine.GameObject)
+  name: AddAdditiveRulebookPrefab(ModificationType, GameObject)
+  href: api/InscryptionAPI.RuleBook.RuleBookManager.html#InscryptionAPI_RuleBook_RuleBookManager_AddAdditiveRulebookPrefab_InscryptionAPI_Slots_SlotModificationManager_ModificationType_UnityEngine_GameObject_
+  commentId: M:InscryptionAPI.RuleBook.RuleBookManager.AddAdditiveRulebookPrefab(InscryptionAPI.Slots.SlotModificationManager.ModificationType,UnityEngine.GameObject)
+  fullName: InscryptionAPI.RuleBook.RuleBookManager.AddAdditiveRulebookPrefab(InscryptionAPI.Slots.SlotModificationManager.ModificationType, UnityEngine.GameObject)
+  nameWithType: RuleBookManager.AddAdditiveRulebookPrefab(SlotModificationManager.ModificationType, GameObject)
+- uid: InscryptionAPI.RuleBook.RuleBookManager.AddAdditiveRulebookPrefab*
+  name: AddAdditiveRulebookPrefab
+  href: api/InscryptionAPI.RuleBook.RuleBookManager.html#InscryptionAPI_RuleBook_RuleBookManager_AddAdditiveRulebookPrefab_
+  commentId: Overload:InscryptionAPI.RuleBook.RuleBookManager.AddAdditiveRulebookPrefab
+  isSpec: "True"
+  fullName: InscryptionAPI.RuleBook.RuleBookManager.AddAdditiveRulebookPrefab
+  nameWithType: RuleBookManager.AddAdditiveRulebookPrefab
+- uid: InscryptionAPI.RuleBook.RuleBookManager.AddInkSplatterPrefab(DiskCardGame.AbilityInfo,System.Boolean)
+  name: AddInkSplatterPrefab(AbilityInfo, bool)
+  href: api/InscryptionAPI.RuleBook.RuleBookManager.html#InscryptionAPI_RuleBook_RuleBookManager_AddInkSplatterPrefab_DiskCardGame_AbilityInfo_System_Boolean_
+  commentId: M:InscryptionAPI.RuleBook.RuleBookManager.AddInkSplatterPrefab(DiskCardGame.AbilityInfo,System.Boolean)
+  name.vb: AddInkSplatterPrefab(AbilityInfo, Boolean)
+  fullName: InscryptionAPI.RuleBook.RuleBookManager.AddInkSplatterPrefab(DiskCardGame.AbilityInfo, bool)
+  fullName.vb: InscryptionAPI.RuleBook.RuleBookManager.AddInkSplatterPrefab(DiskCardGame.AbilityInfo, Boolean)
+  nameWithType: RuleBookManager.AddInkSplatterPrefab(AbilityInfo, bool)
+  nameWithType.vb: RuleBookManager.AddInkSplatterPrefab(AbilityInfo, Boolean)
+- uid: InscryptionAPI.RuleBook.RuleBookManager.AddInkSplatterPrefab(DiskCardGame.BoonData,System.Boolean)
+  name: AddInkSplatterPrefab(BoonData, bool)
+  href: api/InscryptionAPI.RuleBook.RuleBookManager.html#InscryptionAPI_RuleBook_RuleBookManager_AddInkSplatterPrefab_DiskCardGame_BoonData_System_Boolean_
+  commentId: M:InscryptionAPI.RuleBook.RuleBookManager.AddInkSplatterPrefab(DiskCardGame.BoonData,System.Boolean)
+  name.vb: AddInkSplatterPrefab(BoonData, Boolean)
+  fullName: InscryptionAPI.RuleBook.RuleBookManager.AddInkSplatterPrefab(DiskCardGame.BoonData, bool)
+  fullName.vb: InscryptionAPI.RuleBook.RuleBookManager.AddInkSplatterPrefab(DiskCardGame.BoonData, Boolean)
+  nameWithType: RuleBookManager.AddInkSplatterPrefab(BoonData, bool)
+  nameWithType.vb: RuleBookManager.AddInkSplatterPrefab(BoonData, Boolean)
+- uid: InscryptionAPI.RuleBook.RuleBookManager.AddInkSplatterPrefab(DiskCardGame.BoonData.Type,System.Boolean)
+  name: AddInkSplatterPrefab(Type, bool)
+  href: api/InscryptionAPI.RuleBook.RuleBookManager.html#InscryptionAPI_RuleBook_RuleBookManager_AddInkSplatterPrefab_DiskCardGame_BoonData_Type_System_Boolean_
+  commentId: M:InscryptionAPI.RuleBook.RuleBookManager.AddInkSplatterPrefab(DiskCardGame.BoonData.Type,System.Boolean)
+  name.vb: AddInkSplatterPrefab(Type, Boolean)
+  fullName: InscryptionAPI.RuleBook.RuleBookManager.AddInkSplatterPrefab(DiskCardGame.BoonData.Type, bool)
+  fullName.vb: InscryptionAPI.RuleBook.RuleBookManager.AddInkSplatterPrefab(DiskCardGame.BoonData.Type, Boolean)
+  nameWithType: RuleBookManager.AddInkSplatterPrefab(BoonData.Type, bool)
+  nameWithType.vb: RuleBookManager.AddInkSplatterPrefab(BoonData.Type, Boolean)
+- uid: InscryptionAPI.RuleBook.RuleBookManager.AddInkSplatterPrefab(DiskCardGame.ConsumableItemData,System.Boolean)
+  name: AddInkSplatterPrefab(ConsumableItemData, bool)
+  href: api/InscryptionAPI.RuleBook.RuleBookManager.html#InscryptionAPI_RuleBook_RuleBookManager_AddInkSplatterPrefab_DiskCardGame_ConsumableItemData_System_Boolean_
+  commentId: M:InscryptionAPI.RuleBook.RuleBookManager.AddInkSplatterPrefab(DiskCardGame.ConsumableItemData,System.Boolean)
+  name.vb: AddInkSplatterPrefab(ConsumableItemData, Boolean)
+  fullName: InscryptionAPI.RuleBook.RuleBookManager.AddInkSplatterPrefab(DiskCardGame.ConsumableItemData, bool)
+  fullName.vb: InscryptionAPI.RuleBook.RuleBookManager.AddInkSplatterPrefab(DiskCardGame.ConsumableItemData, Boolean)
+  nameWithType: RuleBookManager.AddInkSplatterPrefab(ConsumableItemData, bool)
+  nameWithType.vb: RuleBookManager.AddInkSplatterPrefab(ConsumableItemData, Boolean)
+- uid: InscryptionAPI.RuleBook.RuleBookManager.AddInkSplatterPrefab(DiskCardGame.RuleBookPageInfo,System.Boolean)
+  name: AddInkSplatterPrefab(RuleBookPageInfo, bool)
+  href: api/InscryptionAPI.RuleBook.RuleBookManager.html#InscryptionAPI_RuleBook_RuleBookManager_AddInkSplatterPrefab_DiskCardGame_RuleBookPageInfo_System_Boolean_
+  commentId: M:InscryptionAPI.RuleBook.RuleBookManager.AddInkSplatterPrefab(DiskCardGame.RuleBookPageInfo,System.Boolean)
+  name.vb: AddInkSplatterPrefab(RuleBookPageInfo, Boolean)
+  fullName: InscryptionAPI.RuleBook.RuleBookManager.AddInkSplatterPrefab(DiskCardGame.RuleBookPageInfo, bool)
+  fullName.vb: InscryptionAPI.RuleBook.RuleBookManager.AddInkSplatterPrefab(DiskCardGame.RuleBookPageInfo, Boolean)
+  nameWithType: RuleBookManager.AddInkSplatterPrefab(RuleBookPageInfo, bool)
+  nameWithType.vb: RuleBookManager.AddInkSplatterPrefab(RuleBookPageInfo, Boolean)
+- uid: InscryptionAPI.RuleBook.RuleBookManager.AddInkSplatterPrefab(DiskCardGame.StatIconInfo,System.Boolean)
+  name: AddInkSplatterPrefab(StatIconInfo, bool)
+  href: api/InscryptionAPI.RuleBook.RuleBookManager.html#InscryptionAPI_RuleBook_RuleBookManager_AddInkSplatterPrefab_DiskCardGame_StatIconInfo_System_Boolean_
+  commentId: M:InscryptionAPI.RuleBook.RuleBookManager.AddInkSplatterPrefab(DiskCardGame.StatIconInfo,System.Boolean)
+  name.vb: AddInkSplatterPrefab(StatIconInfo, Boolean)
+  fullName: InscryptionAPI.RuleBook.RuleBookManager.AddInkSplatterPrefab(DiskCardGame.StatIconInfo, bool)
+  fullName.vb: InscryptionAPI.RuleBook.RuleBookManager.AddInkSplatterPrefab(DiskCardGame.StatIconInfo, Boolean)
+  nameWithType: RuleBookManager.AddInkSplatterPrefab(StatIconInfo, bool)
+  nameWithType.vb: RuleBookManager.AddInkSplatterPrefab(StatIconInfo, Boolean)
+- uid: InscryptionAPI.RuleBook.RuleBookManager.AddInkSplatterPrefab(InscryptionAPI.Boons.BoonManager.FullBoon,System.Boolean)
+  name: AddInkSplatterPrefab(FullBoon, bool)
+  href: api/InscryptionAPI.RuleBook.RuleBookManager.html#InscryptionAPI_RuleBook_RuleBookManager_AddInkSplatterPrefab_InscryptionAPI_Boons_BoonManager_FullBoon_System_Boolean_
+  commentId: M:InscryptionAPI.RuleBook.RuleBookManager.AddInkSplatterPrefab(InscryptionAPI.Boons.BoonManager.FullBoon,System.Boolean)
+  name.vb: AddInkSplatterPrefab(FullBoon, Boolean)
+  fullName: InscryptionAPI.RuleBook.RuleBookManager.AddInkSplatterPrefab(InscryptionAPI.Boons.BoonManager.FullBoon, bool)
+  fullName.vb: InscryptionAPI.RuleBook.RuleBookManager.AddInkSplatterPrefab(InscryptionAPI.Boons.BoonManager.FullBoon, Boolean)
+  nameWithType: RuleBookManager.AddInkSplatterPrefab(BoonManager.FullBoon, bool)
+  nameWithType.vb: RuleBookManager.AddInkSplatterPrefab(BoonManager.FullBoon, Boolean)
+- uid: InscryptionAPI.RuleBook.RuleBookManager.AddInkSplatterPrefab(InscryptionAPI.Card.AbilityManager.FullAbility,System.Boolean)
+  name: AddInkSplatterPrefab(FullAbility, bool)
+  href: api/InscryptionAPI.RuleBook.RuleBookManager.html#InscryptionAPI_RuleBook_RuleBookManager_AddInkSplatterPrefab_InscryptionAPI_Card_AbilityManager_FullAbility_System_Boolean_
+  commentId: M:InscryptionAPI.RuleBook.RuleBookManager.AddInkSplatterPrefab(InscryptionAPI.Card.AbilityManager.FullAbility,System.Boolean)
+  name.vb: AddInkSplatterPrefab(FullAbility, Boolean)
+  fullName: InscryptionAPI.RuleBook.RuleBookManager.AddInkSplatterPrefab(InscryptionAPI.Card.AbilityManager.FullAbility, bool)
+  fullName.vb: InscryptionAPI.RuleBook.RuleBookManager.AddInkSplatterPrefab(InscryptionAPI.Card.AbilityManager.FullAbility, Boolean)
+  nameWithType: RuleBookManager.AddInkSplatterPrefab(AbilityManager.FullAbility, bool)
+  nameWithType.vb: RuleBookManager.AddInkSplatterPrefab(AbilityManager.FullAbility, Boolean)
+- uid: InscryptionAPI.RuleBook.RuleBookManager.AddInkSplatterPrefab(InscryptionAPI.Card.StatIconManager.FullStatIcon,System.Boolean)
+  name: AddInkSplatterPrefab(FullStatIcon, bool)
+  href: api/InscryptionAPI.RuleBook.RuleBookManager.html#InscryptionAPI_RuleBook_RuleBookManager_AddInkSplatterPrefab_InscryptionAPI_Card_StatIconManager_FullStatIcon_System_Boolean_
+  commentId: M:InscryptionAPI.RuleBook.RuleBookManager.AddInkSplatterPrefab(InscryptionAPI.Card.StatIconManager.FullStatIcon,System.Boolean)
+  name.vb: AddInkSplatterPrefab(FullStatIcon, Boolean)
+  fullName: InscryptionAPI.RuleBook.RuleBookManager.AddInkSplatterPrefab(InscryptionAPI.Card.StatIconManager.FullStatIcon, bool)
+  fullName.vb: InscryptionAPI.RuleBook.RuleBookManager.AddInkSplatterPrefab(InscryptionAPI.Card.StatIconManager.FullStatIcon, Boolean)
+  nameWithType: RuleBookManager.AddInkSplatterPrefab(StatIconManager.FullStatIcon, bool)
+  nameWithType.vb: RuleBookManager.AddInkSplatterPrefab(StatIconManager.FullStatIcon, Boolean)
+- uid: InscryptionAPI.RuleBook.RuleBookManager.AddInkSplatterPrefab(InscryptionAPI.Items.ConsumableItemManager.FullConsumableItemData,System.Boolean)
+  name: AddInkSplatterPrefab(FullConsumableItemData, bool)
+  href: api/InscryptionAPI.RuleBook.RuleBookManager.html#InscryptionAPI_RuleBook_RuleBookManager_AddInkSplatterPrefab_InscryptionAPI_Items_ConsumableItemManager_FullConsumableItemData_System_Boolean_
+  commentId: M:InscryptionAPI.RuleBook.RuleBookManager.AddInkSplatterPrefab(InscryptionAPI.Items.ConsumableItemManager.FullConsumableItemData,System.Boolean)
+  name.vb: AddInkSplatterPrefab(FullConsumableItemData, Boolean)
+  fullName: InscryptionAPI.RuleBook.RuleBookManager.AddInkSplatterPrefab(InscryptionAPI.Items.ConsumableItemManager.FullConsumableItemData, bool)
+  fullName.vb: InscryptionAPI.RuleBook.RuleBookManager.AddInkSplatterPrefab(InscryptionAPI.Items.ConsumableItemManager.FullConsumableItemData, Boolean)
+  nameWithType: RuleBookManager.AddInkSplatterPrefab(ConsumableItemManager.FullConsumableItemData, bool)
+  nameWithType.vb: RuleBookManager.AddInkSplatterPrefab(ConsumableItemManager.FullConsumableItemData, Boolean)
+- uid: InscryptionAPI.RuleBook.RuleBookManager.AddInkSplatterPrefab(InscryptionAPI.RuleBook.RuleBookManager.FullRuleBookRangeInfo,System.String,System.Boolean)
+  name: AddInkSplatterPrefab(FullRuleBookRangeInfo, string, bool)
+  href: api/InscryptionAPI.RuleBook.RuleBookManager.html#InscryptionAPI_RuleBook_RuleBookManager_AddInkSplatterPrefab_InscryptionAPI_RuleBook_RuleBookManager_FullRuleBookRangeInfo_System_String_System_Boolean_
+  commentId: M:InscryptionAPI.RuleBook.RuleBookManager.AddInkSplatterPrefab(InscryptionAPI.RuleBook.RuleBookManager.FullRuleBookRangeInfo,System.String,System.Boolean)
+  name.vb: AddInkSplatterPrefab(FullRuleBookRangeInfo, String, Boolean)
+  fullName: InscryptionAPI.RuleBook.RuleBookManager.AddInkSplatterPrefab(InscryptionAPI.RuleBook.RuleBookManager.FullRuleBookRangeInfo, string, bool)
+  fullName.vb: InscryptionAPI.RuleBook.RuleBookManager.AddInkSplatterPrefab(InscryptionAPI.RuleBook.RuleBookManager.FullRuleBookRangeInfo, String, Boolean)
+  nameWithType: RuleBookManager.AddInkSplatterPrefab(RuleBookManager.FullRuleBookRangeInfo, string, bool)
+  nameWithType.vb: RuleBookManager.AddInkSplatterPrefab(RuleBookManager.FullRuleBookRangeInfo, String, Boolean)
+- uid: InscryptionAPI.RuleBook.RuleBookManager.AddInkSplatterPrefab(InscryptionAPI.Slots.SlotModificationManager.Info,System.Boolean)
+  name: AddInkSplatterPrefab(Info, bool)
+  href: api/InscryptionAPI.RuleBook.RuleBookManager.html#InscryptionAPI_RuleBook_RuleBookManager_AddInkSplatterPrefab_InscryptionAPI_Slots_SlotModificationManager_Info_System_Boolean_
+  commentId: M:InscryptionAPI.RuleBook.RuleBookManager.AddInkSplatterPrefab(InscryptionAPI.Slots.SlotModificationManager.Info,System.Boolean)
+  name.vb: AddInkSplatterPrefab(Info, Boolean)
+  fullName: InscryptionAPI.RuleBook.RuleBookManager.AddInkSplatterPrefab(InscryptionAPI.Slots.SlotModificationManager.Info, bool)
+  fullName.vb: InscryptionAPI.RuleBook.RuleBookManager.AddInkSplatterPrefab(InscryptionAPI.Slots.SlotModificationManager.Info, Boolean)
+  nameWithType: RuleBookManager.AddInkSplatterPrefab(SlotModificationManager.Info, bool)
+  nameWithType.vb: RuleBookManager.AddInkSplatterPrefab(SlotModificationManager.Info, Boolean)
+- uid: InscryptionAPI.RuleBook.RuleBookManager.AddInkSplatterPrefab(InscryptionAPI.Slots.SlotModificationManager.ModificationType,System.Boolean)
+  name: AddInkSplatterPrefab(ModificationType, bool)
+  href: api/InscryptionAPI.RuleBook.RuleBookManager.html#InscryptionAPI_RuleBook_RuleBookManager_AddInkSplatterPrefab_InscryptionAPI_Slots_SlotModificationManager_ModificationType_System_Boolean_
+  commentId: M:InscryptionAPI.RuleBook.RuleBookManager.AddInkSplatterPrefab(InscryptionAPI.Slots.SlotModificationManager.ModificationType,System.Boolean)
+  name.vb: AddInkSplatterPrefab(ModificationType, Boolean)
+  fullName: InscryptionAPI.RuleBook.RuleBookManager.AddInkSplatterPrefab(InscryptionAPI.Slots.SlotModificationManager.ModificationType, bool)
+  fullName.vb: InscryptionAPI.RuleBook.RuleBookManager.AddInkSplatterPrefab(InscryptionAPI.Slots.SlotModificationManager.ModificationType, Boolean)
+  nameWithType: RuleBookManager.AddInkSplatterPrefab(SlotModificationManager.ModificationType, bool)
+  nameWithType.vb: RuleBookManager.AddInkSplatterPrefab(SlotModificationManager.ModificationType, Boolean)
+- uid: InscryptionAPI.RuleBook.RuleBookManager.AddInkSplatterPrefab*
+  name: AddInkSplatterPrefab
+  href: api/InscryptionAPI.RuleBook.RuleBookManager.html#InscryptionAPI_RuleBook_RuleBookManager_AddInkSplatterPrefab_
+  commentId: Overload:InscryptionAPI.RuleBook.RuleBookManager.AddInkSplatterPrefab
+  isSpec: "True"
+  fullName: InscryptionAPI.RuleBook.RuleBookManager.AddInkSplatterPrefab
+  nameWithType: RuleBookManager.AddInkSplatterPrefab
+- uid: InscryptionAPI.RuleBook.RuleBookManager.AddInkSplatterToAbilityPage(DiskCardGame.Ability,System.Boolean)
+  name: AddInkSplatterToAbilityPage(Ability, bool)
+  href: api/InscryptionAPI.RuleBook.RuleBookManager.html#InscryptionAPI_RuleBook_RuleBookManager_AddInkSplatterToAbilityPage_DiskCardGame_Ability_System_Boolean_
+  commentId: M:InscryptionAPI.RuleBook.RuleBookManager.AddInkSplatterToAbilityPage(DiskCardGame.Ability,System.Boolean)
+  name.vb: AddInkSplatterToAbilityPage(Ability, Boolean)
+  fullName: InscryptionAPI.RuleBook.RuleBookManager.AddInkSplatterToAbilityPage(DiskCardGame.Ability, bool)
+  fullName.vb: InscryptionAPI.RuleBook.RuleBookManager.AddInkSplatterToAbilityPage(DiskCardGame.Ability, Boolean)
+  nameWithType: RuleBookManager.AddInkSplatterToAbilityPage(Ability, bool)
+  nameWithType.vb: RuleBookManager.AddInkSplatterToAbilityPage(Ability, Boolean)
+- uid: InscryptionAPI.RuleBook.RuleBookManager.AddInkSplatterToAbilityPage*
+  name: AddInkSplatterToAbilityPage
+  href: api/InscryptionAPI.RuleBook.RuleBookManager.html#InscryptionAPI_RuleBook_RuleBookManager_AddInkSplatterToAbilityPage_
+  commentId: Overload:InscryptionAPI.RuleBook.RuleBookManager.AddInkSplatterToAbilityPage
+  isSpec: "True"
+  fullName: InscryptionAPI.RuleBook.RuleBookManager.AddInkSplatterToAbilityPage
+  nameWithType: RuleBookManager.AddInkSplatterToAbilityPage
+- uid: InscryptionAPI.RuleBook.RuleBookManager.AddInkSplatterToBoonPage(DiskCardGame.BoonData.Type,System.Boolean)
+  name: AddInkSplatterToBoonPage(Type, bool)
+  href: api/InscryptionAPI.RuleBook.RuleBookManager.html#InscryptionAPI_RuleBook_RuleBookManager_AddInkSplatterToBoonPage_DiskCardGame_BoonData_Type_System_Boolean_
+  commentId: M:InscryptionAPI.RuleBook.RuleBookManager.AddInkSplatterToBoonPage(DiskCardGame.BoonData.Type,System.Boolean)
+  name.vb: AddInkSplatterToBoonPage(Type, Boolean)
+  fullName: InscryptionAPI.RuleBook.RuleBookManager.AddInkSplatterToBoonPage(DiskCardGame.BoonData.Type, bool)
+  fullName.vb: InscryptionAPI.RuleBook.RuleBookManager.AddInkSplatterToBoonPage(DiskCardGame.BoonData.Type, Boolean)
+  nameWithType: RuleBookManager.AddInkSplatterToBoonPage(BoonData.Type, bool)
+  nameWithType.vb: RuleBookManager.AddInkSplatterToBoonPage(BoonData.Type, Boolean)
+- uid: InscryptionAPI.RuleBook.RuleBookManager.AddInkSplatterToBoonPage*
+  name: AddInkSplatterToBoonPage
+  href: api/InscryptionAPI.RuleBook.RuleBookManager.html#InscryptionAPI_RuleBook_RuleBookManager_AddInkSplatterToBoonPage_
+  commentId: Overload:InscryptionAPI.RuleBook.RuleBookManager.AddInkSplatterToBoonPage
+  isSpec: "True"
+  fullName: InscryptionAPI.RuleBook.RuleBookManager.AddInkSplatterToBoonPage
+  nameWithType: RuleBookManager.AddInkSplatterToBoonPage
+- uid: InscryptionAPI.RuleBook.RuleBookManager.AddInkSplatterToCustomPage(System.String,System.Boolean)
+  name: AddInkSplatterToCustomPage(string, bool)
+  href: api/InscryptionAPI.RuleBook.RuleBookManager.html#InscryptionAPI_RuleBook_RuleBookManager_AddInkSplatterToCustomPage_System_String_System_Boolean_
+  commentId: M:InscryptionAPI.RuleBook.RuleBookManager.AddInkSplatterToCustomPage(System.String,System.Boolean)
+  name.vb: AddInkSplatterToCustomPage(String, Boolean)
+  fullName: InscryptionAPI.RuleBook.RuleBookManager.AddInkSplatterToCustomPage(string, bool)
+  fullName.vb: InscryptionAPI.RuleBook.RuleBookManager.AddInkSplatterToCustomPage(String, Boolean)
+  nameWithType: RuleBookManager.AddInkSplatterToCustomPage(string, bool)
+  nameWithType.vb: RuleBookManager.AddInkSplatterToCustomPage(String, Boolean)
+- uid: InscryptionAPI.RuleBook.RuleBookManager.AddInkSplatterToCustomPage*
+  name: AddInkSplatterToCustomPage
+  href: api/InscryptionAPI.RuleBook.RuleBookManager.html#InscryptionAPI_RuleBook_RuleBookManager_AddInkSplatterToCustomPage_
+  commentId: Overload:InscryptionAPI.RuleBook.RuleBookManager.AddInkSplatterToCustomPage
+  isSpec: "True"
+  fullName: InscryptionAPI.RuleBook.RuleBookManager.AddInkSplatterToCustomPage
+  nameWithType: RuleBookManager.AddInkSplatterToCustomPage
+- uid: InscryptionAPI.RuleBook.RuleBookManager.AddInkSplatterToItemPage(System.String,System.Boolean)
+  name: AddInkSplatterToItemPage(string, bool)
+  href: api/InscryptionAPI.RuleBook.RuleBookManager.html#InscryptionAPI_RuleBook_RuleBookManager_AddInkSplatterToItemPage_System_String_System_Boolean_
+  commentId: M:InscryptionAPI.RuleBook.RuleBookManager.AddInkSplatterToItemPage(System.String,System.Boolean)
+  name.vb: AddInkSplatterToItemPage(String, Boolean)
+  fullName: InscryptionAPI.RuleBook.RuleBookManager.AddInkSplatterToItemPage(string, bool)
+  fullName.vb: InscryptionAPI.RuleBook.RuleBookManager.AddInkSplatterToItemPage(String, Boolean)
+  nameWithType: RuleBookManager.AddInkSplatterToItemPage(string, bool)
+  nameWithType.vb: RuleBookManager.AddInkSplatterToItemPage(String, Boolean)
+- uid: InscryptionAPI.RuleBook.RuleBookManager.AddInkSplatterToItemPage*
+  name: AddInkSplatterToItemPage
+  href: api/InscryptionAPI.RuleBook.RuleBookManager.html#InscryptionAPI_RuleBook_RuleBookManager_AddInkSplatterToItemPage_
+  commentId: Overload:InscryptionAPI.RuleBook.RuleBookManager.AddInkSplatterToItemPage
+  isSpec: "True"
+  fullName: InscryptionAPI.RuleBook.RuleBookManager.AddInkSplatterToItemPage
+  nameWithType: RuleBookManager.AddInkSplatterToItemPage
+- uid: InscryptionAPI.RuleBook.RuleBookManager.AddInkSplatterToSlotModificationPage(InscryptionAPI.Slots.SlotModificationManager.Info,System.Boolean)
+  name: AddInkSplatterToSlotModificationPage(Info, bool)
+  href: api/InscryptionAPI.RuleBook.RuleBookManager.html#InscryptionAPI_RuleBook_RuleBookManager_AddInkSplatterToSlotModificationPage_InscryptionAPI_Slots_SlotModificationManager_Info_System_Boolean_
+  commentId: M:InscryptionAPI.RuleBook.RuleBookManager.AddInkSplatterToSlotModificationPage(InscryptionAPI.Slots.SlotModificationManager.Info,System.Boolean)
+  name.vb: AddInkSplatterToSlotModificationPage(Info, Boolean)
+  fullName: InscryptionAPI.RuleBook.RuleBookManager.AddInkSplatterToSlotModificationPage(InscryptionAPI.Slots.SlotModificationManager.Info, bool)
+  fullName.vb: InscryptionAPI.RuleBook.RuleBookManager.AddInkSplatterToSlotModificationPage(InscryptionAPI.Slots.SlotModificationManager.Info, Boolean)
+  nameWithType: RuleBookManager.AddInkSplatterToSlotModificationPage(SlotModificationManager.Info, bool)
+  nameWithType.vb: RuleBookManager.AddInkSplatterToSlotModificationPage(SlotModificationManager.Info, Boolean)
+- uid: InscryptionAPI.RuleBook.RuleBookManager.AddInkSplatterToSlotModificationPage(InscryptionAPI.Slots.SlotModificationManager.ModificationType,System.Boolean)
+  name: AddInkSplatterToSlotModificationPage(ModificationType, bool)
+  href: api/InscryptionAPI.RuleBook.RuleBookManager.html#InscryptionAPI_RuleBook_RuleBookManager_AddInkSplatterToSlotModificationPage_InscryptionAPI_Slots_SlotModificationManager_ModificationType_System_Boolean_
+  commentId: M:InscryptionAPI.RuleBook.RuleBookManager.AddInkSplatterToSlotModificationPage(InscryptionAPI.Slots.SlotModificationManager.ModificationType,System.Boolean)
+  name.vb: AddInkSplatterToSlotModificationPage(ModificationType, Boolean)
+  fullName: InscryptionAPI.RuleBook.RuleBookManager.AddInkSplatterToSlotModificationPage(InscryptionAPI.Slots.SlotModificationManager.ModificationType, bool)
+  fullName.vb: InscryptionAPI.RuleBook.RuleBookManager.AddInkSplatterToSlotModificationPage(InscryptionAPI.Slots.SlotModificationManager.ModificationType, Boolean)
+  nameWithType: RuleBookManager.AddInkSplatterToSlotModificationPage(SlotModificationManager.ModificationType, bool)
+  nameWithType.vb: RuleBookManager.AddInkSplatterToSlotModificationPage(SlotModificationManager.ModificationType, Boolean)
+- uid: InscryptionAPI.RuleBook.RuleBookManager.AddInkSplatterToSlotModificationPage*
+  name: AddInkSplatterToSlotModificationPage
+  href: api/InscryptionAPI.RuleBook.RuleBookManager.html#InscryptionAPI_RuleBook_RuleBookManager_AddInkSplatterToSlotModificationPage_
+  commentId: Overload:InscryptionAPI.RuleBook.RuleBookManager.AddInkSplatterToSlotModificationPage
+  isSpec: "True"
+  fullName: InscryptionAPI.RuleBook.RuleBookManager.AddInkSplatterToSlotModificationPage
+  nameWithType: RuleBookManager.AddInkSplatterToSlotModificationPage
+- uid: InscryptionAPI.RuleBook.RuleBookManager.AddInkSplatterToStatIconPage(DiskCardGame.SpecialStatIcon,System.Boolean)
+  name: AddInkSplatterToStatIconPage(SpecialStatIcon, bool)
+  href: api/InscryptionAPI.RuleBook.RuleBookManager.html#InscryptionAPI_RuleBook_RuleBookManager_AddInkSplatterToStatIconPage_DiskCardGame_SpecialStatIcon_System_Boolean_
+  commentId: M:InscryptionAPI.RuleBook.RuleBookManager.AddInkSplatterToStatIconPage(DiskCardGame.SpecialStatIcon,System.Boolean)
+  name.vb: AddInkSplatterToStatIconPage(SpecialStatIcon, Boolean)
+  fullName: InscryptionAPI.RuleBook.RuleBookManager.AddInkSplatterToStatIconPage(DiskCardGame.SpecialStatIcon, bool)
+  fullName.vb: InscryptionAPI.RuleBook.RuleBookManager.AddInkSplatterToStatIconPage(DiskCardGame.SpecialStatIcon, Boolean)
+  nameWithType: RuleBookManager.AddInkSplatterToStatIconPage(SpecialStatIcon, bool)
+  nameWithType.vb: RuleBookManager.AddInkSplatterToStatIconPage(SpecialStatIcon, Boolean)
+- uid: InscryptionAPI.RuleBook.RuleBookManager.AddInkSplatterToStatIconPage*
+  name: AddInkSplatterToStatIconPage
+  href: api/InscryptionAPI.RuleBook.RuleBookManager.html#InscryptionAPI_RuleBook_RuleBookManager_AddInkSplatterToStatIconPage_
+  commentId: Overload:InscryptionAPI.RuleBook.RuleBookManager.AddInkSplatterToStatIconPage
+  isSpec: "True"
+  fullName: InscryptionAPI.RuleBook.RuleBookManager.AddInkSplatterToStatIconPage
+  nameWithType: RuleBookManager.AddInkSplatterToStatIconPage
+- uid: InscryptionAPI.RuleBook.RuleBookManager.AddToAbilityPage(InscryptionAPI.RuleBook.RuleBookManager.FullAdditivePrefabInfo,DiskCardGame.Ability)
+  name: AddToAbilityPage(FullAdditivePrefabInfo, Ability)
+  href: api/InscryptionAPI.RuleBook.RuleBookManager.html#InscryptionAPI_RuleBook_RuleBookManager_AddToAbilityPage_InscryptionAPI_RuleBook_RuleBookManager_FullAdditivePrefabInfo_DiskCardGame_Ability_
+  commentId: M:InscryptionAPI.RuleBook.RuleBookManager.AddToAbilityPage(InscryptionAPI.RuleBook.RuleBookManager.FullAdditivePrefabInfo,DiskCardGame.Ability)
+  fullName: InscryptionAPI.RuleBook.RuleBookManager.AddToAbilityPage(InscryptionAPI.RuleBook.RuleBookManager.FullAdditivePrefabInfo, DiskCardGame.Ability)
+  nameWithType: RuleBookManager.AddToAbilityPage(RuleBookManager.FullAdditivePrefabInfo, Ability)
+- uid: InscryptionAPI.RuleBook.RuleBookManager.AddToAbilityPage*
+  name: AddToAbilityPage
+  href: api/InscryptionAPI.RuleBook.RuleBookManager.html#InscryptionAPI_RuleBook_RuleBookManager_AddToAbilityPage_
+  commentId: Overload:InscryptionAPI.RuleBook.RuleBookManager.AddToAbilityPage
+  isSpec: "True"
+  fullName: InscryptionAPI.RuleBook.RuleBookManager.AddToAbilityPage
+  nameWithType: RuleBookManager.AddToAbilityPage
+- uid: InscryptionAPI.RuleBook.RuleBookManager.AddToBoonPage(InscryptionAPI.RuleBook.RuleBookManager.FullAdditivePrefabInfo,DiskCardGame.BoonData.Type)
+  name: AddToBoonPage(FullAdditivePrefabInfo, Type)
+  href: api/InscryptionAPI.RuleBook.RuleBookManager.html#InscryptionAPI_RuleBook_RuleBookManager_AddToBoonPage_InscryptionAPI_RuleBook_RuleBookManager_FullAdditivePrefabInfo_DiskCardGame_BoonData_Type_
+  commentId: M:InscryptionAPI.RuleBook.RuleBookManager.AddToBoonPage(InscryptionAPI.RuleBook.RuleBookManager.FullAdditivePrefabInfo,DiskCardGame.BoonData.Type)
+  fullName: InscryptionAPI.RuleBook.RuleBookManager.AddToBoonPage(InscryptionAPI.RuleBook.RuleBookManager.FullAdditivePrefabInfo, DiskCardGame.BoonData.Type)
+  nameWithType: RuleBookManager.AddToBoonPage(RuleBookManager.FullAdditivePrefabInfo, BoonData.Type)
+- uid: InscryptionAPI.RuleBook.RuleBookManager.AddToBoonPage*
+  name: AddToBoonPage
+  href: api/InscryptionAPI.RuleBook.RuleBookManager.html#InscryptionAPI_RuleBook_RuleBookManager_AddToBoonPage_
+  commentId: Overload:InscryptionAPI.RuleBook.RuleBookManager.AddToBoonPage
+  isSpec: "True"
+  fullName: InscryptionAPI.RuleBook.RuleBookManager.AddToBoonPage
+  nameWithType: RuleBookManager.AddToBoonPage
+- uid: InscryptionAPI.RuleBook.RuleBookManager.AddToPage(InscryptionAPI.RuleBook.RuleBookManager.FullAdditivePrefabInfo,System.String)
+  name: AddToPage(FullAdditivePrefabInfo, string)
+  href: api/InscryptionAPI.RuleBook.RuleBookManager.html#InscryptionAPI_RuleBook_RuleBookManager_AddToPage_InscryptionAPI_RuleBook_RuleBookManager_FullAdditivePrefabInfo_System_String_
+  commentId: M:InscryptionAPI.RuleBook.RuleBookManager.AddToPage(InscryptionAPI.RuleBook.RuleBookManager.FullAdditivePrefabInfo,System.String)
+  name.vb: AddToPage(FullAdditivePrefabInfo, String)
+  fullName: InscryptionAPI.RuleBook.RuleBookManager.AddToPage(InscryptionAPI.RuleBook.RuleBookManager.FullAdditivePrefabInfo, string)
+  fullName.vb: InscryptionAPI.RuleBook.RuleBookManager.AddToPage(InscryptionAPI.RuleBook.RuleBookManager.FullAdditivePrefabInfo, String)
+  nameWithType: RuleBookManager.AddToPage(RuleBookManager.FullAdditivePrefabInfo, string)
+  nameWithType.vb: RuleBookManager.AddToPage(RuleBookManager.FullAdditivePrefabInfo, String)
+- uid: InscryptionAPI.RuleBook.RuleBookManager.AddToPage*
+  name: AddToPage
+  href: api/InscryptionAPI.RuleBook.RuleBookManager.html#InscryptionAPI_RuleBook_RuleBookManager_AddToPage_
+  commentId: Overload:InscryptionAPI.RuleBook.RuleBookManager.AddToPage
+  isSpec: "True"
+  fullName: InscryptionAPI.RuleBook.RuleBookManager.AddToPage
+  nameWithType: RuleBookManager.AddToPage
+- uid: InscryptionAPI.RuleBook.RuleBookManager.AddToSlotModificationPage(InscryptionAPI.RuleBook.RuleBookManager.FullAdditivePrefabInfo,InscryptionAPI.Slots.SlotModificationManager.ModificationType)
+  name: AddToSlotModificationPage(FullAdditivePrefabInfo, ModificationType)
+  href: api/InscryptionAPI.RuleBook.RuleBookManager.html#InscryptionAPI_RuleBook_RuleBookManager_AddToSlotModificationPage_InscryptionAPI_RuleBook_RuleBookManager_FullAdditivePrefabInfo_InscryptionAPI_Slots_SlotModificationManager_ModificationType_
+  commentId: M:InscryptionAPI.RuleBook.RuleBookManager.AddToSlotModificationPage(InscryptionAPI.RuleBook.RuleBookManager.FullAdditivePrefabInfo,InscryptionAPI.Slots.SlotModificationManager.ModificationType)
+  fullName: InscryptionAPI.RuleBook.RuleBookManager.AddToSlotModificationPage(InscryptionAPI.RuleBook.RuleBookManager.FullAdditivePrefabInfo, InscryptionAPI.Slots.SlotModificationManager.ModificationType)
+  nameWithType: RuleBookManager.AddToSlotModificationPage(RuleBookManager.FullAdditivePrefabInfo, SlotModificationManager.ModificationType)
+- uid: InscryptionAPI.RuleBook.RuleBookManager.AddToSlotModificationPage*
+  name: AddToSlotModificationPage
+  href: api/InscryptionAPI.RuleBook.RuleBookManager.html#InscryptionAPI_RuleBook_RuleBookManager_AddToSlotModificationPage_
+  commentId: Overload:InscryptionAPI.RuleBook.RuleBookManager.AddToSlotModificationPage
+  isSpec: "True"
+  fullName: InscryptionAPI.RuleBook.RuleBookManager.AddToSlotModificationPage
+  nameWithType: RuleBookManager.AddToSlotModificationPage
+- uid: InscryptionAPI.RuleBook.RuleBookManager.AddToStatIconPage(InscryptionAPI.RuleBook.RuleBookManager.FullAdditivePrefabInfo,DiskCardGame.SpecialStatIcon)
+  name: AddToStatIconPage(FullAdditivePrefabInfo, SpecialStatIcon)
+  href: api/InscryptionAPI.RuleBook.RuleBookManager.html#InscryptionAPI_RuleBook_RuleBookManager_AddToStatIconPage_InscryptionAPI_RuleBook_RuleBookManager_FullAdditivePrefabInfo_DiskCardGame_SpecialStatIcon_
+  commentId: M:InscryptionAPI.RuleBook.RuleBookManager.AddToStatIconPage(InscryptionAPI.RuleBook.RuleBookManager.FullAdditivePrefabInfo,DiskCardGame.SpecialStatIcon)
+  fullName: InscryptionAPI.RuleBook.RuleBookManager.AddToStatIconPage(InscryptionAPI.RuleBook.RuleBookManager.FullAdditivePrefabInfo, DiskCardGame.SpecialStatIcon)
+  nameWithType: RuleBookManager.AddToStatIconPage(RuleBookManager.FullAdditivePrefabInfo, SpecialStatIcon)
+- uid: InscryptionAPI.RuleBook.RuleBookManager.AddToStatIconPage*
+  name: AddToStatIconPage
+  href: api/InscryptionAPI.RuleBook.RuleBookManager.html#InscryptionAPI_RuleBook_RuleBookManager_AddToStatIconPage_
+  commentId: Overload:InscryptionAPI.RuleBook.RuleBookManager.AddToStatIconPage
+  isSpec: "True"
+  fullName: InscryptionAPI.RuleBook.RuleBookManager.AddToStatIconPage
+  nameWithType: RuleBookManager.AddToStatIconPage
 - uid: InscryptionAPI.RuleBook.RuleBookManager.AllRuleBookInfos
   name: AllRuleBookInfos
   href: api/InscryptionAPI.RuleBook.RuleBookManager.html#InscryptionAPI_RuleBook_RuleBookManager_AllRuleBookInfos
@@ -20439,12 +20936,86 @@ references:
   commentId: F:InscryptionAPI.RuleBook.RuleBookManager.ConstructedPagesWithRedirects
   fullName: InscryptionAPI.RuleBook.RuleBookManager.ConstructedPagesWithRedirects
   nameWithType: RuleBookManager.ConstructedPagesWithRedirects
+- uid: InscryptionAPI.RuleBook.RuleBookManager.CreateNewPageInfo(System.String)
+  name: CreateNewPageInfo(string)
+  href: api/InscryptionAPI.RuleBook.RuleBookManager.html#InscryptionAPI_RuleBook_RuleBookManager_CreateNewPageInfo_System_String_
+  commentId: M:InscryptionAPI.RuleBook.RuleBookManager.CreateNewPageInfo(System.String)
+  name.vb: CreateNewPageInfo(String)
+  fullName: InscryptionAPI.RuleBook.RuleBookManager.CreateNewPageInfo(string)
+  fullName.vb: InscryptionAPI.RuleBook.RuleBookManager.CreateNewPageInfo(String)
+  nameWithType: RuleBookManager.CreateNewPageInfo(string)
+  nameWithType.vb: RuleBookManager.CreateNewPageInfo(String)
+- uid: InscryptionAPI.RuleBook.RuleBookManager.CreateNewPageInfo(System.String,UnityEngine.GameObject)
+  name: CreateNewPageInfo(string, GameObject)
+  href: api/InscryptionAPI.RuleBook.RuleBookManager.html#InscryptionAPI_RuleBook_RuleBookManager_CreateNewPageInfo_System_String_UnityEngine_GameObject_
+  commentId: M:InscryptionAPI.RuleBook.RuleBookManager.CreateNewPageInfo(System.String,UnityEngine.GameObject)
+  name.vb: CreateNewPageInfo(String, GameObject)
+  fullName: InscryptionAPI.RuleBook.RuleBookManager.CreateNewPageInfo(string, UnityEngine.GameObject)
+  fullName.vb: InscryptionAPI.RuleBook.RuleBookManager.CreateNewPageInfo(String, UnityEngine.GameObject)
+  nameWithType: RuleBookManager.CreateNewPageInfo(string, GameObject)
+  nameWithType.vb: RuleBookManager.CreateNewPageInfo(String, GameObject)
+- uid: InscryptionAPI.RuleBook.RuleBookManager.CreateNewPageInfo*
+  name: CreateNewPageInfo
+  href: api/InscryptionAPI.RuleBook.RuleBookManager.html#InscryptionAPI_RuleBook_RuleBookManager_CreateNewPageInfo_
+  commentId: Overload:InscryptionAPI.RuleBook.RuleBookManager.CreateNewPageInfo
+  isSpec: "True"
+  fullName: InscryptionAPI.RuleBook.RuleBookManager.CreateNewPageInfo
+  nameWithType: RuleBookManager.CreateNewPageInfo
 - uid: InscryptionAPI.RuleBook.RuleBookManager.CustomRedirectPages
   name: CustomRedirectPages
   href: api/InscryptionAPI.RuleBook.RuleBookManager.html#InscryptionAPI_RuleBook_RuleBookManager_CustomRedirectPages
   commentId: F:InscryptionAPI.RuleBook.RuleBookManager.CustomRedirectPages
   fullName: InscryptionAPI.RuleBook.RuleBookManager.CustomRedirectPages
   nameWithType: RuleBookManager.CustomRedirectPages
+- uid: InscryptionAPI.RuleBook.RuleBookManager.FullAdditivePrefabInfo
+  name: RuleBookManager.FullAdditivePrefabInfo
+  href: api/InscryptionAPI.RuleBook.RuleBookManager.FullAdditivePrefabInfo.html
+  commentId: T:InscryptionAPI.RuleBook.RuleBookManager.FullAdditivePrefabInfo
+  fullName: InscryptionAPI.RuleBook.RuleBookManager.FullAdditivePrefabInfo
+  nameWithType: RuleBookManager.FullAdditivePrefabInfo
+- uid: InscryptionAPI.RuleBook.RuleBookManager.FullAdditivePrefabInfo.#ctor(UnityEngine.GameObject)
+  name: FullAdditivePrefabInfo(GameObject)
+  href: api/InscryptionAPI.RuleBook.RuleBookManager.FullAdditivePrefabInfo.html#InscryptionAPI_RuleBook_RuleBookManager_FullAdditivePrefabInfo__ctor_UnityEngine_GameObject_
+  commentId: M:InscryptionAPI.RuleBook.RuleBookManager.FullAdditivePrefabInfo.#ctor(UnityEngine.GameObject)
+  name.vb: New(GameObject)
+  fullName: InscryptionAPI.RuleBook.RuleBookManager.FullAdditivePrefabInfo.FullAdditivePrefabInfo(UnityEngine.GameObject)
+  fullName.vb: InscryptionAPI.RuleBook.RuleBookManager.FullAdditivePrefabInfo.New(UnityEngine.GameObject)
+  nameWithType: RuleBookManager.FullAdditivePrefabInfo.FullAdditivePrefabInfo(GameObject)
+  nameWithType.vb: RuleBookManager.FullAdditivePrefabInfo.New(GameObject)
+- uid: InscryptionAPI.RuleBook.RuleBookManager.FullAdditivePrefabInfo.#ctor*
+  name: FullAdditivePrefabInfo
+  href: api/InscryptionAPI.RuleBook.RuleBookManager.FullAdditivePrefabInfo.html#InscryptionAPI_RuleBook_RuleBookManager_FullAdditivePrefabInfo__ctor_
+  commentId: Overload:InscryptionAPI.RuleBook.RuleBookManager.FullAdditivePrefabInfo.#ctor
+  isSpec: "True"
+  name.vb: New
+  fullName: InscryptionAPI.RuleBook.RuleBookManager.FullAdditivePrefabInfo.FullAdditivePrefabInfo
+  fullName.vb: InscryptionAPI.RuleBook.RuleBookManager.FullAdditivePrefabInfo.New
+  nameWithType: RuleBookManager.FullAdditivePrefabInfo.FullAdditivePrefabInfo
+  nameWithType.vb: RuleBookManager.FullAdditivePrefabInfo.New
+- uid: InscryptionAPI.RuleBook.RuleBookManager.FullAdditivePrefabInfo.Boon
+  name: Boon
+  href: api/InscryptionAPI.RuleBook.RuleBookManager.FullAdditivePrefabInfo.html#InscryptionAPI_RuleBook_RuleBookManager_FullAdditivePrefabInfo_Boon
+  commentId: F:InscryptionAPI.RuleBook.RuleBookManager.FullAdditivePrefabInfo.Boon
+  fullName: InscryptionAPI.RuleBook.RuleBookManager.FullAdditivePrefabInfo.Boon
+  nameWithType: RuleBookManager.FullAdditivePrefabInfo.Boon
+- uid: InscryptionAPI.RuleBook.RuleBookManager.FullAdditivePrefabInfo.Info
+  name: Info
+  href: api/InscryptionAPI.RuleBook.RuleBookManager.FullAdditivePrefabInfo.html#InscryptionAPI_RuleBook_RuleBookManager_FullAdditivePrefabInfo_Info
+  commentId: F:InscryptionAPI.RuleBook.RuleBookManager.FullAdditivePrefabInfo.Info
+  fullName: InscryptionAPI.RuleBook.RuleBookManager.FullAdditivePrefabInfo.Info
+  nameWithType: RuleBookManager.FullAdditivePrefabInfo.Info
+- uid: InscryptionAPI.RuleBook.RuleBookManager.FullAdditivePrefabInfo.PageId
+  name: PageId
+  href: api/InscryptionAPI.RuleBook.RuleBookManager.FullAdditivePrefabInfo.html#InscryptionAPI_RuleBook_RuleBookManager_FullAdditivePrefabInfo_PageId
+  commentId: F:InscryptionAPI.RuleBook.RuleBookManager.FullAdditivePrefabInfo.PageId
+  fullName: InscryptionAPI.RuleBook.RuleBookManager.FullAdditivePrefabInfo.PageId
+  nameWithType: RuleBookManager.FullAdditivePrefabInfo.PageId
+- uid: InscryptionAPI.RuleBook.RuleBookManager.FullAdditivePrefabInfo.SlotModification
+  name: SlotModification
+  href: api/InscryptionAPI.RuleBook.RuleBookManager.FullAdditivePrefabInfo.html#InscryptionAPI_RuleBook_RuleBookManager_FullAdditivePrefabInfo_SlotModification
+  commentId: F:InscryptionAPI.RuleBook.RuleBookManager.FullAdditivePrefabInfo.SlotModification
+  fullName: InscryptionAPI.RuleBook.RuleBookManager.FullAdditivePrefabInfo.SlotModification
+  nameWithType: RuleBookManager.FullAdditivePrefabInfo.SlotModification
 - uid: InscryptionAPI.RuleBook.RuleBookManager.FullRuleBookRangeInfo
   name: RuleBookManager.FullRuleBookRangeInfo
   href: api/InscryptionAPI.RuleBook.RuleBookManager.FullRuleBookRangeInfo.html
@@ -20605,6 +21176,22 @@ references:
   commentId: F:InscryptionAPI.RuleBook.RuleBookManager.FullRuleBookRangeInfo.SubSectionName
   fullName: InscryptionAPI.RuleBook.RuleBookManager.FullRuleBookRangeInfo.SubSectionName
   nameWithType: RuleBookManager.FullRuleBookRangeInfo.SubSectionName
+- uid: InscryptionAPI.RuleBook.RuleBookManager.GetInkSplatterAdditivePrefab(System.Boolean)
+  name: GetInkSplatterAdditivePrefab(bool)
+  href: api/InscryptionAPI.RuleBook.RuleBookManager.html#InscryptionAPI_RuleBook_RuleBookManager_GetInkSplatterAdditivePrefab_System_Boolean_
+  commentId: M:InscryptionAPI.RuleBook.RuleBookManager.GetInkSplatterAdditivePrefab(System.Boolean)
+  name.vb: GetInkSplatterAdditivePrefab(Boolean)
+  fullName: InscryptionAPI.RuleBook.RuleBookManager.GetInkSplatterAdditivePrefab(bool)
+  fullName.vb: InscryptionAPI.RuleBook.RuleBookManager.GetInkSplatterAdditivePrefab(Boolean)
+  nameWithType: RuleBookManager.GetInkSplatterAdditivePrefab(bool)
+  nameWithType.vb: RuleBookManager.GetInkSplatterAdditivePrefab(Boolean)
+- uid: InscryptionAPI.RuleBook.RuleBookManager.GetInkSplatterAdditivePrefab*
+  name: GetInkSplatterAdditivePrefab
+  href: api/InscryptionAPI.RuleBook.RuleBookManager.html#InscryptionAPI_RuleBook_RuleBookManager_GetInkSplatterAdditivePrefab_
+  commentId: Overload:InscryptionAPI.RuleBook.RuleBookManager.GetInkSplatterAdditivePrefab
+  isSpec: "True"
+  fullName: InscryptionAPI.RuleBook.RuleBookManager.GetInkSplatterAdditivePrefab
+  nameWithType: RuleBookManager.GetInkSplatterAdditivePrefab
 - uid: InscryptionAPI.RuleBook.RuleBookManager.GetUnformattedPageId(System.String)
   name: GetUnformattedPageId(string)
   href: api/InscryptionAPI.RuleBook.RuleBookManager.html#InscryptionAPI_RuleBook_RuleBookManager_GetUnformattedPageId_System_String_
@@ -20656,6 +21243,12 @@ references:
   isSpec: "True"
   fullName: InscryptionAPI.RuleBook.RuleBookManager.ItemShouldBeAdded
   nameWithType: RuleBookManager.ItemShouldBeAdded
+- uid: InscryptionAPI.RuleBook.RuleBookManager.ModifyPageRangeInfo
+  name: ModifyPageRangeInfo
+  href: api/InscryptionAPI.RuleBook.RuleBookManager.html#InscryptionAPI_RuleBook_RuleBookManager_ModifyPageRangeInfo
+  commentId: E:InscryptionAPI.RuleBook.RuleBookManager.ModifyPageRangeInfo
+  fullName: InscryptionAPI.RuleBook.RuleBookManager.ModifyPageRangeInfo
+  nameWithType: RuleBookManager.ModifyPageRangeInfo
 - uid: InscryptionAPI.RuleBook.RuleBookManager.ModifyRuleBookInfos
   name: ModifyRuleBookInfos
   href: api/InscryptionAPI.RuleBook.RuleBookManager.html#InscryptionAPI_RuleBook_RuleBookManager_ModifyRuleBookInfos
@@ -20680,6 +21273,12 @@ references:
   fullName.vb: InscryptionAPI.RuleBook.RuleBookManager.New(String, DiskCardGame.PageRangeType, String, String, System.Func(Of System.Collections.Generic.List(Of DiskCardGame.RuleBookPageInfo), Integer), System.Func(Of DiskCardGame.PageRangeInfo, System.Collections.Generic.List(Of DiskCardGame.RuleBookPageInfo), Integer), System.Func(Of DiskCardGame.RuleBookInfo, DiskCardGame.PageRangeInfo, DiskCardGame.AbilityMetaCategory, System.Collections.Generic.List(Of DiskCardGame.RuleBookPageInfo)))
   nameWithType: RuleBookManager.New(string, PageRangeType, string, string, Func<List<RuleBookPageInfo>, int>, Func<PageRangeInfo, List<RuleBookPageInfo>, int>, Func<RuleBookInfo, PageRangeInfo, AbilityMetaCategory, List<RuleBookPageInfo>>)
   nameWithType.vb: RuleBookManager.New(String, PageRangeType, String, String, Func(Of List(Of RuleBookPageInfo), Integer), Func(Of PageRangeInfo, List(Of RuleBookPageInfo), Integer), Func(Of RuleBookInfo, PageRangeInfo, AbilityMetaCategory, List(Of RuleBookPageInfo)))
+- uid: InscryptionAPI.RuleBook.RuleBookManager.New(UnityEngine.GameObject)
+  name: New(GameObject)
+  href: api/InscryptionAPI.RuleBook.RuleBookManager.html#InscryptionAPI_RuleBook_RuleBookManager_New_UnityEngine_GameObject_
+  commentId: M:InscryptionAPI.RuleBook.RuleBookManager.New(UnityEngine.GameObject)
+  fullName: InscryptionAPI.RuleBook.RuleBookManager.New(UnityEngine.GameObject)
+  nameWithType: RuleBookManager.New(GameObject)
 - uid: InscryptionAPI.RuleBook.RuleBookManager.New*
   name: New
   href: api/InscryptionAPI.RuleBook.RuleBookManager.html#InscryptionAPI_RuleBook_RuleBookManager_New_
@@ -25883,6 +26482,45 @@ references:
   commentId: T:InscryptionCommunityPatch.Card.Act1LatchAbilityFix
   fullName: InscryptionCommunityPatch.Card.Act1LatchAbilityFix
   nameWithType: Act1LatchAbilityFix
+- uid: InscryptionCommunityPatch.Card.Act1LatchAbilityFix.AimWeaponAnim(DiskCardGame.DiskCardAnimationController,UnityEngine.GameObject,UnityEngine.Vector3)
+  name: AimWeaponAnim(DiskCardAnimationController, GameObject, Vector3)
+  href: community/InscryptionCommunityPatch.Card.Act1LatchAbilityFix.html#InscryptionCommunityPatch_Card_Act1LatchAbilityFix_AimWeaponAnim_DiskCardGame_DiskCardAnimationController_UnityEngine_GameObject_UnityEngine_Vector3_
+  commentId: M:InscryptionCommunityPatch.Card.Act1LatchAbilityFix.AimWeaponAnim(DiskCardGame.DiskCardAnimationController,UnityEngine.GameObject,UnityEngine.Vector3)
+  fullName: InscryptionCommunityPatch.Card.Act1LatchAbilityFix.AimWeaponAnim(DiskCardGame.DiskCardAnimationController, UnityEngine.GameObject, UnityEngine.Vector3)
+  nameWithType: Act1LatchAbilityFix.AimWeaponAnim(DiskCardAnimationController, GameObject, Vector3)
+- uid: InscryptionCommunityPatch.Card.Act1LatchAbilityFix.AimWeaponAnim*
+  name: AimWeaponAnim
+  href: community/InscryptionCommunityPatch.Card.Act1LatchAbilityFix.html#InscryptionCommunityPatch_Card_Act1LatchAbilityFix_AimWeaponAnim_
+  commentId: Overload:InscryptionCommunityPatch.Card.Act1LatchAbilityFix.AimWeaponAnim
+  isSpec: "True"
+  fullName: InscryptionCommunityPatch.Card.Act1LatchAbilityFix.AimWeaponAnim
+  nameWithType: Act1LatchAbilityFix.AimWeaponAnim
+- uid: InscryptionCommunityPatch.Card.Act1LatchAbilityFix.LatchCard(DiskCardGame.Latch,DiskCardGame.CardSlot)
+  name: LatchCard(Latch, CardSlot)
+  href: community/InscryptionCommunityPatch.Card.Act1LatchAbilityFix.html#InscryptionCommunityPatch_Card_Act1LatchAbilityFix_LatchCard_DiskCardGame_Latch_DiskCardGame_CardSlot_
+  commentId: M:InscryptionCommunityPatch.Card.Act1LatchAbilityFix.LatchCard(DiskCardGame.Latch,DiskCardGame.CardSlot)
+  fullName: InscryptionCommunityPatch.Card.Act1LatchAbilityFix.LatchCard(DiskCardGame.Latch, DiskCardGame.CardSlot)
+  nameWithType: Act1LatchAbilityFix.LatchCard(Latch, CardSlot)
+- uid: InscryptionCommunityPatch.Card.Act1LatchAbilityFix.LatchCard*
+  name: LatchCard
+  href: community/InscryptionCommunityPatch.Card.Act1LatchAbilityFix.html#InscryptionCommunityPatch_Card_Act1LatchAbilityFix_LatchCard_
+  commentId: Overload:InscryptionCommunityPatch.Card.Act1LatchAbilityFix.LatchCard
+  isSpec: "True"
+  fullName: InscryptionCommunityPatch.Card.Act1LatchAbilityFix.LatchCard
+  nameWithType: Act1LatchAbilityFix.LatchCard
+- uid: InscryptionCommunityPatch.Card.Act1LatchAbilityFix.LatchSequence(DiskCardGame.Latch)
+  name: LatchSequence(Latch)
+  href: community/InscryptionCommunityPatch.Card.Act1LatchAbilityFix.html#InscryptionCommunityPatch_Card_Act1LatchAbilityFix_LatchSequence_DiskCardGame_Latch_
+  commentId: M:InscryptionCommunityPatch.Card.Act1LatchAbilityFix.LatchSequence(DiskCardGame.Latch)
+  fullName: InscryptionCommunityPatch.Card.Act1LatchAbilityFix.LatchSequence(DiskCardGame.Latch)
+  nameWithType: Act1LatchAbilityFix.LatchSequence(Latch)
+- uid: InscryptionCommunityPatch.Card.Act1LatchAbilityFix.LatchSequence*
+  name: LatchSequence
+  href: community/InscryptionCommunityPatch.Card.Act1LatchAbilityFix.html#InscryptionCommunityPatch_Card_Act1LatchAbilityFix_LatchSequence_
+  commentId: Overload:InscryptionCommunityPatch.Card.Act1LatchAbilityFix.LatchSequence
+  isSpec: "True"
+  fullName: InscryptionCommunityPatch.Card.Act1LatchAbilityFix.LatchSequence
+  nameWithType: Act1LatchAbilityFix.LatchSequence
 - uid: InscryptionCommunityPatch.Card.Act1LatchAbilityFix._clawPrefab
   name: _clawPrefab
   href: community/InscryptionCommunityPatch.Card.Act1LatchAbilityFix.html#InscryptionCommunityPatch_Card_Act1LatchAbilityFix__clawPrefab
@@ -26865,12 +27503,6 @@ references:
   commentId: E:InscryptionCommunityPatch.Card.Part3CardCostRender.UpdateCardCostSimple
   fullName: InscryptionCommunityPatch.Card.Part3CardCostRender.UpdateCardCostSimple
   nameWithType: Part3CardCostRender.UpdateCardCostSimple
-- uid: InscryptionCommunityPatch.Card.PassiveAttackBuffPatches
-  name: PassiveAttackBuffPatches
-  href: community/InscryptionCommunityPatch.Card.PassiveAttackBuffPatches.html
-  commentId: T:InscryptionCommunityPatch.Card.PassiveAttackBuffPatches
-  fullName: InscryptionCommunityPatch.Card.PassiveAttackBuffPatches
-  nameWithType: PassiveAttackBuffPatches
 - uid: InscryptionCommunityPatch.Card.RandomAbilityPatches
   name: RandomAbilityPatches
   href: community/InscryptionCommunityPatch.Card.RandomAbilityPatches.html
