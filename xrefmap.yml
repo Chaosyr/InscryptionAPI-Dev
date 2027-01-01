@@ -2562,6 +2562,15 @@ references:
   fullName.vb: InscryptionAPI.Ascension.ChallengeManager.FullChallenge.SetBoss(Boolean)
   nameWithType: ChallengeManager.FullChallenge.SetBoss(bool)
   nameWithType.vb: ChallengeManager.FullChallenge.SetBoss(Boolean)
+- uid: InscryptionAPI.Ascension.ChallengeManager.FullChallenge.SetBoss(System.Boolean,System.Boolean)
+  name: SetBoss(bool, bool)
+  href: api/InscryptionAPI.Ascension.ChallengeManager.FullChallenge.html#InscryptionAPI_Ascension_ChallengeManager_FullChallenge_SetBoss_System_Boolean_System_Boolean_
+  commentId: M:InscryptionAPI.Ascension.ChallengeManager.FullChallenge.SetBoss(System.Boolean,System.Boolean)
+  name.vb: SetBoss(Boolean, Boolean)
+  fullName: InscryptionAPI.Ascension.ChallengeManager.FullChallenge.SetBoss(bool, bool)
+  fullName.vb: InscryptionAPI.Ascension.ChallengeManager.FullChallenge.SetBoss(Boolean, Boolean)
+  nameWithType: ChallengeManager.FullChallenge.SetBoss(bool, bool)
+  nameWithType.vb: ChallengeManager.FullChallenge.SetBoss(Boolean, Boolean)
 - uid: InscryptionAPI.Ascension.ChallengeManager.FullChallenge.SetBoss*
   name: SetBoss
   href: api/InscryptionAPI.Ascension.ChallengeManager.FullChallenge.html#InscryptionAPI_Ascension_ChallengeManager_FullChallenge_SetBoss_
@@ -2893,6 +2902,12 @@ references:
   isSpec: "True"
   fullName: InscryptionAPI.Ascension.ChallengeManager.IsStackable
   nameWithType: ChallengeManager.IsStackable
+- uid: InscryptionAPI.Ascension.ChallengeManager.MODDED_FINAL_BOSS
+  name: MODDED_FINAL_BOSS
+  href: api/InscryptionAPI.Ascension.ChallengeManager.html#InscryptionAPI_Ascension_ChallengeManager_MODDED_FINAL_BOSS
+  commentId: F:InscryptionAPI.Ascension.ChallengeManager.MODDED_FINAL_BOSS
+  fullName: InscryptionAPI.Ascension.ChallengeManager.MODDED_FINAL_BOSS
+  nameWithType: ChallengeManager.MODDED_FINAL_BOSS
 - uid: InscryptionAPI.Ascension.ChallengeManager.ModifyChallenges
   name: ModifyChallenges
   href: api/InscryptionAPI.Ascension.ChallengeManager.html#InscryptionAPI_Ascension_ChallengeManager_ModifyChallenges
@@ -11708,6 +11723,12 @@ references:
   isSpec: "True"
   fullName: InscryptionAPI.Card.TribeManager.AllModdedTribes
   nameWithType: TribeManager.AllModdedTribes
+- uid: InscryptionAPI.Card.TribeManager.BaseGameTribes
+  name: BaseGameTribes
+  href: api/InscryptionAPI.Card.TribeManager.html#InscryptionAPI_Card_TribeManager_BaseGameTribes
+  commentId: F:InscryptionAPI.Card.TribeManager.BaseGameTribes
+  fullName: InscryptionAPI.Card.TribeManager.BaseGameTribes
+  nameWithType: TribeManager.BaseGameTribes
 - uid: InscryptionAPI.Card.TribeManager.GetCustomTribeInfo(DiskCardGame.Tribe)
   name: GetCustomTribeInfo(Tribe)
   href: api/InscryptionAPI.Card.TribeManager.html#InscryptionAPI_Card_TribeManager_GetCustomTribeInfo_DiskCardGame_Tribe_
@@ -11775,6 +11796,25 @@ references:
   commentId: F:InscryptionAPI.Card.TribeManager.NewTribesTypes
   fullName: InscryptionAPI.Card.TribeManager.NewTribesTypes
   nameWithType: TribeManager.NewTribesTypes
+- uid: InscryptionAPI.Card.TribeManager.Remove(DiskCardGame.Tribe)
+  name: Remove(Tribe)
+  href: api/InscryptionAPI.Card.TribeManager.html#InscryptionAPI_Card_TribeManager_Remove_DiskCardGame_Tribe_
+  commentId: M:InscryptionAPI.Card.TribeManager.Remove(DiskCardGame.Tribe)
+  fullName: InscryptionAPI.Card.TribeManager.Remove(DiskCardGame.Tribe)
+  nameWithType: TribeManager.Remove(Tribe)
+- uid: InscryptionAPI.Card.TribeManager.Remove(InscryptionAPI.Card.TribeInfo)
+  name: Remove(TribeInfo)
+  href: api/InscryptionAPI.Card.TribeManager.html#InscryptionAPI_Card_TribeManager_Remove_InscryptionAPI_Card_TribeInfo_
+  commentId: M:InscryptionAPI.Card.TribeManager.Remove(InscryptionAPI.Card.TribeInfo)
+  fullName: InscryptionAPI.Card.TribeManager.Remove(InscryptionAPI.Card.TribeInfo)
+  nameWithType: TribeManager.Remove(TribeInfo)
+- uid: InscryptionAPI.Card.TribeManager.Remove*
+  name: Remove
+  href: api/InscryptionAPI.Card.TribeManager.html#InscryptionAPI_Card_TribeManager_Remove_
+  commentId: Overload:InscryptionAPI.Card.TribeManager.Remove
+  isSpec: "True"
+  fullName: InscryptionAPI.Card.TribeManager.Remove
+  nameWithType: TribeManager.Remove
 - uid: InscryptionAPI.Card.TribeManager.TribeInfo
   name: TribeManager.TribeInfo
   href: api/InscryptionAPI.Card.TribeManager.TribeInfo.html
@@ -12679,6 +12719,19 @@ references:
   isSpec: "True"
   fullName: InscryptionAPI.Dialogue.DialogueManager.PlayDialogueEventSafe
   nameWithType: DialogueManager.PlayDialogueEventSafe
+- uid: InscryptionAPI.Dialogue.DialogueManager.Remove(DialogueEvent)
+  name: Remove(DialogueEvent)
+  href: api/InscryptionAPI.Dialogue.DialogueManager.html#InscryptionAPI_Dialogue_DialogueManager_Remove_DialogueEvent_
+  commentId: M:InscryptionAPI.Dialogue.DialogueManager.Remove(DialogueEvent)
+  fullName: InscryptionAPI.Dialogue.DialogueManager.Remove(DialogueEvent)
+  nameWithType: DialogueManager.Remove(DialogueEvent)
+- uid: InscryptionAPI.Dialogue.DialogueManager.Remove*
+  name: Remove
+  href: api/InscryptionAPI.Dialogue.DialogueManager.html#InscryptionAPI_Dialogue_DialogueManager_Remove_
+  commentId: Overload:InscryptionAPI.Dialogue.DialogueManager.Remove
+  isSpec: "True"
+  fullName: InscryptionAPI.Dialogue.DialogueManager.Remove
+  nameWithType: DialogueManager.Remove
 - uid: InscryptionAPI.Encounters
   name: InscryptionAPI.Encounters
   href: api/InscryptionAPI.Encounters.html
@@ -13072,6 +13125,40 @@ references:
   fullName.vb: InscryptionAPI.Encounters.EncounterExtensions.AddRandomReplacementCards(Of T)(T, ParamArray String())
   nameWithType: EncounterExtensions.AddRandomReplacementCards<T>(T, params string[])
   nameWithType.vb: EncounterExtensions.AddRandomReplacementCards(Of T)(T, ParamArray String())
+- uid: InscryptionAPI.Encounters.EncounterExtensions.AddToRegions(DiskCardGame.EncounterBlueprintData,DiskCardGame.RegionData[])
+  name: AddToRegions(EncounterBlueprintData, params RegionData[])
+  href: api/InscryptionAPI.Encounters.EncounterExtensions.html#InscryptionAPI_Encounters_EncounterExtensions_AddToRegions_DiskCardGame_EncounterBlueprintData_DiskCardGame_RegionData___
+  commentId: M:InscryptionAPI.Encounters.EncounterExtensions.AddToRegions(DiskCardGame.EncounterBlueprintData,DiskCardGame.RegionData[])
+  name.vb: AddToRegions(EncounterBlueprintData, ParamArray RegionData())
+  fullName: InscryptionAPI.Encounters.EncounterExtensions.AddToRegions(DiskCardGame.EncounterBlueprintData, params DiskCardGame.RegionData[])
+  fullName.vb: InscryptionAPI.Encounters.EncounterExtensions.AddToRegions(DiskCardGame.EncounterBlueprintData, ParamArray DiskCardGame.RegionData())
+  nameWithType: EncounterExtensions.AddToRegions(EncounterBlueprintData, params RegionData[])
+  nameWithType.vb: EncounterExtensions.AddToRegions(EncounterBlueprintData, ParamArray RegionData())
+- uid: InscryptionAPI.Encounters.EncounterExtensions.AddToRegions(DiskCardGame.EncounterBlueprintData,InscryptionAPI.Regions.RegionManager.VanillaRegions[])
+  name: AddToRegions(EncounterBlueprintData, params VanillaRegions[])
+  href: api/InscryptionAPI.Encounters.EncounterExtensions.html#InscryptionAPI_Encounters_EncounterExtensions_AddToRegions_DiskCardGame_EncounterBlueprintData_InscryptionAPI_Regions_RegionManager_VanillaRegions___
+  commentId: M:InscryptionAPI.Encounters.EncounterExtensions.AddToRegions(DiskCardGame.EncounterBlueprintData,InscryptionAPI.Regions.RegionManager.VanillaRegions[])
+  name.vb: AddToRegions(EncounterBlueprintData, ParamArray VanillaRegions())
+  fullName: InscryptionAPI.Encounters.EncounterExtensions.AddToRegions(DiskCardGame.EncounterBlueprintData, params InscryptionAPI.Regions.RegionManager.VanillaRegions[])
+  fullName.vb: InscryptionAPI.Encounters.EncounterExtensions.AddToRegions(DiskCardGame.EncounterBlueprintData, ParamArray InscryptionAPI.Regions.RegionManager.VanillaRegions())
+  nameWithType: EncounterExtensions.AddToRegions(EncounterBlueprintData, params RegionManager.VanillaRegions[])
+  nameWithType.vb: EncounterExtensions.AddToRegions(EncounterBlueprintData, ParamArray RegionManager.VanillaRegions())
+- uid: InscryptionAPI.Encounters.EncounterExtensions.AddToRegions(DiskCardGame.EncounterBlueprintData,System.String[])
+  name: AddToRegions(EncounterBlueprintData, params string[])
+  href: api/InscryptionAPI.Encounters.EncounterExtensions.html#InscryptionAPI_Encounters_EncounterExtensions_AddToRegions_DiskCardGame_EncounterBlueprintData_System_String___
+  commentId: M:InscryptionAPI.Encounters.EncounterExtensions.AddToRegions(DiskCardGame.EncounterBlueprintData,System.String[])
+  name.vb: AddToRegions(EncounterBlueprintData, ParamArray String())
+  fullName: InscryptionAPI.Encounters.EncounterExtensions.AddToRegions(DiskCardGame.EncounterBlueprintData, params string[])
+  fullName.vb: InscryptionAPI.Encounters.EncounterExtensions.AddToRegions(DiskCardGame.EncounterBlueprintData, ParamArray String())
+  nameWithType: EncounterExtensions.AddToRegions(EncounterBlueprintData, params string[])
+  nameWithType.vb: EncounterExtensions.AddToRegions(EncounterBlueprintData, ParamArray String())
+- uid: InscryptionAPI.Encounters.EncounterExtensions.AddToRegions*
+  name: AddToRegions
+  href: api/InscryptionAPI.Encounters.EncounterExtensions.html#InscryptionAPI_Encounters_EncounterExtensions_AddToRegions_
+  commentId: Overload:InscryptionAPI.Encounters.EncounterExtensions.AddToRegions
+  isSpec: "True"
+  fullName: InscryptionAPI.Encounters.EncounterExtensions.AddToRegions
+  nameWithType: EncounterExtensions.AddToRegions
 - uid: InscryptionAPI.Encounters.EncounterExtensions.AddTurn*
   name: AddTurn
   href: api/InscryptionAPI.Encounters.EncounterExtensions.html#InscryptionAPI_Encounters_EncounterExtensions_AddTurn_
@@ -13883,6 +13970,19 @@ references:
   isSpec: "True"
   fullName: InscryptionAPI.Encounters.OpponentManager.OriginalGetSequencerIdForBoss
   nameWithType: OpponentManager.OriginalGetSequencerIdForBoss
+- uid: InscryptionAPI.Encounters.OpponentManager.Remove(DiskCardGame.Opponent.Type)
+  name: Remove(Type)
+  href: api/InscryptionAPI.Encounters.OpponentManager.html#InscryptionAPI_Encounters_OpponentManager_Remove_DiskCardGame_Opponent_Type_
+  commentId: M:InscryptionAPI.Encounters.OpponentManager.Remove(DiskCardGame.Opponent.Type)
+  fullName: InscryptionAPI.Encounters.OpponentManager.Remove(DiskCardGame.Opponent.Type)
+  nameWithType: OpponentManager.Remove(Opponent.Type)
+- uid: InscryptionAPI.Encounters.OpponentManager.Remove*
+  name: Remove
+  href: api/InscryptionAPI.Encounters.OpponentManager.html#InscryptionAPI_Encounters_OpponentManager_Remove_
+  commentId: Overload:InscryptionAPI.Encounters.OpponentManager.Remove
+  isSpec: "True"
+  fullName: InscryptionAPI.Encounters.OpponentManager.Remove
+  nameWithType: OpponentManager.Remove
 - uid: InscryptionAPI.Encounters.OpponentManager.RunStateOpponents
   name: RunStateOpponents
   href: api/InscryptionAPI.Encounters.OpponentManager.html#InscryptionAPI_Encounters_OpponentManager_RunStateOpponents
@@ -15514,35 +15614,6 @@ references:
   commentId: T:InscryptionAPI.Helpers.TextureHelper
   fullName: InscryptionAPI.Helpers.TextureHelper
   nameWithType: TextureHelper
-- uid: InscryptionAPI.Helpers.TextureHelper.AddCustomAppearanceToDictionary(System.String,System.String,System.ValueTuple{System.String,UnityEngine.Texture2D}[])
-  name: AddCustomAppearanceToDictionary(string, string, (string name, Texture2D texture2D)[])
-  href: api/InscryptionAPI.Helpers.TextureHelper.html#InscryptionAPI_Helpers_TextureHelper_AddCustomAppearanceToDictionary_System_String_System_String_System_ValueTuple_System_String_UnityEngine_Texture2D____
-  commentId: M:InscryptionAPI.Helpers.TextureHelper.AddCustomAppearanceToDictionary(System.String,System.String,System.ValueTuple{System.String,UnityEngine.Texture2D}[])
-  name.vb: AddCustomAppearanceToDictionary(String, String, (name As String, texture2D As Texture2D)())
-  fullName: InscryptionAPI.Helpers.TextureHelper.AddCustomAppearanceToDictionary(string, string, (string name, UnityEngine.Texture2D texture2D)[])
-  fullName.vb: InscryptionAPI.Helpers.TextureHelper.AddCustomAppearanceToDictionary(String, String, (name As String, texture2D As UnityEngine.Texture2D)())
-  nameWithType: TextureHelper.AddCustomAppearanceToDictionary(string, string, (string name, Texture2D texture2D)[])
-  nameWithType.vb: TextureHelper.AddCustomAppearanceToDictionary(String, String, (name As String, texture2D As Texture2D)())
-- uid: InscryptionAPI.Helpers.TextureHelper.AddCustomAppearanceToDictionary*
-  name: AddCustomAppearanceToDictionary
-  href: api/InscryptionAPI.Helpers.TextureHelper.html#InscryptionAPI_Helpers_TextureHelper_AddCustomAppearanceToDictionary_
-  commentId: Overload:InscryptionAPI.Helpers.TextureHelper.AddCustomAppearanceToDictionary
-  isSpec: "True"
-  fullName: InscryptionAPI.Helpers.TextureHelper.AddCustomAppearanceToDictionary
-  nameWithType: TextureHelper.AddCustomAppearanceToDictionary
-- uid: InscryptionAPI.Helpers.TextureHelper.BaseGameCustomAppearancesPublic
-  name: BaseGameCustomAppearancesPublic
-  href: api/InscryptionAPI.Helpers.TextureHelper.html#InscryptionAPI_Helpers_TextureHelper_BaseGameCustomAppearancesPublic
-  commentId: P:InscryptionAPI.Helpers.TextureHelper.BaseGameCustomAppearancesPublic
-  fullName: InscryptionAPI.Helpers.TextureHelper.BaseGameCustomAppearancesPublic
-  nameWithType: TextureHelper.BaseGameCustomAppearancesPublic
-- uid: InscryptionAPI.Helpers.TextureHelper.BaseGameCustomAppearancesPublic*
-  name: BaseGameCustomAppearancesPublic
-  href: api/InscryptionAPI.Helpers.TextureHelper.html#InscryptionAPI_Helpers_TextureHelper_BaseGameCustomAppearancesPublic_
-  commentId: Overload:InscryptionAPI.Helpers.TextureHelper.BaseGameCustomAppearancesPublic
-  isSpec: "True"
-  fullName: InscryptionAPI.Helpers.TextureHelper.BaseGameCustomAppearancesPublic
-  nameWithType: TextureHelper.BaseGameCustomAppearancesPublic
 - uid: InscryptionAPI.Helpers.TextureHelper.CombineTextures(System.Collections.Generic.List{UnityEngine.Texture2D},UnityEngine.Texture2D,System.Int32,System.Int32,System.Int32,System.Int32)
   name: CombineTextures(List<Texture2D>, Texture2D, int, int, int, int)
   href: api/InscryptionAPI.Helpers.TextureHelper.html#InscryptionAPI_Helpers_TextureHelper_CombineTextures_System_Collections_Generic_List_UnityEngine_Texture2D__UnityEngine_Texture2D_System_Int32_System_Int32_System_Int32_System_Int32_
@@ -15559,19 +15630,6 @@ references:
   isSpec: "True"
   fullName: InscryptionAPI.Helpers.TextureHelper.CombineTextures
   nameWithType: TextureHelper.CombineTextures
-- uid: InscryptionAPI.Helpers.TextureHelper.CombinedCustomAppearancesDictionaryPublic
-  name: CombinedCustomAppearancesDictionaryPublic
-  href: api/InscryptionAPI.Helpers.TextureHelper.html#InscryptionAPI_Helpers_TextureHelper_CombinedCustomAppearancesDictionaryPublic
-  commentId: P:InscryptionAPI.Helpers.TextureHelper.CombinedCustomAppearancesDictionaryPublic
-  fullName: InscryptionAPI.Helpers.TextureHelper.CombinedCustomAppearancesDictionaryPublic
-  nameWithType: TextureHelper.CombinedCustomAppearancesDictionaryPublic
-- uid: InscryptionAPI.Helpers.TextureHelper.CombinedCustomAppearancesDictionaryPublic*
-  name: CombinedCustomAppearancesDictionaryPublic
-  href: api/InscryptionAPI.Helpers.TextureHelper.html#InscryptionAPI_Helpers_TextureHelper_CombinedCustomAppearancesDictionaryPublic_
-  commentId: Overload:InscryptionAPI.Helpers.TextureHelper.CombinedCustomAppearancesDictionaryPublic
-  isSpec: "True"
-  fullName: InscryptionAPI.Helpers.TextureHelper.CombinedCustomAppearancesDictionaryPublic
-  nameWithType: TextureHelper.CombinedCustomAppearancesDictionaryPublic
 - uid: InscryptionAPI.Helpers.TextureHelper.ConvertTexture(UnityEngine.Texture2D,InscryptionAPI.Helpers.TextureHelper.SpriteType,UnityEngine.FilterMode)
   name: ConvertTexture(Texture2D, SpriteType, FilterMode)
   href: api/InscryptionAPI.Helpers.TextureHelper.html#InscryptionAPI_Helpers_TextureHelper_ConvertTexture_UnityEngine_Texture2D_InscryptionAPI_Helpers_TextureHelper_SpriteType_UnityEngine_FilterMode_
@@ -15604,22 +15662,6 @@ references:
   isSpec: "True"
   fullName: InscryptionAPI.Helpers.TextureHelper.DuplicateTexture
   nameWithType: TextureHelper.DuplicateTexture
-- uid: InscryptionAPI.Helpers.TextureHelper.GetCustomAppearanceTypeFromDictionary(System.String)
-  name: GetCustomAppearanceTypeFromDictionary(string)
-  href: api/InscryptionAPI.Helpers.TextureHelper.html#InscryptionAPI_Helpers_TextureHelper_GetCustomAppearanceTypeFromDictionary_System_String_
-  commentId: M:InscryptionAPI.Helpers.TextureHelper.GetCustomAppearanceTypeFromDictionary(System.String)
-  name.vb: GetCustomAppearanceTypeFromDictionary(String)
-  fullName: InscryptionAPI.Helpers.TextureHelper.GetCustomAppearanceTypeFromDictionary(string)
-  fullName.vb: InscryptionAPI.Helpers.TextureHelper.GetCustomAppearanceTypeFromDictionary(String)
-  nameWithType: TextureHelper.GetCustomAppearanceTypeFromDictionary(string)
-  nameWithType.vb: TextureHelper.GetCustomAppearanceTypeFromDictionary(String)
-- uid: InscryptionAPI.Helpers.TextureHelper.GetCustomAppearanceTypeFromDictionary*
-  name: GetCustomAppearanceTypeFromDictionary
-  href: api/InscryptionAPI.Helpers.TextureHelper.html#InscryptionAPI_Helpers_TextureHelper_GetCustomAppearanceTypeFromDictionary_
-  commentId: Overload:InscryptionAPI.Helpers.TextureHelper.GetCustomAppearanceTypeFromDictionary
-  isSpec: "True"
-  fullName: InscryptionAPI.Helpers.TextureHelper.GetCustomAppearanceTypeFromDictionary
-  nameWithType: TextureHelper.GetCustomAppearanceTypeFromDictionary
 - uid: InscryptionAPI.Helpers.TextureHelper.GetEmissionSprite(UnityEngine.Sprite)
   name: GetEmissionSprite(Sprite)
   href: api/InscryptionAPI.Helpers.TextureHelper.html#InscryptionAPI_Helpers_TextureHelper_GetEmissionSprite_UnityEngine_Sprite_
@@ -15699,19 +15741,6 @@ references:
   isSpec: "True"
   fullName: InscryptionAPI.Helpers.TextureHelper.GetResourceBytes
   nameWithType: TextureHelper.GetResourceBytes
-- uid: InscryptionAPI.Helpers.TextureHelper.ModdedCustomAppearancesDictionaryPublic
-  name: ModdedCustomAppearancesDictionaryPublic
-  href: api/InscryptionAPI.Helpers.TextureHelper.html#InscryptionAPI_Helpers_TextureHelper_ModdedCustomAppearancesDictionaryPublic
-  commentId: P:InscryptionAPI.Helpers.TextureHelper.ModdedCustomAppearancesDictionaryPublic
-  fullName: InscryptionAPI.Helpers.TextureHelper.ModdedCustomAppearancesDictionaryPublic
-  nameWithType: TextureHelper.ModdedCustomAppearancesDictionaryPublic
-- uid: InscryptionAPI.Helpers.TextureHelper.ModdedCustomAppearancesDictionaryPublic*
-  name: ModdedCustomAppearancesDictionaryPublic
-  href: api/InscryptionAPI.Helpers.TextureHelper.html#InscryptionAPI_Helpers_TextureHelper_ModdedCustomAppearancesDictionaryPublic_
-  commentId: Overload:InscryptionAPI.Helpers.TextureHelper.ModdedCustomAppearancesDictionaryPublic
-  isSpec: "True"
-  fullName: InscryptionAPI.Helpers.TextureHelper.ModdedCustomAppearancesDictionaryPublic
-  nameWithType: TextureHelper.ModdedCustomAppearancesDictionaryPublic
 - uid: InscryptionAPI.Helpers.TextureHelper.ReadArtworkFileAsBytes(System.String)
   name: ReadArtworkFileAsBytes(string)
   href: api/InscryptionAPI.Helpers.TextureHelper.html#InscryptionAPI_Helpers_TextureHelper_ReadArtworkFileAsBytes_System_String_
@@ -16596,6 +16625,12 @@ references:
   isSpec: "True"
   fullName: InscryptionAPI.Items.Extensions.ConsumableItemDataExtensions.SetRulebookSprite
   nameWithType: ConsumableItemDataExtensions.SetRulebookSprite
+- uid: InscryptionAPI.Items.ResourceLookup
+  name: ResourceLookup
+  href: api/InscryptionAPI.Items.ResourceLookup.html
+  commentId: T:InscryptionAPI.Items.ResourceLookup
+  fullName: InscryptionAPI.Items.ResourceLookup
+  nameWithType: ResourceLookup
 - uid: InscryptionAPI.Localizing
   name: InscryptionAPI.Localizing
   href: api/InscryptionAPI.Localizing.html
@@ -19532,6 +19567,19 @@ references:
   isSpec: "True"
   fullName: InscryptionAPI.Regions.Part1RegionData.DoNotForceReachTerrain
   nameWithType: Part1RegionData.DoNotForceReachTerrain
+- uid: InscryptionAPI.Regions.Part1RegionData.FinalRegionChallenge
+  name: FinalRegionChallenge
+  href: api/InscryptionAPI.Regions.Part1RegionData.html#InscryptionAPI_Regions_Part1RegionData_FinalRegionChallenge
+  commentId: P:InscryptionAPI.Regions.Part1RegionData.FinalRegionChallenge
+  fullName: InscryptionAPI.Regions.Part1RegionData.FinalRegionChallenge
+  nameWithType: Part1RegionData.FinalRegionChallenge
+- uid: InscryptionAPI.Regions.Part1RegionData.FinalRegionChallenge*
+  name: FinalRegionChallenge
+  href: api/InscryptionAPI.Regions.Part1RegionData.html#InscryptionAPI_Regions_Part1RegionData_FinalRegionChallenge_
+  commentId: Overload:InscryptionAPI.Regions.Part1RegionData.FinalRegionChallenge
+  isSpec: "True"
+  fullName: InscryptionAPI.Regions.Part1RegionData.FinalRegionChallenge
+  nameWithType: Part1RegionData.FinalRegionChallenge
 - uid: InscryptionAPI.Regions.Part1RegionData.GUID
   name: GUID
   href: api/InscryptionAPI.Regions.Part1RegionData.html#InscryptionAPI_Regions_Part1RegionData_GUID
@@ -19901,6 +19949,19 @@ references:
   isSpec: "True"
   fullName: InscryptionAPI.Regions.RegionExtensions.SetDustParticlesEnabled
   nameWithType: RegionExtensions.SetDustParticlesEnabled
+- uid: InscryptionAPI.Regions.RegionExtensions.SetFinalRegion(DiskCardGame.RegionData,System.Nullable{DiskCardGame.AscensionChallenge})
+  name: SetFinalRegion(RegionData, AscensionChallenge?)
+  href: api/InscryptionAPI.Regions.RegionExtensions.html#InscryptionAPI_Regions_RegionExtensions_SetFinalRegion_DiskCardGame_RegionData_System_Nullable_DiskCardGame_AscensionChallenge__
+  commentId: M:InscryptionAPI.Regions.RegionExtensions.SetFinalRegion(DiskCardGame.RegionData,System.Nullable{DiskCardGame.AscensionChallenge})
+  fullName: InscryptionAPI.Regions.RegionExtensions.SetFinalRegion(DiskCardGame.RegionData, DiskCardGame.AscensionChallenge?)
+  nameWithType: RegionExtensions.SetFinalRegion(RegionData, AscensionChallenge?)
+- uid: InscryptionAPI.Regions.RegionExtensions.SetFinalRegion*
+  name: SetFinalRegion
+  href: api/InscryptionAPI.Regions.RegionExtensions.html#InscryptionAPI_Regions_RegionExtensions_SetFinalRegion_
+  commentId: Overload:InscryptionAPI.Regions.RegionExtensions.SetFinalRegion
+  isSpec: "True"
+  fullName: InscryptionAPI.Regions.RegionExtensions.SetFinalRegion
+  nameWithType: RegionExtensions.SetFinalRegion
 - uid: InscryptionAPI.Regions.RegionExtensions.SetFogAlpha(DiskCardGame.RegionData,System.Single)
   name: SetFogAlpha(RegionData, float)
   href: api/InscryptionAPI.Regions.RegionExtensions.html#InscryptionAPI_Regions_RegionExtensions_SetFogAlpha_DiskCardGame_RegionData_System_Single_
@@ -19946,6 +20007,22 @@ references:
   isSpec: "True"
   fullName: InscryptionAPI.Regions.RegionExtensions.SetFogProfile
   nameWithType: RegionExtensions.SetFogProfile
+- uid: InscryptionAPI.Regions.RegionExtensions.SetIntroduction(DiskCardGame.RegionData,System.String,System.Collections.Generic.List{InscryptionAPI.Dialogue.CustomLine},System.Collections.Generic.List{System.Collections.Generic.List{InscryptionAPI.Dialogue.CustomLine}})
+  name: SetIntroduction(RegionData, string, List<CustomLine>, List<List<CustomLine>>)
+  href: api/InscryptionAPI.Regions.RegionExtensions.html#InscryptionAPI_Regions_RegionExtensions_SetIntroduction_DiskCardGame_RegionData_System_String_System_Collections_Generic_List_InscryptionAPI_Dialogue_CustomLine__System_Collections_Generic_List_System_Collections_Generic_List_InscryptionAPI_Dialogue_CustomLine___
+  commentId: M:InscryptionAPI.Regions.RegionExtensions.SetIntroduction(DiskCardGame.RegionData,System.String,System.Collections.Generic.List{InscryptionAPI.Dialogue.CustomLine},System.Collections.Generic.List{System.Collections.Generic.List{InscryptionAPI.Dialogue.CustomLine}})
+  name.vb: SetIntroduction(RegionData, String, List(Of CustomLine), List(Of List(Of CustomLine)))
+  fullName: InscryptionAPI.Regions.RegionExtensions.SetIntroduction(DiskCardGame.RegionData, string, System.Collections.Generic.List<InscryptionAPI.Dialogue.CustomLine>, System.Collections.Generic.List<System.Collections.Generic.List<InscryptionAPI.Dialogue.CustomLine>>)
+  fullName.vb: InscryptionAPI.Regions.RegionExtensions.SetIntroduction(DiskCardGame.RegionData, String, System.Collections.Generic.List(Of InscryptionAPI.Dialogue.CustomLine), System.Collections.Generic.List(Of System.Collections.Generic.List(Of InscryptionAPI.Dialogue.CustomLine)))
+  nameWithType: RegionExtensions.SetIntroduction(RegionData, string, List<CustomLine>, List<List<CustomLine>>)
+  nameWithType.vb: RegionExtensions.SetIntroduction(RegionData, String, List(Of CustomLine), List(Of List(Of CustomLine)))
+- uid: InscryptionAPI.Regions.RegionExtensions.SetIntroduction*
+  name: SetIntroduction
+  href: api/InscryptionAPI.Regions.RegionExtensions.html#InscryptionAPI_Regions_RegionExtensions_SetIntroduction_
+  commentId: Overload:InscryptionAPI.Regions.RegionExtensions.SetIntroduction
+  isSpec: "True"
+  fullName: InscryptionAPI.Regions.RegionExtensions.SetIntroduction
+  nameWithType: RegionExtensions.SetIntroduction
 - uid: InscryptionAPI.Regions.RegionExtensions.SetMapAlbedo(DiskCardGame.RegionData,UnityEngine.Texture)
   name: SetMapAlbedo(RegionData, Texture)
   href: api/InscryptionAPI.Regions.RegionExtensions.html#InscryptionAPI_Regions_RegionExtensions_SetMapAlbedo_DiskCardGame_RegionData_UnityEngine_Texture_
@@ -20061,6 +20138,22 @@ references:
   isSpec: "True"
   fullName: InscryptionAPI.Regions.RegionManager.Add
   nameWithType: RegionManager.Add
+- uid: InscryptionAPI.Regions.RegionManager.AddEncounters(InscryptionAPI.Regions.RegionManager.VanillaRegions,DiskCardGame.EncounterBlueprintData[])
+  name: AddEncounters(VanillaRegions, params EncounterBlueprintData[])
+  href: api/InscryptionAPI.Regions.RegionManager.html#InscryptionAPI_Regions_RegionManager_AddEncounters_InscryptionAPI_Regions_RegionManager_VanillaRegions_DiskCardGame_EncounterBlueprintData___
+  commentId: M:InscryptionAPI.Regions.RegionManager.AddEncounters(InscryptionAPI.Regions.RegionManager.VanillaRegions,DiskCardGame.EncounterBlueprintData[])
+  name.vb: AddEncounters(VanillaRegions, ParamArray EncounterBlueprintData())
+  fullName: InscryptionAPI.Regions.RegionManager.AddEncounters(InscryptionAPI.Regions.RegionManager.VanillaRegions, params DiskCardGame.EncounterBlueprintData[])
+  fullName.vb: InscryptionAPI.Regions.RegionManager.AddEncounters(InscryptionAPI.Regions.RegionManager.VanillaRegions, ParamArray DiskCardGame.EncounterBlueprintData())
+  nameWithType: RegionManager.AddEncounters(RegionManager.VanillaRegions, params EncounterBlueprintData[])
+  nameWithType.vb: RegionManager.AddEncounters(RegionManager.VanillaRegions, ParamArray EncounterBlueprintData())
+- uid: InscryptionAPI.Regions.RegionManager.AddEncounters*
+  name: AddEncounters
+  href: api/InscryptionAPI.Regions.RegionManager.html#InscryptionAPI_Regions_RegionManager_AddEncounters_
+  commentId: Overload:InscryptionAPI.Regions.RegionManager.AddEncounters
+  isSpec: "True"
+  fullName: InscryptionAPI.Regions.RegionManager.AddEncounters
+  nameWithType: RegionManager.AddEncounters
 - uid: InscryptionAPI.Regions.RegionManager.AllRegionsCopy
   name: AllRegionsCopy
   href: api/InscryptionAPI.Regions.RegionManager.html#InscryptionAPI_Regions_RegionManager_AllRegionsCopy
@@ -20130,6 +20223,19 @@ references:
   isSpec: "True"
   fullName: InscryptionAPI.Regions.RegionManager.FromTierFull
   nameWithType: RegionManager.FromTierFull
+- uid: InscryptionAPI.Regions.RegionManager.GetFinalRegion
+  name: GetFinalRegion()
+  href: api/InscryptionAPI.Regions.RegionManager.html#InscryptionAPI_Regions_RegionManager_GetFinalRegion
+  commentId: M:InscryptionAPI.Regions.RegionManager.GetFinalRegion
+  fullName: InscryptionAPI.Regions.RegionManager.GetFinalRegion()
+  nameWithType: RegionManager.GetFinalRegion()
+- uid: InscryptionAPI.Regions.RegionManager.GetFinalRegion*
+  name: GetFinalRegion
+  href: api/InscryptionAPI.Regions.RegionManager.html#InscryptionAPI_Regions_RegionManager_GetFinalRegion_
+  commentId: Overload:InscryptionAPI.Regions.RegionManager.GetFinalRegion
+  isSpec: "True"
+  fullName: InscryptionAPI.Regions.RegionManager.GetFinalRegion
+  nameWithType: RegionManager.GetFinalRegion
 - uid: InscryptionAPI.Regions.RegionManager.ModifyRegionsList
   name: ModifyRegionsList
   href: api/InscryptionAPI.Regions.RegionManager.html#InscryptionAPI_Regions_RegionManager_ModifyRegionsList
@@ -20152,6 +20258,22 @@ references:
   isSpec: "True"
   fullName: InscryptionAPI.Regions.RegionManager.New
   nameWithType: RegionManager.New
+- uid: InscryptionAPI.Regions.RegionManager.NewFinalRegion(System.String,DiskCardGame.Opponent.Type,System.String,System.Boolean,System.Nullable{DiskCardGame.AscensionChallenge})
+  name: NewFinalRegion(string, Type, string, bool, AscensionChallenge?)
+  href: api/InscryptionAPI.Regions.RegionManager.html#InscryptionAPI_Regions_RegionManager_NewFinalRegion_System_String_DiskCardGame_Opponent_Type_System_String_System_Boolean_System_Nullable_DiskCardGame_AscensionChallenge__
+  commentId: M:InscryptionAPI.Regions.RegionManager.NewFinalRegion(System.String,DiskCardGame.Opponent.Type,System.String,System.Boolean,System.Nullable{DiskCardGame.AscensionChallenge})
+  name.vb: NewFinalRegion(String, Type, String, Boolean, AscensionChallenge?)
+  fullName: InscryptionAPI.Regions.RegionManager.NewFinalRegion(string, DiskCardGame.Opponent.Type, string, bool, DiskCardGame.AscensionChallenge?)
+  fullName.vb: InscryptionAPI.Regions.RegionManager.NewFinalRegion(String, DiskCardGame.Opponent.Type, String, Boolean, DiskCardGame.AscensionChallenge?)
+  nameWithType: RegionManager.NewFinalRegion(string, Opponent.Type, string, bool, AscensionChallenge?)
+  nameWithType.vb: RegionManager.NewFinalRegion(String, Opponent.Type, String, Boolean, AscensionChallenge?)
+- uid: InscryptionAPI.Regions.RegionManager.NewFinalRegion*
+  name: NewFinalRegion
+  href: api/InscryptionAPI.Regions.RegionManager.html#InscryptionAPI_Regions_RegionManager_NewFinalRegion_
+  commentId: Overload:InscryptionAPI.Regions.RegionManager.NewFinalRegion
+  isSpec: "True"
+  fullName: InscryptionAPI.Regions.RegionManager.NewFinalRegion
+  nameWithType: RegionManager.NewFinalRegion
 - uid: InscryptionAPI.Regions.RegionManager.NewRegions
   name: NewRegions
   href: api/InscryptionAPI.Regions.RegionManager.html#InscryptionAPI_Regions_RegionManager_NewRegions
@@ -20184,6 +20306,54 @@ references:
   isSpec: "True"
   fullName: InscryptionAPI.Regions.RegionManager.SyncRegionList
   nameWithType: RegionManager.SyncRegionList
+- uid: InscryptionAPI.Regions.RegionManager.VanillaRegions
+  name: RegionManager.VanillaRegions
+  href: api/InscryptionAPI.Regions.RegionManager.VanillaRegions.html
+  commentId: T:InscryptionAPI.Regions.RegionManager.VanillaRegions
+  fullName: InscryptionAPI.Regions.RegionManager.VanillaRegions
+  nameWithType: RegionManager.VanillaRegions
+- uid: InscryptionAPI.Regions.RegionManager.VanillaRegions.Alpine
+  name: Alpine
+  href: api/InscryptionAPI.Regions.RegionManager.VanillaRegions.html#InscryptionAPI_Regions_RegionManager_VanillaRegions_Alpine
+  commentId: F:InscryptionAPI.Regions.RegionManager.VanillaRegions.Alpine
+  fullName: InscryptionAPI.Regions.RegionManager.VanillaRegions.Alpine
+  nameWithType: RegionManager.VanillaRegions.Alpine
+- uid: InscryptionAPI.Regions.RegionManager.VanillaRegions.Forest
+  name: Forest
+  href: api/InscryptionAPI.Regions.RegionManager.VanillaRegions.html#InscryptionAPI_Regions_RegionManager_VanillaRegions_Forest
+  commentId: F:InscryptionAPI.Regions.RegionManager.VanillaRegions.Forest
+  fullName: InscryptionAPI.Regions.RegionManager.VanillaRegions.Forest
+  nameWithType: RegionManager.VanillaRegions.Forest
+- uid: InscryptionAPI.Regions.RegionManager.VanillaRegions.Midnight
+  name: Midnight
+  href: api/InscryptionAPI.Regions.RegionManager.VanillaRegions.html#InscryptionAPI_Regions_RegionManager_VanillaRegions_Midnight
+  commentId: F:InscryptionAPI.Regions.RegionManager.VanillaRegions.Midnight
+  fullName: InscryptionAPI.Regions.RegionManager.VanillaRegions.Midnight
+  nameWithType: RegionManager.VanillaRegions.Midnight
+- uid: InscryptionAPI.Regions.RegionManager.VanillaRegions.Midnight_Ascension
+  name: Midnight_Ascension
+  href: api/InscryptionAPI.Regions.RegionManager.VanillaRegions.html#InscryptionAPI_Regions_RegionManager_VanillaRegions_Midnight_Ascension
+  commentId: F:InscryptionAPI.Regions.RegionManager.VanillaRegions.Midnight_Ascension
+  fullName: InscryptionAPI.Regions.RegionManager.VanillaRegions.Midnight_Ascension
+  nameWithType: RegionManager.VanillaRegions.Midnight_Ascension
+- uid: InscryptionAPI.Regions.RegionManager.VanillaRegions.Pirateville
+  name: Pirateville
+  href: api/InscryptionAPI.Regions.RegionManager.VanillaRegions.html#InscryptionAPI_Regions_RegionManager_VanillaRegions_Pirateville
+  commentId: F:InscryptionAPI.Regions.RegionManager.VanillaRegions.Pirateville
+  fullName: InscryptionAPI.Regions.RegionManager.VanillaRegions.Pirateville
+  nameWithType: RegionManager.VanillaRegions.Pirateville
+- uid: InscryptionAPI.Regions.RegionManager.VanillaRegions.TEST_PART3
+  name: TEST_PART3
+  href: api/InscryptionAPI.Regions.RegionManager.VanillaRegions.html#InscryptionAPI_Regions_RegionManager_VanillaRegions_TEST_PART3
+  commentId: F:InscryptionAPI.Regions.RegionManager.VanillaRegions.TEST_PART3
+  fullName: InscryptionAPI.Regions.RegionManager.VanillaRegions.TEST_PART3
+  nameWithType: RegionManager.VanillaRegions.TEST_PART3
+- uid: InscryptionAPI.Regions.RegionManager.VanillaRegions.Wetlands
+  name: Wetlands
+  href: api/InscryptionAPI.Regions.RegionManager.VanillaRegions.html#InscryptionAPI_Regions_RegionManager_VanillaRegions_Wetlands
+  commentId: F:InscryptionAPI.Regions.RegionManager.VanillaRegions.Wetlands
+  fullName: InscryptionAPI.Regions.RegionManager.VanillaRegions.Wetlands
+  nameWithType: RegionManager.VanillaRegions.Wetlands
 - uid: InscryptionAPI.Resource
   name: InscryptionAPI.Resource
   href: api/InscryptionAPI.Resource.html
@@ -20196,6 +20366,24 @@ references:
   commentId: T:InscryptionAPI.Resource.ResourceBankManager
   fullName: InscryptionAPI.Resource.ResourceBankManager
   nameWithType: ResourceBankManager
+- uid: InscryptionAPI.Resource.ResourceBankManager.ABILITY_ICONS_PATH
+  name: ABILITY_ICONS_PATH
+  href: api/InscryptionAPI.Resource.ResourceBankManager.html#InscryptionAPI_Resource_ResourceBankManager_ABILITY_ICONS_PATH
+  commentId: F:InscryptionAPI.Resource.ResourceBankManager.ABILITY_ICONS_PATH
+  fullName: InscryptionAPI.Resource.ResourceBankManager.ABILITY_ICONS_PATH
+  nameWithType: ResourceBankManager.ABILITY_ICONS_PATH
+- uid: InscryptionAPI.Resource.ResourceBankManager.API_RESOURCES_SPRITES_PATH
+  name: API_RESOURCES_SPRITES_PATH
+  href: api/InscryptionAPI.Resource.ResourceBankManager.html#InscryptionAPI_Resource_ResourceBankManager_API_RESOURCES_SPRITES_PATH
+  commentId: F:InscryptionAPI.Resource.ResourceBankManager.API_RESOURCES_SPRITES_PATH
+  fullName: InscryptionAPI.Resource.ResourceBankManager.API_RESOURCES_SPRITES_PATH
+  nameWithType: ResourceBankManager.API_RESOURCES_SPRITES_PATH
+- uid: InscryptionAPI.Resource.ResourceBankManager.API_RESOURCES_TEXTURES_PATH
+  name: API_RESOURCES_TEXTURES_PATH
+  href: api/InscryptionAPI.Resource.ResourceBankManager.html#InscryptionAPI_Resource_ResourceBankManager_API_RESOURCES_TEXTURES_PATH
+  commentId: F:InscryptionAPI.Resource.ResourceBankManager.API_RESOURCES_TEXTURES_PATH
+  fullName: InscryptionAPI.Resource.ResourceBankManager.API_RESOURCES_TEXTURES_PATH
+  nameWithType: ResourceBankManager.API_RESOURCES_TEXTURES_PATH
 - uid: InscryptionAPI.Resource.ResourceBankManager.Add(System.String,ResourceBank.Resource,System.Boolean)
   name: Add(string, Resource, bool)
   href: api/InscryptionAPI.Resource.ResourceBankManager.html#InscryptionAPI_Resource_ResourceBankManager_Add_System_String_ResourceBank_Resource_System_Boolean_
@@ -20317,6 +20505,31 @@ references:
   isSpec: "True"
   fullName: InscryptionAPI.Resource.ResourceBankManager.AddScaleWeightPrefab
   nameWithType: ResourceBankManager.AddScaleWeightPrefab
+- uid: InscryptionAPI.Resource.ResourceBankManager.AddSharedModResource(System.String,System.String,UnityEngine.Sprite,System.Boolean)
+  name: AddSharedModResource(string, string, Sprite, bool)
+  href: api/InscryptionAPI.Resource.ResourceBankManager.html#InscryptionAPI_Resource_ResourceBankManager_AddSharedModResource_System_String_System_String_UnityEngine_Sprite_System_Boolean_
+  commentId: M:InscryptionAPI.Resource.ResourceBankManager.AddSharedModResource(System.String,System.String,UnityEngine.Sprite,System.Boolean)
+  name.vb: AddSharedModResource(String, String, Sprite, Boolean)
+  fullName: InscryptionAPI.Resource.ResourceBankManager.AddSharedModResource(string, string, UnityEngine.Sprite, bool)
+  fullName.vb: InscryptionAPI.Resource.ResourceBankManager.AddSharedModResource(String, String, UnityEngine.Sprite, Boolean)
+  nameWithType: ResourceBankManager.AddSharedModResource(string, string, Sprite, bool)
+  nameWithType.vb: ResourceBankManager.AddSharedModResource(String, String, Sprite, Boolean)
+- uid: InscryptionAPI.Resource.ResourceBankManager.AddSharedModResource(System.String,System.String,UnityEngine.Texture,System.Boolean)
+  name: AddSharedModResource(string, string, Texture, bool)
+  href: api/InscryptionAPI.Resource.ResourceBankManager.html#InscryptionAPI_Resource_ResourceBankManager_AddSharedModResource_System_String_System_String_UnityEngine_Texture_System_Boolean_
+  commentId: M:InscryptionAPI.Resource.ResourceBankManager.AddSharedModResource(System.String,System.String,UnityEngine.Texture,System.Boolean)
+  name.vb: AddSharedModResource(String, String, Texture, Boolean)
+  fullName: InscryptionAPI.Resource.ResourceBankManager.AddSharedModResource(string, string, UnityEngine.Texture, bool)
+  fullName.vb: InscryptionAPI.Resource.ResourceBankManager.AddSharedModResource(String, String, UnityEngine.Texture, Boolean)
+  nameWithType: ResourceBankManager.AddSharedModResource(string, string, Texture, bool)
+  nameWithType.vb: ResourceBankManager.AddSharedModResource(String, String, Texture, Boolean)
+- uid: InscryptionAPI.Resource.ResourceBankManager.AddSharedModResource*
+  name: AddSharedModResource
+  href: api/InscryptionAPI.Resource.ResourceBankManager.html#InscryptionAPI_Resource_ResourceBankManager_AddSharedModResource_
+  commentId: Overload:InscryptionAPI.Resource.ResourceBankManager.AddSharedModResource
+  isSpec: "True"
+  fullName: InscryptionAPI.Resource.ResourceBankManager.AddSharedModResource
+  nameWithType: ResourceBankManager.AddSharedModResource
 - uid: InscryptionAPI.Resource.ResourceBankManager.AddTableEffect(System.String,System.String,UnityEngine.GameObject,System.Boolean)
   name: AddTableEffect(string, string, GameObject, bool)
   href: api/InscryptionAPI.Resource.ResourceBankManager.html#InscryptionAPI_Resource_ResourceBankManager_AddTableEffect_System_String_System_String_UnityEngine_GameObject_System_Boolean_
@@ -20333,6 +20546,76 @@ references:
   isSpec: "True"
   fullName: InscryptionAPI.Resource.ResourceBankManager.AddTableEffect
   nameWithType: ResourceBankManager.AddTableEffect
+- uid: InscryptionAPI.Resource.ResourceBankManager.CARD_BATTLE_IDLE_EVENTS_PATH
+  name: CARD_BATTLE_IDLE_EVENTS_PATH
+  href: api/InscryptionAPI.Resource.ResourceBankManager.html#InscryptionAPI_Resource_ResourceBankManager_CARD_BATTLE_IDLE_EVENTS_PATH
+  commentId: F:InscryptionAPI.Resource.ResourceBankManager.CARD_BATTLE_IDLE_EVENTS_PATH
+  fullName: InscryptionAPI.Resource.ResourceBankManager.CARD_BATTLE_IDLE_EVENTS_PATH
+  nameWithType: ResourceBankManager.CARD_BATTLE_IDLE_EVENTS_PATH
+- uid: InscryptionAPI.Resource.ResourceBankManager.DECALS_PATH
+  name: DECALS_PATH
+  href: api/InscryptionAPI.Resource.ResourceBankManager.html#InscryptionAPI_Resource_ResourceBankManager_DECALS_PATH
+  commentId: F:InscryptionAPI.Resource.ResourceBankManager.DECALS_PATH
+  fullName: InscryptionAPI.Resource.ResourceBankManager.DECALS_PATH
+  nameWithType: ResourceBankManager.DECALS_PATH
+- uid: InscryptionAPI.Resource.ResourceBankManager.GetSharedModResourceSprite(System.String,System.String)
+  name: GetSharedModResourceSprite(string, string)
+  href: api/InscryptionAPI.Resource.ResourceBankManager.html#InscryptionAPI_Resource_ResourceBankManager_GetSharedModResourceSprite_System_String_System_String_
+  commentId: M:InscryptionAPI.Resource.ResourceBankManager.GetSharedModResourceSprite(System.String,System.String)
+  name.vb: GetSharedModResourceSprite(String, String)
+  fullName: InscryptionAPI.Resource.ResourceBankManager.GetSharedModResourceSprite(string, string)
+  fullName.vb: InscryptionAPI.Resource.ResourceBankManager.GetSharedModResourceSprite(String, String)
+  nameWithType: ResourceBankManager.GetSharedModResourceSprite(string, string)
+  nameWithType.vb: ResourceBankManager.GetSharedModResourceSprite(String, String)
+- uid: InscryptionAPI.Resource.ResourceBankManager.GetSharedModResourceSprite*
+  name: GetSharedModResourceSprite
+  href: api/InscryptionAPI.Resource.ResourceBankManager.html#InscryptionAPI_Resource_ResourceBankManager_GetSharedModResourceSprite_
+  commentId: Overload:InscryptionAPI.Resource.ResourceBankManager.GetSharedModResourceSprite
+  isSpec: "True"
+  fullName: InscryptionAPI.Resource.ResourceBankManager.GetSharedModResourceSprite
+  nameWithType: ResourceBankManager.GetSharedModResourceSprite
+- uid: InscryptionAPI.Resource.ResourceBankManager.GetSharedModResourceTexture(System.String,System.String)
+  name: GetSharedModResourceTexture(string, string)
+  href: api/InscryptionAPI.Resource.ResourceBankManager.html#InscryptionAPI_Resource_ResourceBankManager_GetSharedModResourceTexture_System_String_System_String_
+  commentId: M:InscryptionAPI.Resource.ResourceBankManager.GetSharedModResourceTexture(System.String,System.String)
+  name.vb: GetSharedModResourceTexture(String, String)
+  fullName: InscryptionAPI.Resource.ResourceBankManager.GetSharedModResourceTexture(string, string)
+  fullName.vb: InscryptionAPI.Resource.ResourceBankManager.GetSharedModResourceTexture(String, String)
+  nameWithType: ResourceBankManager.GetSharedModResourceTexture(string, string)
+  nameWithType.vb: ResourceBankManager.GetSharedModResourceTexture(String, String)
+- uid: InscryptionAPI.Resource.ResourceBankManager.GetSharedModResourceTexture*
+  name: GetSharedModResourceTexture
+  href: api/InscryptionAPI.Resource.ResourceBankManager.html#InscryptionAPI_Resource_ResourceBankManager_GetSharedModResourceTexture_
+  commentId: Overload:InscryptionAPI.Resource.ResourceBankManager.GetSharedModResourceTexture
+  isSpec: "True"
+  fullName: InscryptionAPI.Resource.ResourceBankManager.GetSharedModResourceTexture
+  nameWithType: ResourceBankManager.GetSharedModResourceTexture
+- uid: InscryptionAPI.Resource.ResourceBankManager.GetVanillaDecal(InscryptionAPI.Resource.ResourceBankManager.VanillaDecal)
+  name: GetVanillaDecal(VanillaDecal)
+  href: api/InscryptionAPI.Resource.ResourceBankManager.html#InscryptionAPI_Resource_ResourceBankManager_GetVanillaDecal_InscryptionAPI_Resource_ResourceBankManager_VanillaDecal_
+  commentId: M:InscryptionAPI.Resource.ResourceBankManager.GetVanillaDecal(InscryptionAPI.Resource.ResourceBankManager.VanillaDecal)
+  fullName: InscryptionAPI.Resource.ResourceBankManager.GetVanillaDecal(InscryptionAPI.Resource.ResourceBankManager.VanillaDecal)
+  nameWithType: ResourceBankManager.GetVanillaDecal(ResourceBankManager.VanillaDecal)
+- uid: InscryptionAPI.Resource.ResourceBankManager.GetVanillaDecal*
+  name: GetVanillaDecal
+  href: api/InscryptionAPI.Resource.ResourceBankManager.html#InscryptionAPI_Resource_ResourceBankManager_GetVanillaDecal_
+  commentId: Overload:InscryptionAPI.Resource.ResourceBankManager.GetVanillaDecal
+  isSpec: "True"
+  fullName: InscryptionAPI.Resource.ResourceBankManager.GetVanillaDecal
+  nameWithType: ResourceBankManager.GetVanillaDecal
+- uid: InscryptionAPI.Resource.ResourceBankManager.GetVanillaScaleWeight(InscryptionAPI.Resource.ResourceBankManager.VanillaScaleWeight)
+  name: GetVanillaScaleWeight(VanillaScaleWeight)
+  href: api/InscryptionAPI.Resource.ResourceBankManager.html#InscryptionAPI_Resource_ResourceBankManager_GetVanillaScaleWeight_InscryptionAPI_Resource_ResourceBankManager_VanillaScaleWeight_
+  commentId: M:InscryptionAPI.Resource.ResourceBankManager.GetVanillaScaleWeight(InscryptionAPI.Resource.ResourceBankManager.VanillaScaleWeight)
+  fullName: InscryptionAPI.Resource.ResourceBankManager.GetVanillaScaleWeight(InscryptionAPI.Resource.ResourceBankManager.VanillaScaleWeight)
+  nameWithType: ResourceBankManager.GetVanillaScaleWeight(ResourceBankManager.VanillaScaleWeight)
+- uid: InscryptionAPI.Resource.ResourceBankManager.GetVanillaScaleWeight*
+  name: GetVanillaScaleWeight
+  href: api/InscryptionAPI.Resource.ResourceBankManager.html#InscryptionAPI_Resource_ResourceBankManager_GetVanillaScaleWeight_
+  commentId: Overload:InscryptionAPI.Resource.ResourceBankManager.GetVanillaScaleWeight
+  isSpec: "True"
+  fullName: InscryptionAPI.Resource.ResourceBankManager.GetVanillaScaleWeight
+  nameWithType: ResourceBankManager.GetVanillaScaleWeight
 - uid: InscryptionAPI.Resource.ResourceBankManager.ResourceData
   name: ResourceBankManager.ResourceData
   href: api/InscryptionAPI.Resource.ResourceBankManager.ResourceData.html
@@ -20357,6 +20640,198 @@ references:
   commentId: F:InscryptionAPI.Resource.ResourceBankManager.ResourceData.Resource
   fullName: InscryptionAPI.Resource.ResourceBankManager.ResourceData.Resource
   nameWithType: ResourceBankManager.ResourceData.Resource
+- uid: InscryptionAPI.Resource.ResourceBankManager.SCALE_WEIGHT_PATH
+  name: SCALE_WEIGHT_PATH
+  href: api/InscryptionAPI.Resource.ResourceBankManager.html#InscryptionAPI_Resource_ResourceBankManager_SCALE_WEIGHT_PATH
+  commentId: F:InscryptionAPI.Resource.ResourceBankManager.SCALE_WEIGHT_PATH
+  fullName: InscryptionAPI.Resource.ResourceBankManager.SCALE_WEIGHT_PATH
+  nameWithType: ResourceBankManager.SCALE_WEIGHT_PATH
+- uid: InscryptionAPI.Resource.ResourceBankManager.TABLE_EFFECTS_PATH
+  name: TABLE_EFFECTS_PATH
+  href: api/InscryptionAPI.Resource.ResourceBankManager.html#InscryptionAPI_Resource_ResourceBankManager_TABLE_EFFECTS_PATH
+  commentId: F:InscryptionAPI.Resource.ResourceBankManager.TABLE_EFFECTS_PATH
+  fullName: InscryptionAPI.Resource.ResourceBankManager.TABLE_EFFECTS_PATH
+  nameWithType: ResourceBankManager.TABLE_EFFECTS_PATH
+- uid: InscryptionAPI.Resource.ResourceBankManager.VanillaDecal
+  name: ResourceBankManager.VanillaDecal
+  href: api/InscryptionAPI.Resource.ResourceBankManager.VanillaDecal.html
+  commentId: T:InscryptionAPI.Resource.ResourceBankManager.VanillaDecal
+  fullName: InscryptionAPI.Resource.ResourceBankManager.VanillaDecal
+  nameWithType: ResourceBankManager.VanillaDecal
+- uid: InscryptionAPI.Resource.ResourceBankManager.VanillaDecal.Blood_1
+  name: Blood_1
+  href: api/InscryptionAPI.Resource.ResourceBankManager.VanillaDecal.html#InscryptionAPI_Resource_ResourceBankManager_VanillaDecal_Blood_1
+  commentId: F:InscryptionAPI.Resource.ResourceBankManager.VanillaDecal.Blood_1
+  fullName: InscryptionAPI.Resource.ResourceBankManager.VanillaDecal.Blood_1
+  nameWithType: ResourceBankManager.VanillaDecal.Blood_1
+- uid: InscryptionAPI.Resource.ResourceBankManager.VanillaDecal.Blood_2
+  name: Blood_2
+  href: api/InscryptionAPI.Resource.ResourceBankManager.VanillaDecal.html#InscryptionAPI_Resource_ResourceBankManager_VanillaDecal_Blood_2
+  commentId: F:InscryptionAPI.Resource.ResourceBankManager.VanillaDecal.Blood_2
+  fullName: InscryptionAPI.Resource.ResourceBankManager.VanillaDecal.Blood_2
+  nameWithType: ResourceBankManager.VanillaDecal.Blood_2
+- uid: InscryptionAPI.Resource.ResourceBankManager.VanillaDecal.Blood_3
+  name: Blood_3
+  href: api/InscryptionAPI.Resource.ResourceBankManager.VanillaDecal.html#InscryptionAPI_Resource_ResourceBankManager_VanillaDecal_Blood_3
+  commentId: F:InscryptionAPI.Resource.ResourceBankManager.VanillaDecal.Blood_3
+  fullName: InscryptionAPI.Resource.ResourceBankManager.VanillaDecal.Blood_3
+  nameWithType: ResourceBankManager.VanillaDecal.Blood_3
+- uid: InscryptionAPI.Resource.ResourceBankManager.VanillaDecal.Blood_4
+  name: Blood_4
+  href: api/InscryptionAPI.Resource.ResourceBankManager.VanillaDecal.html#InscryptionAPI_Resource_ResourceBankManager_VanillaDecal_Blood_4
+  commentId: F:InscryptionAPI.Resource.ResourceBankManager.VanillaDecal.Blood_4
+  fullName: InscryptionAPI.Resource.ResourceBankManager.VanillaDecal.Blood_4
+  nameWithType: ResourceBankManager.VanillaDecal.Blood_4
+- uid: InscryptionAPI.Resource.ResourceBankManager.VanillaDecal.Child
+  name: Child
+  href: api/InscryptionAPI.Resource.ResourceBankManager.VanillaDecal.html#InscryptionAPI_Resource_ResourceBankManager_VanillaDecal_Child
+  commentId: F:InscryptionAPI.Resource.ResourceBankManager.VanillaDecal.Child
+  fullName: InscryptionAPI.Resource.ResourceBankManager.VanillaDecal.Child
+  nameWithType: ResourceBankManager.VanillaDecal.Child
+- uid: InscryptionAPI.Resource.ResourceBankManager.VanillaDecal.Fungus
+  name: Fungus
+  href: api/InscryptionAPI.Resource.ResourceBankManager.VanillaDecal.html#InscryptionAPI_Resource_ResourceBankManager_VanillaDecal_Fungus
+  commentId: F:InscryptionAPI.Resource.ResourceBankManager.VanillaDecal.Fungus
+  fullName: InscryptionAPI.Resource.ResourceBankManager.VanillaDecal.Fungus
+  nameWithType: ResourceBankManager.VanillaDecal.Fungus
+- uid: InscryptionAPI.Resource.ResourceBankManager.VanillaDecal.Paint_1
+  name: Paint_1
+  href: api/InscryptionAPI.Resource.ResourceBankManager.VanillaDecal.html#InscryptionAPI_Resource_ResourceBankManager_VanillaDecal_Paint_1
+  commentId: F:InscryptionAPI.Resource.ResourceBankManager.VanillaDecal.Paint_1
+  fullName: InscryptionAPI.Resource.ResourceBankManager.VanillaDecal.Paint_1
+  nameWithType: ResourceBankManager.VanillaDecal.Paint_1
+- uid: InscryptionAPI.Resource.ResourceBankManager.VanillaDecal.Paint_2
+  name: Paint_2
+  href: api/InscryptionAPI.Resource.ResourceBankManager.VanillaDecal.html#InscryptionAPI_Resource_ResourceBankManager_VanillaDecal_Paint_2
+  commentId: F:InscryptionAPI.Resource.ResourceBankManager.VanillaDecal.Paint_2
+  fullName: InscryptionAPI.Resource.ResourceBankManager.VanillaDecal.Paint_2
+  nameWithType: ResourceBankManager.VanillaDecal.Paint_2
+- uid: InscryptionAPI.Resource.ResourceBankManager.VanillaDecal.Paint_3
+  name: Paint_3
+  href: api/InscryptionAPI.Resource.ResourceBankManager.VanillaDecal.html#InscryptionAPI_Resource_ResourceBankManager_VanillaDecal_Paint_3
+  commentId: F:InscryptionAPI.Resource.ResourceBankManager.VanillaDecal.Paint_3
+  fullName: InscryptionAPI.Resource.ResourceBankManager.VanillaDecal.Paint_3
+  nameWithType: ResourceBankManager.VanillaDecal.Paint_3
+- uid: InscryptionAPI.Resource.ResourceBankManager.VanillaDecal.Smoke
+  name: Smoke
+  href: api/InscryptionAPI.Resource.ResourceBankManager.VanillaDecal.html#InscryptionAPI_Resource_ResourceBankManager_VanillaDecal_Smoke
+  commentId: F:InscryptionAPI.Resource.ResourceBankManager.VanillaDecal.Smoke
+  fullName: InscryptionAPI.Resource.ResourceBankManager.VanillaDecal.Smoke
+  nameWithType: ResourceBankManager.VanillaDecal.Smoke
+- uid: InscryptionAPI.Resource.ResourceBankManager.VanillaDecal.Smoke_AbilityHole
+  name: Smoke_AbilityHole
+  href: api/InscryptionAPI.Resource.ResourceBankManager.VanillaDecal.html#InscryptionAPI_Resource_ResourceBankManager_VanillaDecal_Smoke_AbilityHole
+  commentId: F:InscryptionAPI.Resource.ResourceBankManager.VanillaDecal.Smoke_AbilityHole
+  fullName: InscryptionAPI.Resource.ResourceBankManager.VanillaDecal.Smoke_AbilityHole
+  nameWithType: ResourceBankManager.VanillaDecal.Smoke_AbilityHole
+- uid: InscryptionAPI.Resource.ResourceBankManager.VanillaDecal.Snelk_1
+  name: Snelk_1
+  href: api/InscryptionAPI.Resource.ResourceBankManager.VanillaDecal.html#InscryptionAPI_Resource_ResourceBankManager_VanillaDecal_Snelk_1
+  commentId: F:InscryptionAPI.Resource.ResourceBankManager.VanillaDecal.Snelk_1
+  fullName: InscryptionAPI.Resource.ResourceBankManager.VanillaDecal.Snelk_1
+  nameWithType: ResourceBankManager.VanillaDecal.Snelk_1
+- uid: InscryptionAPI.Resource.ResourceBankManager.VanillaDecal.Snelk_2
+  name: Snelk_2
+  href: api/InscryptionAPI.Resource.ResourceBankManager.VanillaDecal.html#InscryptionAPI_Resource_ResourceBankManager_VanillaDecal_Snelk_2
+  commentId: F:InscryptionAPI.Resource.ResourceBankManager.VanillaDecal.Snelk_2
+  fullName: InscryptionAPI.Resource.ResourceBankManager.VanillaDecal.Snelk_2
+  nameWithType: ResourceBankManager.VanillaDecal.Snelk_2
+- uid: InscryptionAPI.Resource.ResourceBankManager.VanillaDecal.Snelk_3
+  name: Snelk_3
+  href: api/InscryptionAPI.Resource.ResourceBankManager.VanillaDecal.html#InscryptionAPI_Resource_ResourceBankManager_VanillaDecal_Snelk_3
+  commentId: F:InscryptionAPI.Resource.ResourceBankManager.VanillaDecal.Snelk_3
+  fullName: InscryptionAPI.Resource.ResourceBankManager.VanillaDecal.Snelk_3
+  nameWithType: ResourceBankManager.VanillaDecal.Snelk_3
+- uid: InscryptionAPI.Resource.ResourceBankManager.VanillaDecal.Snelk_4
+  name: Snelk_4
+  href: api/InscryptionAPI.Resource.ResourceBankManager.VanillaDecal.html#InscryptionAPI_Resource_ResourceBankManager_VanillaDecal_Snelk_4
+  commentId: F:InscryptionAPI.Resource.ResourceBankManager.VanillaDecal.Snelk_4
+  fullName: InscryptionAPI.Resource.ResourceBankManager.VanillaDecal.Snelk_4
+  nameWithType: ResourceBankManager.VanillaDecal.Snelk_4
+- uid: InscryptionAPI.Resource.ResourceBankManager.VanillaDecal.Snelk_5
+  name: Snelk_5
+  href: api/InscryptionAPI.Resource.ResourceBankManager.VanillaDecal.html#InscryptionAPI_Resource_ResourceBankManager_VanillaDecal_Snelk_5
+  commentId: F:InscryptionAPI.Resource.ResourceBankManager.VanillaDecal.Snelk_5
+  fullName: InscryptionAPI.Resource.ResourceBankManager.VanillaDecal.Snelk_5
+  nameWithType: ResourceBankManager.VanillaDecal.Snelk_5
+- uid: InscryptionAPI.Resource.ResourceBankManager.VanillaDecal.Snelk_6
+  name: Snelk_6
+  href: api/InscryptionAPI.Resource.ResourceBankManager.VanillaDecal.html#InscryptionAPI_Resource_ResourceBankManager_VanillaDecal_Snelk_6
+  commentId: F:InscryptionAPI.Resource.ResourceBankManager.VanillaDecal.Snelk_6
+  fullName: InscryptionAPI.Resource.ResourceBankManager.VanillaDecal.Snelk_6
+  nameWithType: ResourceBankManager.VanillaDecal.Snelk_6
+- uid: InscryptionAPI.Resource.ResourceBankManager.VanillaDecal.Snelk_Main
+  name: Snelk_Main
+  href: api/InscryptionAPI.Resource.ResourceBankManager.VanillaDecal.html#InscryptionAPI_Resource_ResourceBankManager_VanillaDecal_Snelk_Main
+  commentId: F:InscryptionAPI.Resource.ResourceBankManager.VanillaDecal.Snelk_Main
+  fullName: InscryptionAPI.Resource.ResourceBankManager.VanillaDecal.Snelk_Main
+  nameWithType: ResourceBankManager.VanillaDecal.Snelk_Main
+- uid: InscryptionAPI.Resource.ResourceBankManager.VanillaDecal.Stitches
+  name: Stitches
+  href: api/InscryptionAPI.Resource.ResourceBankManager.VanillaDecal.html#InscryptionAPI_Resource_ResourceBankManager_VanillaDecal_Stitches
+  commentId: F:InscryptionAPI.Resource.ResourceBankManager.VanillaDecal.Stitches
+  fullName: InscryptionAPI.Resource.ResourceBankManager.VanillaDecal.Stitches
+  nameWithType: ResourceBankManager.VanillaDecal.Stitches
+- uid: InscryptionAPI.Resource.ResourceBankManager.VanillaScaleWeight
+  name: ResourceBankManager.VanillaScaleWeight
+  href: api/InscryptionAPI.Resource.ResourceBankManager.VanillaScaleWeight.html
+  commentId: T:InscryptionAPI.Resource.ResourceBankManager.VanillaScaleWeight
+  fullName: InscryptionAPI.Resource.ResourceBankManager.VanillaScaleWeight
+  nameWithType: ResourceBankManager.VanillaScaleWeight
+- uid: InscryptionAPI.Resource.ResourceBankManager.VanillaScaleWeight.Weight
+  name: Weight
+  href: api/InscryptionAPI.Resource.ResourceBankManager.VanillaScaleWeight.html#InscryptionAPI_Resource_ResourceBankManager_VanillaScaleWeight_Weight
+  commentId: F:InscryptionAPI.Resource.ResourceBankManager.VanillaScaleWeight.Weight
+  fullName: InscryptionAPI.Resource.ResourceBankManager.VanillaScaleWeight.Weight
+  nameWithType: ResourceBankManager.VanillaScaleWeight.Weight
+- uid: InscryptionAPI.Resource.ResourceBankManager.VanillaScaleWeight.Weight_Bolt
+  name: Weight_Bolt
+  href: api/InscryptionAPI.Resource.ResourceBankManager.VanillaScaleWeight.html#InscryptionAPI_Resource_ResourceBankManager_VanillaScaleWeight_Weight_Bolt
+  commentId: F:InscryptionAPI.Resource.ResourceBankManager.VanillaScaleWeight.Weight_Bolt
+  fullName: InscryptionAPI.Resource.ResourceBankManager.VanillaScaleWeight.Weight_Bolt
+  nameWithType: ResourceBankManager.VanillaScaleWeight.Weight_Bolt
+- uid: InscryptionAPI.Resource.ResourceBankManager.VanillaScaleWeight.Weight_DataFile_B
+  name: Weight_DataFile_B
+  href: api/InscryptionAPI.Resource.ResourceBankManager.VanillaScaleWeight.html#InscryptionAPI_Resource_ResourceBankManager_VanillaScaleWeight_Weight_DataFile_B
+  commentId: F:InscryptionAPI.Resource.ResourceBankManager.VanillaScaleWeight.Weight_DataFile_B
+  fullName: InscryptionAPI.Resource.ResourceBankManager.VanillaScaleWeight.Weight_DataFile_B
+  nameWithType: ResourceBankManager.VanillaScaleWeight.Weight_DataFile_B
+- uid: InscryptionAPI.Resource.ResourceBankManager.VanillaScaleWeight.Weight_DataFile_GB
+  name: Weight_DataFile_GB
+  href: api/InscryptionAPI.Resource.ResourceBankManager.VanillaScaleWeight.html#InscryptionAPI_Resource_ResourceBankManager_VanillaScaleWeight_Weight_DataFile_GB
+  commentId: F:InscryptionAPI.Resource.ResourceBankManager.VanillaScaleWeight.Weight_DataFile_GB
+  fullName: InscryptionAPI.Resource.ResourceBankManager.VanillaScaleWeight.Weight_DataFile_GB
+  nameWithType: ResourceBankManager.VanillaScaleWeight.Weight_DataFile_GB
+- uid: InscryptionAPI.Resource.ResourceBankManager.VanillaScaleWeight.Weight_DataFile_KB
+  name: Weight_DataFile_KB
+  href: api/InscryptionAPI.Resource.ResourceBankManager.VanillaScaleWeight.html#InscryptionAPI_Resource_ResourceBankManager_VanillaScaleWeight_Weight_DataFile_KB
+  commentId: F:InscryptionAPI.Resource.ResourceBankManager.VanillaScaleWeight.Weight_DataFile_KB
+  fullName: InscryptionAPI.Resource.ResourceBankManager.VanillaScaleWeight.Weight_DataFile_KB
+  nameWithType: ResourceBankManager.VanillaScaleWeight.Weight_DataFile_KB
+- uid: InscryptionAPI.Resource.ResourceBankManager.VanillaScaleWeight.Weight_DataFile_MB
+  name: Weight_DataFile_MB
+  href: api/InscryptionAPI.Resource.ResourceBankManager.VanillaScaleWeight.html#InscryptionAPI_Resource_ResourceBankManager_VanillaScaleWeight_Weight_DataFile_MB
+  commentId: F:InscryptionAPI.Resource.ResourceBankManager.VanillaScaleWeight.Weight_DataFile_MB
+  fullName: InscryptionAPI.Resource.ResourceBankManager.VanillaScaleWeight.Weight_DataFile_MB
+  nameWithType: ResourceBankManager.VanillaScaleWeight.Weight_DataFile_MB
+- uid: InscryptionAPI.Resource.ResourceBankManager.VanillaScaleWeight.Weight_EyeBall
+  name: Weight_EyeBall
+  href: api/InscryptionAPI.Resource.ResourceBankManager.VanillaScaleWeight.html#InscryptionAPI_Resource_ResourceBankManager_VanillaScaleWeight_Weight_EyeBall
+  commentId: F:InscryptionAPI.Resource.ResourceBankManager.VanillaScaleWeight.Weight_EyeBall
+  fullName: InscryptionAPI.Resource.ResourceBankManager.VanillaScaleWeight.Weight_EyeBall
+  nameWithType: ResourceBankManager.VanillaScaleWeight.Weight_EyeBall
+- uid: InscryptionAPI.Resource.ResourceBankManager.VanillaScaleWeight.Weight_RealTooth
+  name: Weight_RealTooth
+  href: api/InscryptionAPI.Resource.ResourceBankManager.VanillaScaleWeight.html#InscryptionAPI_Resource_ResourceBankManager_VanillaScaleWeight_Weight_RealTooth
+  commentId: F:InscryptionAPI.Resource.ResourceBankManager.VanillaScaleWeight.Weight_RealTooth
+  fullName: InscryptionAPI.Resource.ResourceBankManager.VanillaScaleWeight.Weight_RealTooth
+  nameWithType: ResourceBankManager.VanillaScaleWeight.Weight_RealTooth
+- uid: InscryptionAPI.Resource.ResourceBankManager.VanillaScaleWeight.Weight_Skull
+  name: Weight_Skull
+  href: api/InscryptionAPI.Resource.ResourceBankManager.VanillaScaleWeight.html#InscryptionAPI_Resource_ResourceBankManager_VanillaScaleWeight_Weight_Skull
+  commentId: F:InscryptionAPI.Resource.ResourceBankManager.VanillaScaleWeight.Weight_Skull
+  fullName: InscryptionAPI.Resource.ResourceBankManager.VanillaScaleWeight.Weight_Skull
+  nameWithType: ResourceBankManager.VanillaScaleWeight.Weight_Skull
 - uid: InscryptionAPI.RuleBook
   name: InscryptionAPI.RuleBook
   href: api/InscryptionAPI.RuleBook.html

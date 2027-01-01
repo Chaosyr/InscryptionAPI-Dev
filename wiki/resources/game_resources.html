@@ -1,0 +1,1443 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+
+
+    <title>Unity Game Resources | InscryptionAPI </title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="title" content="Unity Game Resources | InscryptionAPI ">
+
+
+
+    <!-- Open Graph / Discord Embeds -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="InscryptionAPI">
+    <meta property="og:title" content="Unity Game Resources">
+
+
+
+    <meta property="og:image" content="https://Chaosyr.github.io/InscryptionAPI-Dev/DiscordIcon.png">
+
+    <!-- Twitter / Large Preview -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Unity Game Resources">
+
+
+
+    <meta name="twitter:image" content="https://Chaosyr.github.io/InscryptionAPI-Dev/DiscordIcon.png">
+
+    <link rel="icon" href="../../images/favicon.ico">
+    <link rel="stylesheet" href="../../public/docfx.min.css">
+    <link rel="stylesheet" href="../../public/main.css">
+
+    <meta name="docfx:navrel" content="../../toc.html">
+    <meta name="docfx:tocrel" content="../toc.html">
+
+
+    <meta name="docfx:rel" content="../../">
+
+
+
+    <meta name="docfx:docurl" content="https://github.com/InscryptionModding/InscryptionAPI/blob/main/docs/wiki/resources/game_resources.md/#L1">
+
+    <meta name="loc:inThisArticle" content="In this article">
+    <meta name="loc:searchResultsCount" content="{count} results for &quot;{query}&quot;">
+    <meta name="loc:searchNoResults" content="No results for &quot;{query}&quot;">
+    <meta name="loc:tocFilter" content="Filter by title">
+    <meta name="loc:nextArticle" content="Next">
+    <meta name="loc:prevArticle" content="Previous">
+    <meta name="loc:themeLight" content="Light">
+    <meta name="loc:themeDark" content="Dark">
+    <meta name="loc:themeAuto" content="Auto">
+    <meta name="loc:changeTheme" content="Change theme">
+    <meta name="loc:copy" content="Copy">
+    <meta name="loc:downloadPdf" content="Download PDF">
+
+    <script type="module" src="./../../public/docfx.min.js"></script>
+
+    <script>
+        const theme = localStorage.getItem('theme') || 'auto';
+
+        document.documentElement.setAttribute(
+            'data-bs-theme',
+            theme === 'auto'
+                ? (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light')
+                : theme
+        );
+    </script>
+
+    <script>
+        const root = document.documentElement;
+
+        const availableFonts = [
+            'dpcomic',
+            'daggersquare',
+            'garbageschrift',
+            'heavyweight',
+            'marksman',
+            'pony-island',
+            'portmanteau',
+            'comic-sans',
+            'sans-serif',
+            'monospace',
+            'system',
+            'custom'
+        ];
+
+        const documentFont = localStorage.getItem('docfx-document-font') || 'dpcomic';
+        const codeFont = localStorage.getItem('docfx-code-font') || 'dpcomic';
+
+        root.setAttribute(
+            'data-document-font',
+            availableFonts.includes(documentFont) ? documentFont : 'dpcomic'
+        );
+
+        root.setAttribute(
+            'data-code-font',
+            availableFonts.includes(codeFont) ? codeFont : 'dpcomic'
+        );
+
+        function restoreCustomFont(type) {
+            const font = localStorage.getItem(`docfx-${type}-font-custom`);
+
+            if (font && font.trim()) {
+                root.style.setProperty(
+                    `--${type}-font`,
+                    `${JSON.stringify(font.trim())}, system-ui, sans-serif`
+                );
+            }
+        }
+
+        if (documentFont === 'custom') {
+            restoreCustomFont('document');
+        }
+
+        if (codeFont === 'custom') {
+            restoreCustomFont('code');
+        }
+    </script>
+
+</head>
+
+<body class="tex2jax_ignore" data-layout="" data-yaml-mime="">
+    <header class="bg-body border-bottom">
+        <nav id="autocollapse" class="navbar navbar-expand-md" role="navigation">
+            <div class="container-xxl flex-nowrap">
+                <a class="navbar-brand" href="../../index.html">
+                    <img id="logo" class="svg" src="../../images/logo.svg" alt="Inscryption Modding Wiki">
+                    Inscryption Modding Wiki
+                </a>
+
+                <button class="btn btn-lg d-md-none border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navpanel" aria-controls="navpanel" aria-expanded="true" aria-label="Hide expanded navbar">
+                    <span class="navbar-toggle-label">Hide Expanded Navbar</span>
+                </button>
+
+                <div class="collapse navbar-collapse show" id="navpanel">
+                    <div id="navbar">
+                        <form class="search" role="search" id="search">
+                            <i class="bi bi-search"></i>
+                            <input class="form-control" id="search-query" type="search" disabled placeholder="Search" autocomplete="off" aria-label="Search">
+                        </form>
+
+                        <div class="navbar-settings">
+                            <div class="dropdown font-settings-menu">
+                                <button class="btn btn-outline-secondary border-0" type="button" id="font-settings-toggle" data-bs-toggle="dropdown" data-bs-auto-close="outside" aria-expanded="false" aria-label="Font settings" title="Font settings">
+                                    <i class="bi bi-gear"></i>
+                                </button>
+
+                                <div class="dropdown-menu dropdown-menu-end p-3 font-settings-panel" aria-labelledby="font-settings-toggle">
+                                    <button type="button" id="reset-settings" class="btn btn-outline-danger w-100">
+                                        <i class="bi bi-arrow-counterclockwise"></i>
+                                        Reset Settings
+                                    </button>
+
+                                    <hr>
+
+                                    <h6 class="dropdown-header">Font Settings</h6>
+
+                                    <div class="mb-3">
+                                        <label for="document-font-selector" class="form-label">
+                                            Document Font
+                                        </label>
+
+                                        <select id="document-font-selector" class="form-select">
+                                            <option value="dpcomic">DPComic</option>
+                                            <option value="daggersquare">Daggersquare</option>
+                                            <option value="garbageschrift">Garbageschrift</option>
+                                            <option value="heavyweight">Heavyweight</option>
+                                            <option value="marksman">Marksman</option>
+                                            <option value="pony-island">Pony Island</option>
+                                            <option value="portmanteau">Portmanteau</option>
+                                            <option value="comic-sans">Comic Sans (Dyslexia)</option>
+                                            <option value="sans-serif">Sans Serif</option>
+                                            <option value="monospace">Monospace</option>
+                                            <option value="system">System</option>
+                                            <option value="custom">Custom...</option>
+                                        </select>
+
+                                        <input id="document-font-custom" class="form-control mt-2" type="text" placeholder="Installed font name" autocomplete="off" hidden>
+                                    </div>
+
+                                    <div>
+                                        <label for="code-font-selector" class="form-label">
+                                            Code Font
+                                        </label>
+
+                                        <select id="code-font-selector" class="form-select">
+                                            <option value="dpcomic">DPComic</option>
+                                            <option value="daggersquare">Daggersquare</option>
+                                            <option value="garbageschrift">Garbageschrift</option>
+                                            <option value="heavyweight">Heavyweight</option>
+                                            <option value="marksman">Marksman</option>
+                                            <option value="pony-island">Pony Island</option>
+                                            <option value="portmanteau">Portmanteau</option>
+                                            <option value="comic-sans">Comic Sans (Dyslexia)</option>
+                                            <option value="sans-serif">Sans Serif</option>
+                                            <option value="monospace">Monospace</option>
+                                            <option value="system">System</option>
+                                            <option value="custom">Custom...</option>
+                                        </select>
+
+                                        <input id="code-font-custom" class="form-control mt-2" type="text" placeholder="Installed font name" autocomplete="off" hidden>
+                                    </div>
+
+                                    <hr>
+
+                                    <h6 class="dropdown-header">Reading Layout</h6>
+
+                                    <div class="mb-3">
+                                        <label for="document-font-size" class="form-label">
+                                            Document Font Size
+                                            <output id="document-font-size-value">18px</output>
+                                        </label>
+
+                                        <input id="document-font-size" class="form-range" type="range" min="12" max="32" step="1" value="18">
+                                    </div>
+
+                                    <div class="mb-3">
+                                        <label for="document-line-height" class="form-label">
+                                            Document Line Height
+                                            <output id="document-line-height-value">1.5</output>
+                                        </label>
+
+                                        <input id="document-line-height" class="form-range" type="range" min="1" max="2.5" step="0.1" value="1.5">
+                                    </div>
+
+                                    <div class="mb-3">
+                                        <label for="document-letter-spacing" class="form-label">
+                                            Document Letter Spacing
+                                            <output id="document-letter-spacing-value">0px</output>
+                                        </label>
+                                        <input type="range" id="document-letter-spacing" class="form-range" min="-5" max="10" step="0.1" value="0">
+                                    </div>
+
+                                    <div class="mb-3">
+                                        <label for="document-word-spacing" class="form-label">
+                                            Document Word Spacing
+                                            <output id="document-word-spacing-value">0px</output>
+                                        </label>
+                                        <input type="range" id="document-word-spacing" class="form-range" min="-5" max="20" step="0.1" value="0">
+                                    </div>
+
+                                    <div class="mb-3">
+                                        <label for="code-font-size" class="form-label">
+                                            Code Font Size
+                                            <output id="code-font-size-value">16px</output>
+                                        </label>
+
+                                        <input id="code-font-size" class="form-range" type="range" min="10" max="28" step="1" value="16">
+                                    </div>
+
+                                    <div>
+                                        <label for="code-line-height" class="form-label">
+                                            Code Line Height
+                                            <output id="code-line-height-value">1.4</output>
+                                        </label>
+
+                                        <input id="code-line-height" class="form-range" type="range" min="1" max="2.5" step="0.1" value="1.4">
+                                    </div>
+
+                                    <div class="mb-3">
+                                        <label for="code-letter-spacing" class="form-label">
+                                            Code Letter Spacing
+                                            <output id="code-letter-spacing-value">0px</output>
+                                        </label>
+                                        <input type="range" id="code-letter-spacing" class="form-range" min="-5" max="10" step="0.1" value="0">
+                                    </div>
+
+                                    <div class="mb-3">
+                                        <label for="code-word-spacing" class="form-label">
+                                            Code Word Spacing
+                                            <output id="code-word-spacing-value">0px</output>
+                                        </label>
+                                        <input type="range" id="code-word-spacing" class="form-range" min="-5" max="20" step="0.1" value="0">
+                                    </div>
+
+                                    <hr>
+
+                                    <h6 class="dropdown-header">Heading Layout</h6>
+
+                                    <div class="mb-3">
+                                        <label for="heading-line-height" class="form-label">
+                                            Heading Line Height
+                                            <output id="heading-line-height-value">1.2</output>
+                                        </label>
+
+                                        <input id="heading-line-height" class="form-range" type="range" min="1" max="2" step="0.1" value="1.2">
+                                    </div>
+
+                                    <div class="mb-3">
+                                        <label for="heading-letter-spacing" class="form-label">
+                                            Heading Letter Spacing
+                                            <output id="heading-letter-spacing-value">0px</output>
+                                        </label>
+
+                                        <input id="heading-letter-spacing" class="form-range" type="range" min="-5" max="20" step="0.1" value="0">
+                                    </div>
+
+                                    <div class="mb-3">
+                                        <label for="heading-word-spacing" class="form-label">
+                                            Heading Word Spacing
+                                            <output id="heading-word-spacing-value">0px</output>
+                                        </label>
+
+                                        <input id="heading-word-spacing" class="form-range" type="range" min="-5" max="20" step="0.1" value="0">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container-xxl">
+        <div class="toc-offcanvas">
+            <div class="offcanvas-md offcanvas-start" tabindex="-1" id="tocOffcanvas" aria-labelledby="tocOffcanvasLabel">
+                <div class="offcanvas-header">
+                    <h5 class="offcanvas-title" id="tocOffcanvasLabel">Table of Contents</h5>
+
+                    <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#tocOffcanvas" aria-label="Close"></button>
+                </div>
+
+                <div class="offcanvas-body">
+                    <nav class="toc" id="toc"></nav>
+                </div>
+            </div>
+        </div>
+
+        <div class="content">
+            <div class="actionbar">
+                <button class="btn btn-lg border-0 d-md-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#tocOffcanvas" aria-controls="tocOffcanvas" aria-expanded="false" aria-label="Show table of contents">
+                    <i class="bi bi-list"></i>
+                </button>
+
+            </div>
+
+            <article data-uid="">
+<h1 id="unity-game-resources">Unity Game Resources</h1>
+
+<p>Below you will find a collection of Unity resource files and their paths.
+In order to retrieve these for use in-game, you must use <code>ResourceBank.Get</code> with the correct object Type and file path.</p>
+<p>Examples:</p>
+<ul>
+<li><code>ResouceBank.Get&lt;GameObject&gt;(&quot;Prefabs/Cards/SpecificCardModels/SniperTargetIcon&quot;)</code></li>
+<li><code>ResouceBank.Get&lt;Texture2D&gt;(&quot;Art/Cards/AbilityIcons/ability_sharp&quot;)</code></li>
+</ul>
+<p>Note this list is not comprehensive of all game assets.</p>
+<h2 id="art">Art/</h2>
+<ul>
+<li>Cards/
+<ul>
+<li>AbilityIcons/
+<ul>
+<li>FillerAbilities/
+<ul>
+<li>ability_banding</li>
+<li>ability_filler</li>
+<li>ability_skulduggery</li>
+</ul>
+</li>
+<li>ability_evolve</li>
+<li>ability_evolve_1</li>
+<li>ability_evolve_2</li>
+<li>ability_evolve_3</li>
+<li>...</li>
+</ul>
+</li>
+</ul>
+</li>
+<li>BaseVariations/
+<ul>
+<li>card_empty_variation_1</li>
+<li>card_empty_variation_2</li>
+<li>card_empty_variation_3</li>
+</ul>
+</li>
+<li>BountyHunterPortraits/
+<ul>
+<li>bountyhunter_eyes_1</li>
+<li>bountyhunter_face_1</li>
+<li>bountyhunter_hat_1</li>
+<li>bountyhunter_mouth_1</li>
+<li>...</li>
+<li>bountyhunter_eyes_4</li>
+<li>bountyhunter_face_4</li>
+<li>bountyhunter_hat_4</li>
+<li>bountyhunter_mouth_4</li>
+</ul>
+</li>
+<li>BuildACardPortraits/
+<ul>
+<li>buildacard_bottom_1</li>
+<li>buildacard_face_1</li>
+<li>buildacard_top_1</li>
+<li>...</li>
+<li>buildacard_bottom_5</li>
+<li>buildacard_face_5</li>
+<li>buildacard_top_5</li>
+</ul>
+</li>
+<li>DeathcardPortraits/
+<ul>
+<li>deathcard_eyes_1</li>
+<li>deathcard_eyes_1_emission</li>
+<li>...</li>
+<li>deathcard_eyes_6</li>
+<li>deathcard_eyes_6_emission</li>
+<li>deathcard_head_chief</li>
+<li>deathcard_head_enchantress</li>
+<li>deathcard_head_gravedigger</li>
+<li>deathcard_head_prospector</li>
+<li>deathcard_head_robot</li>
+<li>deathcard_head_settlerman</li>
+<li>deathcard_head_settlerwoman</li>
+<li>deathcard_head_wildling</li>
+<li>deathcard_mouth_1</li>
+<li>...</li>
+<li>deathcard_mouth_6</li>
+</ul>
+</li>
+<li>Decals/
+<ul>
+<li>decal_blood_1</li>
+<li>...</li>
+<li>decal_blood_4</li>
+<li>decal_child</li>
+<li>decal_fungus</li>
+<li>decal_paint_1</li>
+<li>decal_paint_2</li>
+<li>decal_paint_3</li>
+<li>decal_smoke</li>
+<li>decal_smoke_abilityhole</li>
+<li>decal_snelk_1</li>
+<li>...</li>
+<li>decal_snelk_6</li>
+<li>decal_snelk_main</li>
+<li>decal_stitches</li>
+</ul>
+</li>
+<li>Effects/
+<ul>
+<li>AlarmLightCookie</li>
+<li>red</li>
+<li>Square_Black</li>
+<li>WavesTexture</li>
+<li>WavesTextureCube</li>
+<li>...</li>
+</ul>
+</li>
+<li>GrimoraPortraits/
+<ul>
+<li>...</li>
+</ul>
+</li>
+<li>Part 3 Portraits/
+<ul>
+<li>portrait_mycobot</li>
+<li>...</li>
+</ul>
+</li>
+<li>PixelPortraits/
+<ul>
+<li>pixelportrait_empty</li>
+<li>...</li>
+</ul>
+</li>
+<li>Portraits/
+<ul>
+<li>portrait_trap_closed</li>
+<li>...</li>
+</ul>
+</li>
+<li>RewardBacks/
+<ul>
+<li>card_rewardback_1blood</li>
+<li>card_rewardback_2blood</li>
+<li>card_rewardback_3blood</li>
+<li>card_rewardback_bird</li>
+<li>card_rewardback_bones</li>
+<li>card_rewardback_canine</li>
+<li>card_rewardback_hooved</li>
+<li>card_rewardback_insect</li>
+<li>card_rewardback_reptile</li>
+</ul>
+</li>
+<li>TribeIcons/
+<ul>
+<li>tribeicon_bird</li>
+<li>tribeicon_canine</li>
+<li>tribeicon_hooved</li>
+<li>tribeicon_insect</li>
+<li>tribeicon_reptile</li>
+</ul>
+</li>
+<li>Special/
+<ul>
+<li>ants_stat_icon</li>
+<li>bell_stat_icon</li>
+<li>bones_stat_icon</li>
+<li>card_split_bottom</li>
+<li>card_split_top</li>
+<li>cardsinhand_stat_icon</li>
+<li>Friend_Portrait_Placeholder</li>
+<li>mirror_stat_icon</li>
+<li>mole_real</li>
+<li>mummy_real</li>
+<li>sacrifices_stat_icon</li>
+<li>squid_title</li>
+<li>Static_Card_1</li>
+<li>Static_Sprite_1</li>
+<li>...</li>
+<li>Static_Card_4</li>
+<li>Static_Sprite_4</li>
+</ul>
+</li>
+<li>card_back</li>
+<li>card_back_deathcard</li>
+<li>card_back_rare</li>
+<li>card_back_squirrel</li>
+<li>card_back_submerge</li>
+<li>card_empty</li>
+<li>card_empty_giant</li>
+<li>card_empty_nostats</li>
+<li>card_empty_rare</li>
+<li>card_empty_rare_colored</li>
+<li>card_empty_sprite</li>
+<li>card_slot_left</li>
+<li>card_slot_mycologist_combine</li>
+<li>card_slot_right</li>
+<li>card_slot_tech</li>
+<li>card_terrain_empty</li>
+<li>...</li>
+<li>GBC/
+<ul>
+<li>Cards/
+<ul>
+<li>PixelRareCards/
+<ul>
+<li>pixel_card_empty_rare_zombie</li>
+<li>...</li>
+</ul>
+</li>
+<li>pixel_card_empty_deathcard</li>
+<li>pixel_card_empty_zombie</li>
+<li>pixel_card_submerge</li>
+<li>...</li>
+</ul>
+</li>
+<li>...</li>
+</ul>
+</li>
+<li>Materials/
+<ul>
+<li>Card_Rare</li>
+<li>GlitchOutline</li>
+<li>sprite_coloroverlay</li>
+<li>Static_Card</li>
+<li>...</li>
+</ul>
+</li>
+<li>RenderTexture/
+<ul>
+<li>CardsRender/
+<ul>
+<li>CardsRender</li>
+</ul>
+</li>
+<li>BookPageRender_P1</li>
+<li>BookPageRender_P2</li>
+<li>CanvasBossPainting</li>
+<li>CardsRender_Emission</li>
+<li>CardsRender_Emission_Grimora</li>
+<li>CardsRender_Emission_Live</li>
+<li>CardsRender_Grimora</li>
+<li>CardsRender_Live</li>
+<li>CardsRender_Live_Giant</li>
+<li>DamageGeneratorScreen</li>
+<li>FinalePainting</li>
+<li>HoloMapScreen</li>
+<li>MapMarkings</li>
+<li>OilPaintingRender</li>
+<li>P03Face</li>
+<li>Part3ScalesScreenRender</li>
+<li>PhotographerScreenshot</li>
+<li>RecycleMachineScreen</li>
+<li>ScannerPrinterScreen</li>
+<li>ScannerScreen</li>
+<li>SuspendedScreen</li>
+<li>TablePageRender</li>
+<li>UIRenderTexture</li>
+<li>VideoFootage</li>
+<li>VisionPainting</li>
+</ul>
+</li>
+<li>...</li>
+</ul>
+<h2 id="bluenoise64">Bluenoise64/</h2>
+<ul>
+<li>LDR_LLL1_0</li>
+<li>LDR_LLL1_1</li>
+<li>LDR_LLL1_2</li>
+<li>...</li>
+<li>LDR_LLL1_63</li>
+</ul>
+<h2 id="data">Data/</h2>
+<ul>
+<li>Ascension/
+<ul>
+<li>JournalEntries/
+<ul>
+<li>Entry13</li>
+<li>...</li>
+</ul>
+</li>
+<li>AscensionUnlocks</li>
+<li>...</li>
+</ul>
+</li>
+<li>AuthoredMapData/
+<ul>
+<li>LeshyGoodbyeNodes</li>
+<li>Tutorial2Nodes</li>
+<li>Tutorial3Nodes</li>
+<li>TutorialNodes</li>
+<li>TutorialScenery</li>
+</ul>
+</li>
+<li>Dialogue/
+<ul>
+<li>dialogue_data</li>
+</ul>
+</li>
+<li>EncounterBlueprints/
+<ul>
+<li>Finale/
+<ul>
+<li>Leshy_Goodbye</li>
+<li>Magnificus_WizardBattle</li>
+<li>...</li>
+</ul>
+</li>
+<li>Part1/
+<ul>
+<li>AnglerBossP1</li>
+<li>AnglerBossP2</li>
+<li>LeshyBossP1</li>
+<li>PirateSkullBossP1</li>
+<li>PirateSkullBossP2</li>
+<li>ProspectorBossP1</li>
+<li>ProspectorBossP2</li>
+<li>TrapperTraderBossP1</li>
+<li>...</li>
+</ul>
+</li>
+<li>Part2/
+<ul>
+<li>PixelLeshy_P1</li>
+<li>PixelLeshy_P2</li>
+<li>PixelP03_Finale</li>
+<li>PixelP03_P1</li>
+<li>...</li>
+</ul>
+</li>
+<li>Part3/
+<ul>
+<li>ArchivistBossP1</li>
+<li>ArchivistBossP2</li>
+<li>CanvasBossPX</li>
+<li>DamageRace_1</li>
+<li>MycologistsBossP1</li>
+<li>PhotographerBossP1</li>
+<li>PhotographerBossP2</li>
+<li>TelegrapherBossP1</li>
+<li>...</li>
+</ul>
+</li>
+</ul>
+</li>
+<li>Localization/
+<ul>
+<li>FontReplacementData</li>
+</ul>
+</li>
+<li>Map/
+<ul>
+<li>Regions/
+<ul>
+<li>!TEST_PART3</li>
+<li>Alpine</li>
+<li>Forest</li>
+<li>Midnight</li>
+<li>Midnight_Ascension</li>
+<li>Pirateville</li>
+<li>Wetlands</li>
+</ul>
+</li>
+</ul>
+</li>
+<li>Progression/
+<ul>
+<li>ConceptProgression</li>
+<li>...</li>
+</ul>
+</li>
+<li>FileNames</li>
+<li>GameColors</li>
+<li>OLD_DATA</li>
+<li>RegionProgression</li>
+<li>...</li>
+</ul>
+<h2 id="fonts">Fonts/</h2>
+<ul>
+<li>DAGGERSQUARE</li>
+<li>DinkieBitmap</li>
+<li>GARBAGESCHRIFT</li>
+<li>HEAVYWEIGHT</li>
+<li>ipix</li>
+<li>LanaPixel</li>
+<li>LanaPixel_Asian</li>
+<li>Marksman</li>
+<li>MaShanZheng_SC</li>
+<li>MINECRAFT</li>
+<li>NotoSans_JP</li>
+<li>NotoSans_KR</li>
+<li>NotoSans_SC</li>
+<li>NotoSans_TC</li>
+<li>NotoSerif_SC</li>
+<li>NotoSerif_TC</li>
+<li>PixelLocale</li>
+<li>PixelMPlus</li>
+<li>Pocket</li>
+<li>PORTMANTEAU</li>
+<li>ShipporiMincho_JP</li>
+<li>Stylish_KR</li>
+<li>UMBRAGE</li>
+<li>VICIOUSHUNGER</li>
+<li>YDIWebDotum</li>
+<li>zpix</li>
+<li>...</li>
+</ul>
+<h2 id="materials">Materials/</h2>
+<ul>
+<li>DFGBasic</li>
+<li>DFOBasic</li>
+<li>DFGDesktop</li>
+<li>DFODesktop</li>
+<li>DFGDesktopPlus</li>
+<li>DFGDesktopPlusOrthogonal</li>
+<li>DFODesktopPlus</li>
+<li>DFODesktopPlusOrthogonal</li>
+<li>DFGOnlyFog</li>
+<li>DFOOnlyFog</li>
+<li>DFGOrthogonal</li>
+<li>DFOOrthogonal</li>
+<li>DFGSimple</li>
+<li>DFOSimple</li>
+<li>DFGWithSky</li>
+<li>DFOWithSky</li>
+<li>...</li>
+</ul>
+<h2 id="prefabs">Prefabs/</h2>
+<ul>
+<li>CardBattle/
+<ul>
+<li>Board</li>
+<li>Board_Grimora</li>
+<li>Board_Part3</li>
+<li>BoneTokens</li>
+<li>BossSkull</li>
+<li>CardBattle</li>
+<li>CardBattle_Magnificus</li>
+<li>CardBattle_Part3</li>
+<li>Deck</li>
+<li>EnergyCell</li>
+<li>GainHoloCoinAnim</li>
+<li>GemsModule</li>
+<li>Hand</li>
+<li>Opponent</li>
+<li>PirateBossSkull</li>
+<li>ResourceModules</li>
+</ul>
+</li>
+<li>Cards/
+<ul>
+<li>SpecificCardModels/
+<ul>
+<li>CannonBallAnim</li>
+<li>CannonTargetIcon</li>
+<li>CardPack</li>
+<li>DetonatorHoloBomb</li>
+<li>LatchClaw</li>
+<li>LatchModule</li>
+<li>MoonCardDustParticles</li>
+<li>SkeletonAttackAnim</li>
+<li>SniperTargetIcon</li>
+</ul>
+</li>
+<li>CardPile</li>
+<li>PlayableCard</li>
+<li>SelectableCard</li>
+<li>SelectableCard_Part3</li>
+<li>...</li>
+</ul>
+</li>
+<li>Environment/
+<ul>
+<li>CardBattleIdleEvents/
+<ul>
+<li>FingerTappingIdleEvent</li>
+<li>LookOffIdleEvent</li>
+<li>SpiderIdleEvent</li>
+</ul>
+</li>
+<li>ScaleWeights/
+<ul>
+<li>Weight</li>
+<li>Weight_Bolt</li>
+<li>Weight_DataFile_B</li>
+<li>Weight_DataFile_GB</li>
+<li>Weight_DataFile_KB</li>
+<li>Weight_DataFile_MB</li>
+<li>Weight_EyeBall</li>
+<li>Weight_RealTooth</li>
+<li>Weight_Skull</li>
+</ul>
+</li>
+<li>TableEffects/
+<ul>
+<li>Cannon</li>
+<li>CannonEffectsSide</li>
+<li>CannonTableEffects</li>
+<li>CannonTableEffects_Ascension</li>
+<li>CratesTableEffects</li>
+<li>FilesTableEffects</li>
+<li>FishOnHook</li>
+<li>ForestTableEffects</li>
+<li>GiantMushroomEffects</li>
+<li>HookedFishTableEffects</li>
+<li>KnivesTableEffects</li>
+<li>Lemon</li>
+<li>LemonRotator</li>
+<li>LightningBolt</li>
+<li>LightQuadTableEffect</li>
+<li>MaskOrbiter</li>
+<li>MoonTableEffects</li>
+<li>NetworkTableEffects</li>
+<li>NetworkTableEffects_Offline</li>
+<li>PaintingRenderCamera</li>
+<li>PhotographerDrone</li>
+<li>PhotographerRingsEffect</li>
+<li>PirateShipAnim</li>
+<li>RepeatingConveyorKnives</li>
+<li>RulesDisplayer</li>
+<li>RulesPainting</li>
+<li>TotemCyclingAnimation</li>
+<li>TotemsTableEffects</li>
+<li>TrapperTraderCrates</li>
+</ul>
+</li>
+<li>WifiIconAnimation</li>
+<li>...</li>
+</ul>
+</li>
+<li>FinaleMagnificus/
+<ul>
+<li>3DPortraitIcon</li>
+<li>3DPortraitSlot</li>
+<li>BleachedPainting</li>
+<li>CombatBell_Magnificus</li>
+<li>GiantPainting</li>
+<li>LifeTotalCounter3D</li>
+<li>MagnificusEnvironment</li>
+<li>MagnificusSceneGround</li>
+<li>MarbleColumn</li>
+<li>Wizard3DPortrait</li>
+<li>Wizard3DPortrait_BlueMage</li>
+<li>Wizard3DPortrait_GemFiend</li>
+<li>Wizard3DPortrait_Glitched</li>
+<li>Wizard3DPortrait_JuniorSage</li>
+<li>Wizard3DPortrait_Mox</li>
+<li>Wizard3DPortrait_MoxEmerald</li>
+<li>Wizard3DPortrait_MoxRuby</li>
+<li>Wizard3DPortrait_MoxSapphire</li>
+<li>Wizard3DPortrait_OrangeMage</li>
+<li>Wizard3DPortrait_PracticeMage</li>
+<li>Wizard3DPortrait_RubyGolem</li>
+<li>Wizard3DProjectile</li>
+<li>WizardBattleDuelDisk</li>
+<li>WizardProjectileImpactEffects</li>
+</ul>
+</li>
+<li>FirstPersonAnimations/
+<ul>
+<li>BirdLegFanAnimation</li>
+<li>BoonCardTriggerAnimation</li>
+<li>BubbleParticles</li>
+<li>CameraLoadAnimation</li>
+<li>FirstPersonBleachBrush</li>
+<li>FirstPersonFishHook</li>
+<li>FirstPersonHammer</li>
+<li>FirstPersonPocketWatch</li>
+<li>FirstPersonScissors</li>
+<li>FirstPersonTrapperKnife</li>
+<li>IntroShowFilmRollAnim</li>
+<li>PliersAnimation</li>
+<li>SpecialDaggerAnimation</li>
+<li>SplitCard</li>
+</ul>
+</li>
+<li>GBCCardBattle/
+<ul>
+<li>AttackAnimations/
+<ul>
+<li>AttackAnimation_Nature</li>
+<li>AttackAnimation_Tech</li>
+<li>AttackAnimation_Undead</li>
+<li>AttackAnimation_Wizard</li>
+</ul>
+</li>
+<li>CorruptedCard_Glitch</li>
+<li>PixelDeathcardOverlay</li>
+<li>...</li>
+</ul>
+</li>
+<li>GBCUI/
+<ul>
+<li>CardBattle/
+<ul>
+<li>BrokenObolAnim</li>
+<li>...</li>
+</ul>
+</li>
+<li>OpponentSpecific/
+<ul>
+<li>BrushUIAnim</li>
+<li>CameraUIAnimation</li>
+<li>QuillUIAnim</li>
+<li>ScannerUIAnim</li>
+</ul>
+</li>
+<li>TextAdditive/
+<ul>
+<li>Magnificus_BuffGems</li>
+<li>Magnificus_DrawRabbits</li>
+<li>Magnificus_DropRubyOnDeath</li>
+<li>Magnificus_GemsDraw</li>
+<li>Magnificus_Sharp</li>
+<li>WizardMarking_F2_1</li>
+<li>WizardMarking_F2_2</li>
+<li>WizardMarking_F2_3</li>
+</ul>
+</li>
+</ul>
+</li>
+<li>Items/
+<ul>
+<li>TotemPieces/
+<ul>
+<li>TotemBottom_CardGainAbility</li>
+<li>TotemTop_Bird</li>
+<li>TotemTop_Canine</li>
+<li>TotemTop_Hooved</li>
+<li>TotemTop_Insect</li>
+<li>TotemTop_Reptile</li>
+<li>TotemTop_Squirrel</li>
+</ul>
+</li>
+<li>BleachSplatter</li>
+<li>CompositeTotem_Opponent</li>
+<li>...</li>
+</ul>
+</li>
+<li>Map/
+<ul>
+<li>HoloMapInteractables/
+<ul>
+<li>HoloMapBloodstain</li>
+<li>...</li>
+</ul>
+</li>
+<li>HoloMapScreens/
+<ul>
+<li>HoloMapScreen_DiaryEntry_01</li>
+<li>...</li>
+<li>HoloMapScreen_DiaryEntry_04</li>
+<li>...</li>
+</ul>
+</li>
+<li>MapNodesPart1/
+<ul>
+<li>MapNode_BoulderChoice</li>
+<li>MapNode_BuildTotem</li>
+<li>MapNode_BuyPelts</li>
+<li>MapNode_Cabin</li>
+<li>MapNode_CardBattle</li>
+<li>MapNode_CardChoices</li>
+<li>MapNode_CardMerge</li>
+<li>MapNode_CardRemove</li>
+<li>MapNode_CardStatBoost</li>
+<li>MapNode_CopyCard</li>
+<li>MapNode_DeckTrial</li>
+<li>MapNode_DuplicateMerge</li>
+<li>MapNode_Empty</li>
+<li>MapNode_GainConsumables</li>
+<li>MapNode_ProspectorBoss</li>
+<li>MapNode_TotemCardBattle</li>
+<li>MapNode_TradePelts</li>
+<li>...</li>
+</ul>
+</li>
+<li>MapScenery/
+<ul>
+<li>Cabin</li>
+<li>...</li>
+</ul>
+</li>
+<li>EndNodePath</li>
+<li>PathSegment</li>
+<li>...</li>
+</ul>
+</li>
+<li>Opponents/
+<ul>
+<li>Leshy/
+<ul>
+<li>Masks/
+<ul>
+<li>MaskProspector</li>
+<li>MaskTrader</li>
+<li>MaskTrapper</li>
+<li>MaskWoodcarver</li>
+<li>...</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+<li>RuleBook/
+<ul>
+<li>PageContent/
+<ul>
+<li>Additive/
+<ul>
+<li>InkSplatter1</li>
+<li>InkSplatter2</li>
+<li>SafePassword</li>
+</ul>
+</li>
+<li>...</li>
+</ul>
+</li>
+<li>...</li>
+</ul>
+</li>
+<li>SpecialNodeSequences/
+<ul>
+<li>BuildACardScreen_Telegrapher</li>
+<li>Mushroom</li>
+<li>Mushroom_Alt</li>
+<li>Mushroom_CardChoice</li>
+<li>RedDiskModel</li>
+<li>...</li>
+</ul>
+</li>
+<li>UI/
+<ul>
+<li>FileAccessUI</li>
+<li>FileBrowser</li>
+<li>FileBrowserUI_Part3Finale</li>
+<li>FileDeleteUI</li>
+<li>FinaleDeletionCanvas</li>
+<li>PhotographerDroneUI</li>
+<li>...</li>
+</ul>
+</li>
+<li>FogBoxArea</li>
+<li>FogSphereArea</li>
+<li>...</li>
+</ul>
+<h2 id="shaders">Shaders/</h2>
+<ul>
+<li>EyeHistogram</li>
+<li>...</li>
+</ul>
+<h2 id="textures">Textures/</h2>
+<ul>
+<li>Noise3</li>
+<li>...</li>
+</ul>
+
+</article>
+
+
+            <div class="next-article d-print-none border-top" id="nextArticle"></div>
+        </div>
+
+        <div class="affix">
+            <nav id="affix"></nav>
+        </div>
+    </main>
+
+    <div class="container-xxl search-results" id="search-results"></div>
+
+    <footer class="border-top text-secondary">
+        <div class="container-xxl">
+            <div class="flex-fill">
+                
+                <span>
+                    Made with <a href="https://dotnet.github.io/docfx">docfx</a>
+                </span>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const fontSettings = [
+            {
+                type: 'document',
+                selector: document.getElementById('document-font-selector'),
+                input: document.getElementById('document-font-custom')
+            },
+            {
+                type: 'code',
+                selector: document.getElementById('code-font-selector'),
+                input: document.getElementById('code-font-custom')
+            }
+        ];
+
+        const fontRoot = document.documentElement;
+
+        function applyFont(type, font) {
+            const storageKey = `docfx-${type}-font`;
+
+            localStorage.setItem(storageKey, font);
+            fontRoot.setAttribute(`data-${type}-font`, font);
+
+            if (font !== 'custom') {
+                fontRoot.style.removeProperty(`--${type}-font`);
+                return;
+            }
+
+            const setting = fontSettings.find(setting => setting.type === type);
+            const customFont = setting?.input.value.trim() || '';
+
+            if (customFont && CSS.supports('font-family', JSON.stringify(customFont))) {
+                fontRoot.style.setProperty(
+                    `--${type}-font`,
+                    `${JSON.stringify(customFont)}, system-ui, sans-serif`
+                );
+
+                localStorage.setItem(`docfx-${type}-font-custom`, customFont);
+            } else {
+                fontRoot.style.setProperty(`--${type}-font`, 'system-ui, sans-serif');
+            }
+        }
+
+        fontSettings.forEach(setting => {
+            const { type, selector, input } = setting;
+
+            if (!selector || !input) return;
+
+            const storageKey = `docfx-${type}-font`;
+            const customStorageKey = `docfx-${type}-font-custom`;
+
+            const currentFont = localStorage.getItem(storageKey) || 'dpcomic';
+            const customFont = localStorage.getItem(customStorageKey) || '';
+
+            selector.value = currentFont;
+            input.value = customFont;
+
+            input.hidden = currentFont !== 'custom';
+
+            selector.addEventListener('change', () => {
+                const font = selector.value;
+
+                input.hidden = font !== 'custom';
+
+                applyFont(type, font);
+
+                if (font === 'custom') {
+                    input.focus();
+                }
+            });
+
+            input.addEventListener('input', () => {
+                const customFont = input.value.trim();
+
+                localStorage.setItem(customStorageKey, customFont);
+
+                if (selector.value === 'custom') {
+                    applyFont(type, 'custom');
+                }
+            });
+        });
+    </script>
+
+    <script>
+        (() => {
+            const fontSizeAndHeightRoot = document.documentElement;
+
+            const sizeSettings = [
+                {
+                    id: 'document-font-size',
+                    output: 'document-font-size-value',
+                    storage: 'docfx-document-font-size',
+                    property: '--document-font-size',
+                    unit: 'px',
+                    defaultValue: 18,
+                    min: 12,
+                    max: 32
+                },
+                {
+                    id: 'document-line-height',
+                    output: 'document-line-height-value',
+                    storage: 'docfx-document-line-height',
+                    property: '--document-line-height',
+                    unit: '',
+                    defaultValue: 1.2,
+                    min: 1,
+                    max: 2.5
+                },
+                {
+                    id: 'document-letter-spacing',
+                    output: 'document-letter-spacing-value',
+                    storage: 'docfx-document-letter-spacing',
+                    property: '--document-letter-spacing',
+                    unit: 'px',
+                    defaultValue: 1,
+                    min: -5,
+                    max: 10
+                },
+                {
+                    id: 'document-word-spacing',
+                    output: 'document-word-spacing-value',
+                    storage: 'docfx-document-word-spacing',
+                    property: '--document-word-spacing',
+                    unit: 'px',
+                    defaultValue: 0.9,
+                    min: -5,
+                    max: 20
+                },
+                {
+                    id: 'code-font-size',
+                    output: 'code-font-size-value',
+                    storage: 'docfx-code-font-size',
+                    property: '--code-font-size',
+                    unit: 'px',
+                    defaultValue: 16,
+                    min: 10,
+                    max: 28
+                },
+                {
+                    id: 'code-line-height',
+                    output: 'code-line-height-value',
+                    storage: 'docfx-code-line-height',
+                    property: '--code-line-height',
+                    unit: '',
+                    defaultValue: 1.2,
+                    min: 1,
+                    max: 2.5
+                },
+                {
+                    id: 'code-letter-spacing',
+                    output: 'code-letter-spacing-value',
+                    storage: 'docfx-code-letter-spacing',
+                    property: '--code-letter-spacing',
+                    unit: 'px',
+                    defaultValue: 1,
+                    min: -5,
+                    max: 10
+                },
+                {
+                    id: 'code-word-spacing',
+                    output: 'code-word-spacing-value',
+                    storage: 'docfx-code-word-spacing',
+                    property: '--code-word-spacing',
+                    unit: 'px',
+                    defaultValue: 0.9,
+                    min: -5,
+                    max: 20
+                },
+                {
+                    id: 'heading-line-height',
+                    output: 'heading-line-height-value',
+                    storage: 'docfx-heading-line-height',
+                    property: '--heading-line-height',
+                    unit: '',
+                    defaultValue: 1.0,
+                    min: 1,
+                    max: 2
+                },
+                {
+                    id: 'heading-letter-spacing',
+                    output: 'heading-letter-spacing-value',
+                    storage: 'docfx-heading-letter-spacing',
+                    property: '--heading-letter-spacing',
+                    unit: 'px',
+                    defaultValue: 1,
+                    min: -5,
+                    max: 10
+                },
+                {
+                    id: 'heading-word-spacing',
+                    output: 'heading-word-spacing-value',
+                    storage: 'docfx-heading-word-spacing',
+                    property: '--heading-word-spacing',
+                    unit: 'px',
+                    defaultValue: 0.9,
+                    min: -5,
+                    max: 20
+                }
+            ];
+
+            sizeSettings.forEach(setting => {
+                const input = document.getElementById(setting.id);
+                const output = document.getElementById(setting.output);
+
+                if (!input || !output) return;
+
+                const savedValue = localStorage.getItem(setting.storage);
+                const parsedValue = savedValue === null
+                    ? setting.defaultValue
+                    : Number(savedValue);
+
+                const value = Number.isFinite(parsedValue)
+                    ? Math.min(setting.max, Math.max(setting.min, parsedValue))
+                    : setting.defaultValue;
+
+                function applyValue(value) {
+                    const formattedValue = setting.unit
+                        ? `${value}${setting.unit}`
+                        : Number(value).toFixed(1);
+
+                    input.value = value;
+                    output.textContent = formattedValue;
+
+                    fontSizeAndHeightRoot.style.setProperty(
+                        setting.property,
+                        setting.unit ? formattedValue : value
+                    );
+
+                    localStorage.setItem(setting.storage, value);
+                }
+
+                applyValue(value);
+
+                input.addEventListener('input', () => {
+                    applyValue(Number(input.value));
+                });
+            });
+        })();
+    </script>
+
+    <script>
+        (() => {
+            const navbar = document.getElementById('navbar');
+
+            if (!navbar) return;
+
+            function moveFontSettings() {
+                const fontSettings = navbar.querySelector('.font-settings-menu');
+                const themeSwitcher = navbar.querySelector('form.icons');
+
+                if (!fontSettings || !themeSwitcher) return false;
+
+                if (fontSettings.parentElement !== themeSwitcher) {
+                    themeSwitcher.appendChild(fontSettings);
+                }
+
+                return true;
+            }
+
+            if (moveFontSettings()) return;
+
+            const observer = new MutationObserver(() => {
+                if (moveFontSettings()) {
+                    observer.disconnect();
+                }
+            });
+
+            observer.observe(navbar, {
+                childList: true,
+                subtree: true
+            });
+        })();
+    </script>
+
+    <script>
+        (() => {
+            const navPanel = document.getElementById('navpanel');
+            const toggleButton = document.querySelector('[data-bs-target="#navpanel"]');
+            const toggleLabel = toggleButton?.querySelector('.navbar-toggle-label');
+
+            if (!navPanel || !toggleButton || !toggleLabel) return;
+
+            navPanel.addEventListener('shown.bs.collapse', () => {
+                toggleLabel.textContent = 'Hide Expanded Navbar';
+                toggleButton.setAttribute('aria-label', 'Hide expanded navbar');
+            });
+
+            navPanel.addEventListener('hidden.bs.collapse', () => {
+                toggleLabel.textContent = 'Show Expanded Navbar';
+                toggleButton.setAttribute('aria-label', 'Show expanded navbar');
+            });
+        })();
+    </script>
+
+    <script>
+        (() => {
+            const resetButton = document.getElementById('reset-settings');
+    
+            if (!resetButton) return;
+    
+            resetButton.addEventListener('click', () => {
+                const keys = [
+                    'docfx-document-font',
+                    'docfx-document-font-custom',
+                    'docfx-code-font',
+                    'docfx-code-font-custom',
+                    'docfx-document-font-size',
+                    'docfx-code-font-size',
+                    'docfx-document-line-height',
+                    'docfx-code-line-height',
+                    'docfx-document-letter-spacing',
+                    'docfx-document-word-spacing',
+                    'docfx-code-letter-spacing',
+                    'docfx-code-word-spacing',
+                    'docfx-heading-line-height',
+                    'docfx-heading-letter-spacing',
+                    'docfx-heading-word-spacing'
+                ];
+    
+                keys.forEach(key => localStorage.removeItem(key));
+    
+                window.location.reload();
+            });
+        })();
+    </script>
+</body>
+</html>

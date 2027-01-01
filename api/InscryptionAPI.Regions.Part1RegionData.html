@@ -75,13 +75,9 @@
 
         const availableFonts = [
             'dpcomic',
-            '04b',
-            'crumbled-pixels',
             'daggersquare',
-            'daggersquare-oblique',
             'garbageschrift',
             'heavyweight',
-            'mail-ray-stuff',
             'marksman',
             'pony-island',
             'portmanteau',
@@ -170,13 +166,9 @@
 
                                         <select id="document-font-selector" class="form-select">
                                             <option value="dpcomic">DPComic</option>
-                                            <option value="04b">04b</option>
-                                            <option value="crumbled-pixels">Crumbled Pixels</option>
                                             <option value="daggersquare">Daggersquare</option>
-                                            <option value="daggersquare-oblique">Daggersquare Oblique</option>
                                             <option value="garbageschrift">Garbageschrift</option>
                                             <option value="heavyweight">Heavyweight</option>
-                                            <option value="mail-ray-stuff">Mail Ray Stuff</option>
                                             <option value="marksman">Marksman</option>
                                             <option value="pony-island">Pony Island</option>
                                             <option value="portmanteau">Portmanteau</option>
@@ -197,13 +189,9 @@
 
                                         <select id="code-font-selector" class="form-select">
                                             <option value="dpcomic">DPComic</option>
-                                            <option value="04b">04b</option>
-                                            <option value="crumbled-pixels">Crumbled Pixels</option>
                                             <option value="daggersquare">Daggersquare</option>
-                                            <option value="daggersquare-oblique">Daggersquare Oblique</option>
                                             <option value="garbageschrift">Garbageschrift</option>
                                             <option value="heavyweight">Heavyweight</option>
-                                            <option value="mail-ray-stuff">Mail Ray Stuff</option>
                                             <option value="marksman">Marksman</option>
                                             <option value="pony-island">Pony Island</option>
                                             <option value="portmanteau">Portmanteau</option>
@@ -224,10 +212,10 @@
                                     <div class="mb-3">
                                         <label for="document-font-size" class="form-label">
                                             Document Font Size
-                                            <output id="document-font-size-value">20px</output>
+                                            <output id="document-font-size-value">18px</output>
                                         </label>
 
-                                        <input id="document-font-size" class="form-range" type="range" min="12" max="32" step="1" value="20">
+                                        <input id="document-font-size" class="form-range" type="range" min="12" max="32" step="1" value="18">
                                     </div>
 
                                     <div class="mb-3">
@@ -258,10 +246,10 @@
                                     <div class="mb-3">
                                         <label for="code-font-size" class="form-label">
                                             Code Font Size
-                                            <output id="code-font-size-value">18px</output>
+                                            <output id="code-font-size-value">16px</output>
                                         </label>
 
-                                        <input id="code-font-size" class="form-range" type="range" min="10" max="28" step="1" value="18">
+                                        <input id="code-font-size" class="form-range" type="range" min="10" max="28" step="1" value="16">
                                     </div>
 
                                     <div>
@@ -481,7 +469,7 @@ Class Part1RegionData  <a class="header-action link-secondary" title="View sourc
 
   <h3 id="InscryptionAPI_Regions_Part1RegionData__ctor_DiskCardGame_RegionData_System_Int32_" data-uid="InscryptionAPI.Regions.Part1RegionData.#ctor(DiskCardGame.RegionData,System.Int32)">
   Part1RegionData(RegionData, int)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Regions/Part1RegionData.cs/#L69"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Regions/Part1RegionData.cs/#L75"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary">
@@ -800,6 +788,51 @@ Class Part1RegionData  <a class="header-action link-secondary" title="View sourc
 
 
 
+
+
+
+
+
+
+  <a id="InscryptionAPI_Regions_Part1RegionData_FinalRegionChallenge_" data-uid="InscryptionAPI.Regions.Part1RegionData.FinalRegionChallenge*" data-overload></a>
+
+  <h3 id="InscryptionAPI_Regions_Part1RegionData_FinalRegionChallenge" data-uid="InscryptionAPI.Regions.Part1RegionData.FinalRegionChallenge">
+  FinalRegionChallenge
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Regions/Part1RegionData.cs/#L65"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary">
+    <h4>Summary</h4>
+    <p>The following is a brief description of what this member does, and what it is meant for: </p>
+  <p>If this region should only appear at the end of a run as the final map.</p>
+
+  </div>
+
+
+  <h4 id="InscryptionAPI_Regions_Part1RegionData_FinalRegionChallenge_syntax">
+    Syntax
+  </h4>
+  <p>The following codeblock is the declaration syntax of this member found in the code: </p>
+
+  <div class="codewrapper">
+    <pre><code class="lang- hljs">public AscensionChallenge? FinalRegionChallenge { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+
+
+
+
+
+
+
+  <h4 class="section" id="InscryptionAPI_Regions_Part1RegionData_FinalRegionChallenge_remarks">Remarks</h4>
+  <p>The following is additional information related to this member: </p>
+  <div class="markdown level1 remarks"><p>If null, this region will not be considered a final region. If None and CanAppearRandomly == true, this region will be considered a random possibility for the final map.</p>
+</div>
 
 
 
@@ -1169,7 +1202,7 @@ Class Part1RegionData  <a class="header-action link-secondary" title="View sourc
                     storage: 'docfx-document-font-size',
                     property: '--document-font-size',
                     unit: 'px',
-                    defaultValue: 20,
+                    defaultValue: 18,
                     min: 12,
                     max: 32
                 },
@@ -1209,7 +1242,7 @@ Class Part1RegionData  <a class="header-action link-secondary" title="View sourc
                     storage: 'docfx-code-font-size',
                     property: '--code-font-size',
                     unit: 'px',
-                    defaultValue: 18,
+                    defaultValue: 16,
                     min: 10,
                     max: 28
                 },

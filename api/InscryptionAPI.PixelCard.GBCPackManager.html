@@ -9,7 +9,7 @@
     <meta name="title" content="Class GBCPackManager | InscryptionAPI ">
 
 
-    <meta name="description" content="Manager class for defining and adding custom GBC card packs.">
+    <meta name="description" content="Manager class for modfying GBC card packs.">
 
     <!-- Open Graph / Discord Embeds -->
     <meta property="og:type" content="website">
@@ -17,7 +17,7 @@
     <meta property="og:title" content="Class GBCPackManager">
 
 
-        <meta property="og:description" content="Manager class for defining and adding custom GBC card packs.">
+        <meta property="og:description" content="Manager class for modfying GBC card packs.">
 
     <meta property="og:image" content="https://Chaosyr.github.io/InscryptionAPI-Dev/DiscordIcon.png">
 
@@ -26,7 +26,7 @@
     <meta name="twitter:title" content="Class GBCPackManager">
 
 
-        <meta name="twitter:description" content="Manager class for defining and adding custom GBC card packs.">
+        <meta name="twitter:description" content="Manager class for modfying GBC card packs.">
 
     <meta name="twitter:image" content="https://Chaosyr.github.io/InscryptionAPI-Dev/DiscordIcon.png">
 
@@ -75,13 +75,9 @@
 
         const availableFonts = [
             'dpcomic',
-            '04b',
-            'crumbled-pixels',
             'daggersquare',
-            'daggersquare-oblique',
             'garbageschrift',
             'heavyweight',
-            'mail-ray-stuff',
             'marksman',
             'pony-island',
             'portmanteau',
@@ -170,13 +166,9 @@
 
                                         <select id="document-font-selector" class="form-select">
                                             <option value="dpcomic">DPComic</option>
-                                            <option value="04b">04b</option>
-                                            <option value="crumbled-pixels">Crumbled Pixels</option>
                                             <option value="daggersquare">Daggersquare</option>
-                                            <option value="daggersquare-oblique">Daggersquare Oblique</option>
                                             <option value="garbageschrift">Garbageschrift</option>
                                             <option value="heavyweight">Heavyweight</option>
-                                            <option value="mail-ray-stuff">Mail Ray Stuff</option>
                                             <option value="marksman">Marksman</option>
                                             <option value="pony-island">Pony Island</option>
                                             <option value="portmanteau">Portmanteau</option>
@@ -197,13 +189,9 @@
 
                                         <select id="code-font-selector" class="form-select">
                                             <option value="dpcomic">DPComic</option>
-                                            <option value="04b">04b</option>
-                                            <option value="crumbled-pixels">Crumbled Pixels</option>
                                             <option value="daggersquare">Daggersquare</option>
-                                            <option value="daggersquare-oblique">Daggersquare Oblique</option>
                                             <option value="garbageschrift">Garbageschrift</option>
                                             <option value="heavyweight">Heavyweight</option>
-                                            <option value="mail-ray-stuff">Mail Ray Stuff</option>
                                             <option value="marksman">Marksman</option>
                                             <option value="pony-island">Pony Island</option>
                                             <option value="portmanteau">Portmanteau</option>
@@ -224,10 +212,10 @@
                                     <div class="mb-3">
                                         <label for="document-font-size" class="form-label">
                                             Document Font Size
-                                            <output id="document-font-size-value">20px</output>
+                                            <output id="document-font-size-value">18px</output>
                                         </label>
 
-                                        <input id="document-font-size" class="form-range" type="range" min="12" max="32" step="1" value="20">
+                                        <input id="document-font-size" class="form-range" type="range" min="12" max="32" step="1" value="18">
                                     </div>
 
                                     <div class="mb-3">
@@ -258,10 +246,10 @@
                                     <div class="mb-3">
                                         <label for="code-font-size" class="form-label">
                                             Code Font Size
-                                            <output id="code-font-size-value">18px</output>
+                                            <output id="code-font-size-value">16px</output>
                                         </label>
 
-                                        <input id="code-font-size" class="form-range" type="range" min="10" max="28" step="1" value="18">
+                                        <input id="code-font-size" class="form-range" type="range" min="10" max="28" step="1" value="16">
                                     </div>
 
                                     <div>
@@ -374,7 +362,7 @@ Class GBCPackManager  <a class="header-action link-secondary" title="View source
   <div class="markdown summary">
     <h2>Summary</h2>
     <p>The following is a brief description of what this type does, and what it is meant for: </p>
-  <p>Manager class for defining and adding custom GBC card packs.</p>
+  <p>Manager class for modfying GBC card packs.</p>
 
   </div>
 
@@ -616,7 +604,7 @@ public static class GBCPackManager</code></pre>
                     storage: 'docfx-document-font-size',
                     property: '--document-font-size',
                     unit: 'px',
-                    defaultValue: 20,
+                    defaultValue: 18,
                     min: 12,
                     max: 32
                 },
@@ -656,7 +644,7 @@ public static class GBCPackManager</code></pre>
                     storage: 'docfx-code-font-size',
                     property: '--code-font-size',
                     unit: 'px',
-                    defaultValue: 18,
+                    defaultValue: 16,
                     min: 10,
                     max: 28
                 },

@@ -75,13 +75,9 @@
 
         const availableFonts = [
             'dpcomic',
-            '04b',
-            'crumbled-pixels',
             'daggersquare',
-            'daggersquare-oblique',
             'garbageschrift',
             'heavyweight',
-            'mail-ray-stuff',
             'marksman',
             'pony-island',
             'portmanteau',
@@ -170,13 +166,9 @@
 
                                         <select id="document-font-selector" class="form-select">
                                             <option value="dpcomic">DPComic</option>
-                                            <option value="04b">04b</option>
-                                            <option value="crumbled-pixels">Crumbled Pixels</option>
                                             <option value="daggersquare">Daggersquare</option>
-                                            <option value="daggersquare-oblique">Daggersquare Oblique</option>
                                             <option value="garbageschrift">Garbageschrift</option>
                                             <option value="heavyweight">Heavyweight</option>
-                                            <option value="mail-ray-stuff">Mail Ray Stuff</option>
                                             <option value="marksman">Marksman</option>
                                             <option value="pony-island">Pony Island</option>
                                             <option value="portmanteau">Portmanteau</option>
@@ -197,13 +189,9 @@
 
                                         <select id="code-font-selector" class="form-select">
                                             <option value="dpcomic">DPComic</option>
-                                            <option value="04b">04b</option>
-                                            <option value="crumbled-pixels">Crumbled Pixels</option>
                                             <option value="daggersquare">Daggersquare</option>
-                                            <option value="daggersquare-oblique">Daggersquare Oblique</option>
                                             <option value="garbageschrift">Garbageschrift</option>
                                             <option value="heavyweight">Heavyweight</option>
-                                            <option value="mail-ray-stuff">Mail Ray Stuff</option>
                                             <option value="marksman">Marksman</option>
                                             <option value="pony-island">Pony Island</option>
                                             <option value="portmanteau">Portmanteau</option>
@@ -224,10 +212,10 @@
                                     <div class="mb-3">
                                         <label for="document-font-size" class="form-label">
                                             Document Font Size
-                                            <output id="document-font-size-value">20px</output>
+                                            <output id="document-font-size-value">18px</output>
                                         </label>
 
-                                        <input id="document-font-size" class="form-range" type="range" min="12" max="32" step="1" value="20">
+                                        <input id="document-font-size" class="form-range" type="range" min="12" max="32" step="1" value="18">
                                     </div>
 
                                     <div class="mb-3">
@@ -258,10 +246,10 @@
                                     <div class="mb-3">
                                         <label for="code-font-size" class="form-label">
                                             Code Font Size
-                                            <output id="code-font-size-value">18px</output>
+                                            <output id="code-font-size-value">16px</output>
                                         </label>
 
-                                        <input id="code-font-size" class="form-range" type="range" min="10" max="28" step="1" value="18">
+                                        <input id="code-font-size" class="form-range" type="range" min="10" max="28" step="1" value="16">
                                     </div>
 
                                     <div>
@@ -357,7 +345,7 @@
 
 
   <h1 id="InscryptionAPI_Encounters_EncounterExtensions" data-uid="InscryptionAPI.Encounters.EncounterExtensions" class="text-break">
-Class EncounterExtensions  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Encounters/EncounterExtensions.cs/#L14"><i class="bi bi-code-slash"></i></a>
+Class EncounterExtensions  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Encounters/EncounterExtensions.cs/#L15"><i class="bi bi-code-slash"></i></a>
   </h1>
 
   <div class="facts text-secondary">
@@ -463,7 +451,7 @@ public static class EncounterExtensions</code></pre>
 
   <h3 id="InscryptionAPI_Encounters_EncounterExtensions_AddDominantTribes__1___0_DiskCardGame_Tribe___" data-uid="InscryptionAPI.Encounters.EncounterExtensions.AddDominantTribes``1(``0,DiskCardGame.Tribe[])">
   AddDominantTribes&lt;T&gt;(T, params Tribe[])
-  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Encounters/EncounterExtensions.cs/#L97"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Encounters/EncounterExtensions.cs/#L98"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary">
@@ -582,7 +570,7 @@ The dominant tribes list determines the totems for this battle.</p>
 
   <h3 id="InscryptionAPI_Encounters_EncounterExtensions_AddRandomReplacementCards__1___0_System_String___" data-uid="InscryptionAPI.Encounters.EncounterExtensions.AddRandomReplacementCards``1(``0,System.String[])">
   AddRandomReplacementCards&lt;T&gt;(T, params string[])
-  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Encounters/EncounterExtensions.cs/#L127"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Encounters/EncounterExtensions.cs/#L128"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary">
@@ -697,11 +685,305 @@ A card from this list is selected whenever a card is randomly replaced.</p>
 
 
 
+  <a id="InscryptionAPI_Encounters_EncounterExtensions_AddToRegions_" data-uid="InscryptionAPI.Encounters.EncounterExtensions.AddToRegions*" data-overload></a>
+
+  <h3 id="InscryptionAPI_Encounters_EncounterExtensions_AddToRegions_DiskCardGame_EncounterBlueprintData_DiskCardGame_RegionData___" data-uid="InscryptionAPI.Encounters.EncounterExtensions.AddToRegions(DiskCardGame.EncounterBlueprintData,DiskCardGame.RegionData[])">
+  AddToRegions(EncounterBlueprintData, params RegionData[])
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Encounters/EncounterExtensions.cs/#L363"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary">
+    <h4>Summary</h4>
+    <p>The following is a brief description of what this member does, and what it is meant for: </p>
+  <p>Adds the given <span class="xref">DiskCardGame.EncounterBlueprintData</span> to the given <span class="xref">DiskCardGame.RegionData</span>s' possible battle encounters.</p>
+
+  </div>
+
+
+  <h4 id="InscryptionAPI_Encounters_EncounterExtensions_AddToRegions_DiskCardGame_EncounterBlueprintData_DiskCardGame_RegionData____syntax">
+    Syntax
+  </h4>
+  <p>The following codeblock is the declaration syntax of this member found in the code: </p>
+
+  <div class="codewrapper">
+    <pre><code class="lang- hljs">public static EncounterBlueprintData AddToRegions(this EncounterBlueprintData data, params RegionData[] regions)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <p>The following table is a full list of parameters used by this member, in the form of <code>type, name | description</code> for your ease of convenience, if you don't know what a given type is, you can click it and it will link to its definition at the associated documentation. The table is below: </p>
+
+  <table class="api-parameters">
+    <thead>
+      <tr>
+        <th>Name</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+
+    <tbody>
+
+      <tr>
+        <td>
+          <div class="parameter-type">
+          <span class="xref">EncounterBlueprintData</span>
+          </div>
+          <div class="parametername">
+          data
+          </div>
+        </td>
+        <td><p>The <span class="xref">DiskCardGame.EncounterBlueprintData</span> to access.</p>
+</td>
+      </tr>
+      <tr>
+        <td>
+          <div class="parameter-type">
+          <span class="xref">RegionData</span>[]
+          </div>
+          <div class="parametername">
+          regions
+          </div>
+        </td>
+        <td><p>The <span class="xref">DiskCardGame.RegionData</span>s to add this encounter to.</p>
+</td>
+      </tr>
+
+    </tbody>
+  </table>
+
+  <h4 class="section">Returns</h4>
+  <p>The following table is a full list of returns used by this member, in the form of <code>type, name | description</code> for your ease of convenience, if you don't know what a given type is, you can click it and it will link to its definition at the associated documentation. The table is below: </p>
+
+  <table class="api-returns">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+
+    <tbody>
+      <tr>
+        <td><span class="xref">EncounterBlueprintData</span></td>
+        <td><p>The same <span class="xref">DiskCardGame.EncounterBlueprintData</span> to continue.</p>
+</td>
+      </tr>
+    </tbody>
+  </table>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="InscryptionAPI_Encounters_EncounterExtensions_AddToRegions_" data-uid="InscryptionAPI.Encounters.EncounterExtensions.AddToRegions*" data-overload></a>
+
+  <h3 id="InscryptionAPI_Encounters_EncounterExtensions_AddToRegions_DiskCardGame_EncounterBlueprintData_InscryptionAPI_Regions_RegionManager_VanillaRegions___" data-uid="InscryptionAPI.Encounters.EncounterExtensions.AddToRegions(DiskCardGame.EncounterBlueprintData,InscryptionAPI.Regions.RegionManager.VanillaRegions[])">
+  AddToRegions(EncounterBlueprintData, params VanillaRegions[])
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Encounters/EncounterExtensions.cs/#L375"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary">
+    <h4>Summary</h4>
+    <p>The following is a brief description of what this member does, and what it is meant for: </p>
+  <p>Adds the given <span class="xref">DiskCardGame.EncounterBlueprintData</span> to the vanilla regions with the given IDs' possible battle encounters.</p>
+
+  </div>
+
+
+  <h4 id="InscryptionAPI_Encounters_EncounterExtensions_AddToRegions_DiskCardGame_EncounterBlueprintData_InscryptionAPI_Regions_RegionManager_VanillaRegions____syntax">
+    Syntax
+  </h4>
+  <p>The following codeblock is the declaration syntax of this member found in the code: </p>
+
+  <div class="codewrapper">
+    <pre><code class="lang- hljs">public static EncounterBlueprintData AddToRegions(this EncounterBlueprintData data, params RegionManager.VanillaRegions[] regions)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <p>The following table is a full list of parameters used by this member, in the form of <code>type, name | description</code> for your ease of convenience, if you don't know what a given type is, you can click it and it will link to its definition at the associated documentation. The table is below: </p>
+
+  <table class="api-parameters">
+    <thead>
+      <tr>
+        <th>Name</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+
+    <tbody>
+
+      <tr>
+        <td>
+          <div class="parameter-type">
+          <span class="xref">EncounterBlueprintData</span>
+          </div>
+          <div class="parametername">
+          data
+          </div>
+        </td>
+        <td><p>The <span class="xref">DiskCardGame.EncounterBlueprintData</span> to access.</p>
+</td>
+      </tr>
+      <tr>
+        <td>
+          <div class="parameter-type">
+          <a class="xref" href="InscryptionAPI.Regions.RegionManager.VanillaRegions.html">VanillaRegions</a>[]
+          </div>
+          <div class="parametername">
+          regions
+          </div>
+        </td>
+        <td><p>The IDs of the vanilla regions to add this encounter to.</p>
+</td>
+      </tr>
+
+    </tbody>
+  </table>
+
+  <h4 class="section">Returns</h4>
+  <p>The following table is a full list of returns used by this member, in the form of <code>type, name | description</code> for your ease of convenience, if you don't know what a given type is, you can click it and it will link to its definition at the associated documentation. The table is below: </p>
+
+  <table class="api-returns">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+
+    <tbody>
+      <tr>
+        <td><span class="xref">EncounterBlueprintData</span></td>
+        <td><p>The same <span class="xref">DiskCardGame.EncounterBlueprintData</span> to continue.</p>
+</td>
+      </tr>
+    </tbody>
+  </table>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <a id="InscryptionAPI_Encounters_EncounterExtensions_AddToRegions_" data-uid="InscryptionAPI.Encounters.EncounterExtensions.AddToRegions*" data-overload></a>
+
+  <h3 id="InscryptionAPI_Encounters_EncounterExtensions_AddToRegions_DiskCardGame_EncounterBlueprintData_System_String___" data-uid="InscryptionAPI.Encounters.EncounterExtensions.AddToRegions(DiskCardGame.EncounterBlueprintData,System.String[])">
+  AddToRegions(EncounterBlueprintData, params string[])
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Encounters/EncounterExtensions.cs/#L387"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary">
+    <h4>Summary</h4>
+    <p>The following is a brief description of what this member does, and what it is meant for: </p>
+  <p>Adds the given <span class="xref">DiskCardGame.EncounterBlueprintData</span> to the <span class="xref">DiskCardGame.RegionData</span> with the given name's possible battle encounters.</p>
+
+  </div>
+
+
+  <h4 id="InscryptionAPI_Encounters_EncounterExtensions_AddToRegions_DiskCardGame_EncounterBlueprintData_System_String____syntax">
+    Syntax
+  </h4>
+  <p>The following codeblock is the declaration syntax of this member found in the code: </p>
+
+  <div class="codewrapper">
+    <pre><code class="lang- hljs">public static EncounterBlueprintData AddToRegions(this EncounterBlueprintData data, params string[] regionNames)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <p>The following table is a full list of parameters used by this member, in the form of <code>type, name | description</code> for your ease of convenience, if you don't know what a given type is, you can click it and it will link to its definition at the associated documentation. The table is below: </p>
+
+  <table class="api-parameters">
+    <thead>
+      <tr>
+        <th>Name</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+
+    <tbody>
+
+      <tr>
+        <td>
+          <div class="parameter-type">
+          <span class="xref">EncounterBlueprintData</span>
+          </div>
+          <div class="parametername">
+          data
+          </div>
+        </td>
+        <td><p>The <span class="xref">DiskCardGame.EncounterBlueprintData</span> to access.</p>
+</td>
+      </tr>
+      <tr>
+        <td>
+          <div class="parameter-type">
+          <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.string">string</a>[]
+          </div>
+          <div class="parametername">
+          regionNames
+          </div>
+        </td>
+        <td><p>The names of the <span class="xref">DiskCardGame.RegionData</span>s to add this encounter to.</p>
+</td>
+      </tr>
+
+    </tbody>
+  </table>
+
+  <h4 class="section">Returns</h4>
+  <p>The following table is a full list of returns used by this member, in the form of <code>type, name | description</code> for your ease of convenience, if you don't know what a given type is, you can click it and it will link to its definition at the associated documentation. The table is below: </p>
+
+  <table class="api-returns">
+    <thead>
+      <tr>
+        <th>Type</th>
+        <th>Description</th>
+      </tr>
+    </thead>
+
+    <tbody>
+      <tr>
+        <td><span class="xref">EncounterBlueprintData</span></td>
+        <td><p>The same <span class="xref">DiskCardGame.EncounterBlueprintData</span> to continue.</p>
+</td>
+      </tr>
+    </tbody>
+  </table>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
   <a id="InscryptionAPI_Encounters_EncounterExtensions_AddTurnMods_" data-uid="InscryptionAPI.Encounters.EncounterExtensions.AddTurnMods*" data-overload></a>
 
   <h3 id="InscryptionAPI_Encounters_EncounterExtensions_AddTurnMods__1___0_DiskCardGame_EncounterBlueprintData_TurnModBlueprint___" data-uid="InscryptionAPI.Encounters.EncounterExtensions.AddTurnMods``1(``0,DiskCardGame.EncounterBlueprintData.TurnModBlueprint[])">
   AddTurnMods&lt;T&gt;(T, params TurnModBlueprint[])
-  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Encounters/EncounterExtensions.cs/#L178"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Encounters/EncounterExtensions.cs/#L179"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary">
@@ -819,7 +1101,7 @@ A card from this list is selected whenever a card is randomly replaced.</p>
 
   <h3 id="InscryptionAPI_Encounters_EncounterExtensions_AddTurn__1___0_DiskCardGame_EncounterBlueprintData_CardBlueprint___" data-uid="InscryptionAPI.Encounters.EncounterExtensions.AddTurn``1(``0,DiskCardGame.EncounterBlueprintData.CardBlueprint[])">
   AddTurn&lt;T&gt;(T, params CardBlueprint[])
-  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Encounters/EncounterExtensions.cs/#L269"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Encounters/EncounterExtensions.cs/#L270"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary">
@@ -937,7 +1219,7 @@ A card from this list is selected whenever a card is randomly replaced.</p>
 
   <h3 id="InscryptionAPI_Encounters_EncounterExtensions_AddTurn__1___0_System_Collections_Generic_List_DiskCardGame_EncounterBlueprintData_CardBlueprint__" data-uid="InscryptionAPI.Encounters.EncounterExtensions.AddTurn``1(``0,System.Collections.Generic.List{DiskCardGame.EncounterBlueprintData.CardBlueprint})">
   AddTurn&lt;T&gt;(T, List&lt;CardBlueprint&gt;)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Encounters/EncounterExtensions.cs/#L281"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Encounters/EncounterExtensions.cs/#L282"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary">
@@ -1055,7 +1337,7 @@ A card from this list is selected whenever a card is randomly replaced.</p>
 
   <h3 id="InscryptionAPI_Encounters_EncounterExtensions_AddTurns__1___0_System_Collections_Generic_List_DiskCardGame_EncounterBlueprintData_CardBlueprint____" data-uid="InscryptionAPI.Encounters.EncounterExtensions.AddTurns``1(``0,System.Collections.Generic.List{DiskCardGame.EncounterBlueprintData.CardBlueprint}[])">
   AddTurns&lt;T&gt;(T, params List&lt;CardBlueprint&gt;[])
-  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Encounters/EncounterExtensions.cs/#L294"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Encounters/EncounterExtensions.cs/#L295"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary">
@@ -1173,7 +1455,7 @@ A card from this list is selected whenever a card is randomly replaced.</p>
 
   <h3 id="InscryptionAPI_Encounters_EncounterExtensions_AddTurns__1___0_System_Collections_Generic_List_System_Collections_Generic_List_DiskCardGame_EncounterBlueprintData_CardBlueprint___" data-uid="InscryptionAPI.Encounters.EncounterExtensions.AddTurns``1(``0,System.Collections.Generic.List{System.Collections.Generic.List{DiskCardGame.EncounterBlueprintData.CardBlueprint}})">
   AddTurns&lt;T&gt;(T, List&lt;List&lt;CardBlueprint&gt;&gt;)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Encounters/EncounterExtensions.cs/#L308"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Encounters/EncounterExtensions.cs/#L309"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary">
@@ -1291,7 +1573,7 @@ A card from this list is selected whenever a card is randomly replaced.</p>
 
   <h3 id="InscryptionAPI_Encounters_EncounterExtensions_CreateTurn__1___0_" data-uid="InscryptionAPI.Encounters.EncounterExtensions.CreateTurn``1(``0)">
   CreateTurn&lt;T&gt;(T)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Encounters/EncounterExtensions.cs/#L256"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Encounters/EncounterExtensions.cs/#L257"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary">
@@ -1395,7 +1677,7 @@ A card from this list is selected whenever a card is randomly replaced.</p>
 
   <h3 id="InscryptionAPI_Encounters_EncounterExtensions_DuplicateTurn_System_Collections_Generic_List_DiskCardGame_EncounterBlueprintData_CardBlueprint__System_Int32_" data-uid="InscryptionAPI.Encounters.EncounterExtensions.DuplicateTurn(System.Collections.Generic.List{DiskCardGame.EncounterBlueprintData.CardBlueprint},System.Int32)">
   DuplicateTurn(List&lt;CardBlueprint&gt;, int)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Encounters/EncounterExtensions.cs/#L241"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Encounters/EncounterExtensions.cs/#L242"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary">
@@ -1493,7 +1775,7 @@ A card from this list is selected whenever a card is randomly replaced.</p>
 
   <h3 id="InscryptionAPI_Encounters_EncounterExtensions_DuplicateTurns__1___0_System_Int32_" data-uid="InscryptionAPI.Encounters.EncounterExtensions.DuplicateTurns``1(``0,System.Int32)">
   DuplicateTurns&lt;T&gt;(T, int)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Encounters/EncounterExtensions.cs/#L323"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Encounters/EncounterExtensions.cs/#L324"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary">
@@ -1611,7 +1893,7 @@ A card from this list is selected whenever a card is randomly replaced.</p>
 
   <h3 id="InscryptionAPI_Encounters_EncounterExtensions_GetTriggeringNPC_GBC_GBCEncounterManager_" data-uid="InscryptionAPI.Encounters.EncounterExtensions.GetTriggeringNPC(GBC.GBCEncounterManager)">
   GetTriggeringNPC(GBCEncounterManager)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Encounters/EncounterExtensions.cs/#L375"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Encounters/EncounterExtensions.cs/#L420"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary">
@@ -1695,7 +1977,7 @@ A card from this list is selected whenever a card is randomly replaced.</p>
 
   <h3 id="InscryptionAPI_Encounters_EncounterExtensions_OpponentById_System_Collections_Generic_IEnumerable_InscryptionAPI_Encounters_OpponentManager_FullOpponent__DiskCardGame_Opponent_Type_" data-uid="InscryptionAPI.Encounters.EncounterExtensions.OpponentById(System.Collections.Generic.IEnumerable{InscryptionAPI.Encounters.OpponentManager.FullOpponent},DiskCardGame.Opponent.Type)">
   OpponentById(IEnumerable&lt;FullOpponent&gt;, Type)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Encounters/EncounterExtensions.cs/#L27"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Encounters/EncounterExtensions.cs/#L28"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary">
@@ -1797,7 +2079,7 @@ A card from this list is selected whenever a card is randomly replaced.</p>
 
   <h3 id="InscryptionAPI_Encounters_EncounterExtensions_SetDifficulty_DiskCardGame_EncounterBlueprintData_CardBlueprint_System_Int32_System_Int32_" data-uid="InscryptionAPI.Encounters.EncounterExtensions.SetDifficulty(DiskCardGame.EncounterBlueprintData.CardBlueprint,System.Int32,System.Int32)">
   SetDifficulty(CardBlueprint, int, int)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Encounters/EncounterExtensions.cs/#L196"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Encounters/EncounterExtensions.cs/#L197"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary">
@@ -1907,7 +2189,7 @@ A card from this list is selected whenever a card is randomly replaced.</p>
 
   <h3 id="InscryptionAPI_Encounters_EncounterExtensions_SetDifficulty__1___0_System_Int32_System_Int32_" data-uid="InscryptionAPI.Encounters.EncounterExtensions.SetDifficulty``1(``0,System.Int32,System.Int32)">
   SetDifficulty&lt;T&gt;(T, int, int)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Encounters/EncounterExtensions.cs/#L83"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Encounters/EncounterExtensions.cs/#L84"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary">
@@ -2039,7 +2321,7 @@ Difficulty is determined by the formula:</p>
 
   <h3 id="InscryptionAPI_Encounters_EncounterExtensions_SetNewSequencer_InscryptionAPI_Encounters_OpponentManager_FullOpponent_System_String_System_String_System_Type_" data-uid="InscryptionAPI.Encounters.EncounterExtensions.SetNewSequencer(InscryptionAPI.Encounters.OpponentManager.FullOpponent,System.String,System.String,System.Type)">
   SetNewSequencer(FullOpponent, string, string, Type)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Encounters/EncounterExtensions.cs/#L64"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Encounters/EncounterExtensions.cs/#L65"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary">
@@ -2161,7 +2443,7 @@ Difficulty is determined by the formula:</p>
 
   <h3 id="InscryptionAPI_Encounters_EncounterExtensions_SetOpponent_InscryptionAPI_Encounters_OpponentManager_FullOpponent_System_Type_" data-uid="InscryptionAPI.Encounters.EncounterExtensions.SetOpponent(InscryptionAPI.Encounters.OpponentManager.FullOpponent,System.Type)">
   SetOpponent(FullOpponent, Type)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Encounters/EncounterExtensions.cs/#L38"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Encounters/EncounterExtensions.cs/#L39"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary">
@@ -2259,7 +2541,7 @@ Difficulty is determined by the formula:</p>
 
   <h3 id="InscryptionAPI_Encounters_EncounterExtensions_SetRedundantAbilities__1___0_DiskCardGame_Ability___" data-uid="InscryptionAPI.Encounters.EncounterExtensions.SetRedundantAbilities``1(``0,DiskCardGame.Ability[])">
   SetRedundantAbilities&lt;T&gt;(T, params Ability[])
-  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Encounters/EncounterExtensions.cs/#L148"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Encounters/EncounterExtensions.cs/#L149"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary">
@@ -2378,7 +2660,7 @@ Redundant abilities will not be used on totems for this encounter.</p>
 
   <h3 id="InscryptionAPI_Encounters_EncounterExtensions_SetRegionSpecific__1___0_System_Boolean_" data-uid="InscryptionAPI.Encounters.EncounterExtensions.SetRegionSpecific``1(``0,System.Boolean)">
   SetRegionSpecific&lt;T&gt;(T, bool)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Encounters/EncounterExtensions.cs/#L113"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Encounters/EncounterExtensions.cs/#L114"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary">
@@ -2497,7 +2779,7 @@ public static T SetRegionSpecific&lt;T&gt;(this T blueprint, bool enabled) where
 
   <h3 id="InscryptionAPI_Encounters_EncounterExtensions_SetReplacement_DiskCardGame_EncounterBlueprintData_CardBlueprint_System_String_System_Int32_System_Boolean_" data-uid="InscryptionAPI.Encounters.EncounterExtensions.SetReplacement(DiskCardGame.EncounterBlueprintData.CardBlueprint,System.String,System.Int32,System.Boolean)">
   SetReplacement(CardBlueprint, string, int, bool)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Encounters/EncounterExtensions.cs/#L211"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Encounters/EncounterExtensions.cs/#L212"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary">
@@ -2619,7 +2901,7 @@ public static T SetRegionSpecific&lt;T&gt;(this T blueprint, bool enabled) where
 
   <h3 id="InscryptionAPI_Encounters_EncounterExtensions_SetSequencer_InscryptionAPI_Encounters_OpponentManager_FullOpponent_System_String_" data-uid="InscryptionAPI.Encounters.EncounterExtensions.SetSequencer(InscryptionAPI.Encounters.OpponentManager.FullOpponent,System.String)">
   SetSequencer(FullOpponent, string)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Encounters/EncounterExtensions.cs/#L50"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Encounters/EncounterExtensions.cs/#L51"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary">
@@ -2717,7 +2999,7 @@ public static T SetRegionSpecific&lt;T&gt;(this T blueprint, bool enabled) where
 
   <h3 id="InscryptionAPI_Encounters_EncounterExtensions_SetTurnDifficulty_System_Collections_Generic_List_DiskCardGame_EncounterBlueprintData_CardBlueprint__System_Int32_System_Int32_" data-uid="InscryptionAPI.Encounters.EncounterExtensions.SetTurnDifficulty(System.Collections.Generic.List{DiskCardGame.EncounterBlueprintData.CardBlueprint},System.Int32,System.Int32)">
   SetTurnDifficulty(List&lt;CardBlueprint&gt;, int, int)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Encounters/EncounterExtensions.cs/#L226"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Encounters/EncounterExtensions.cs/#L227"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary">
@@ -2827,7 +3109,7 @@ public static T SetRegionSpecific&lt;T&gt;(this T blueprint, bool enabled) where
 
   <h3 id="InscryptionAPI_Encounters_EncounterExtensions_SetUnlockedCardPrerequisites__1___0_System_String___" data-uid="InscryptionAPI.Encounters.EncounterExtensions.SetUnlockedCardPrerequisites``1(``0,System.String[])">
   SetUnlockedCardPrerequisites&lt;T&gt;(T, params string[])
-  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Encounters/EncounterExtensions.cs/#L160"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Encounters/EncounterExtensions.cs/#L161"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary">
@@ -2945,7 +3227,7 @@ public static T SetRegionSpecific&lt;T&gt;(this T blueprint, bool enabled) where
 
   <h3 id="InscryptionAPI_Encounters_EncounterExtensions_SyncTurnDifficulties__1___0_System_Int32_System_Int32_" data-uid="InscryptionAPI.Encounters.EncounterExtensions.SyncTurnDifficulties``1(``0,System.Int32,System.Int32)">
   SyncTurnDifficulties&lt;T&gt;(T, int, int)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Encounters/EncounterExtensions.cs/#L343"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View source" href="https://github.com/Chaosyr/InscryptionAPI-Dev/blob/main/InscryptionAPI/Encounters/EncounterExtensions.cs/#L344"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary">
@@ -3188,7 +3470,7 @@ public static T SetRegionSpecific&lt;T&gt;(this T blueprint, bool enabled) where
                     storage: 'docfx-document-font-size',
                     property: '--document-font-size',
                     unit: 'px',
-                    defaultValue: 20,
+                    defaultValue: 18,
                     min: 12,
                     max: 32
                 },
@@ -3228,7 +3510,7 @@ public static T SetRegionSpecific&lt;T&gt;(this T blueprint, bool enabled) where
                     storage: 'docfx-code-font-size',
                     property: '--code-font-size',
                     unit: 'px',
-                    defaultValue: 18,
+                    defaultValue: 16,
                     min: 10,
                     max: 28
                 },
